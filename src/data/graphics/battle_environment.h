@@ -195,6 +195,7 @@ const u32 gBattleEnvironmentAnimTilemap_Rayquaza_2[] = INCGFX_U32("graphics/batt
 
 const u32 gBattleEnvironmentTiles_PeterGriffinsHouse[] = INCGFX_U32("graphics/battle_environment/peter_griffins_house/tiles.png", ".4bpp.smol");
 const u16 gBattleEnvironmentPalette_PeterGriffinsHouse[] = INCGFX_U16("graphics/battle_environment/peter_griffins_house/palette.pal", ".gbapal");
+const u16 gBattleEnvironmentPalette_PeterGriffinsHouse2[] = INCGFX_U16("graphics/battle_environment/peter_griffins_house/palette2.pal", ".gbapal");
 const u32 gBattleEnvironmentTilemap_PeterGriffinsHouse[] = INCGFX_U32("graphics/battle_environment/peter_griffins_house/map.bin", ".smolTM");
 
 const u32 gBattleEnvironmentTiles_IceCave[] = INCBIN_U32("graphics/battle_environment/snow_cave/tiles.4bpp.smol");
@@ -202,3 +203,15 @@ const u16 gBattleEnvironmentPalette_IceCave[] = INCBIN_U16("graphics/battle_envi
 const u32 gBattleEnvironmentTilemap_IceCave[] = INCBIN_U32("graphics/battle_environment/snow_cave/map.bin.smolTM");
 const u32 gBattleEnvironmentAnimTiles_IceCave[] = INCBIN_U32("graphics/battle_environment/snow_cave/anim_tiles.4bpp.smol");
 const u32 gBattleEnvironmentAnimTilemap_IceCave[] = INCBIN_U32("graphics/battle_environment/snow_cave/anim_map.bin.smolTM");
+
+const u32 gBattleEnvironmentTiles_MountainSnow[] = INCBIN_U32("graphics/battle_environment/mountain_snow/tiles.4bpp.smol");
+const u16 gBattleEnvironmentPalette_MountainSnow[] = INCBIN_U16("graphics/battle_environment/mountain_snow/palette.gbapal");
+const u32 gBattleEnvironmentTilemap_MountainSnow[] = INCBIN_U32("graphics/battle_environment/mountain_snow/map.bin.smolTM");
+const u32 gBattleEnvironmentAnimTiles_MountainSnow[] = INCBIN_U32("graphics/battle_environment/mountain_snow/anim_tiles.4bpp.smol");
+const u32 gBattleEnvironmentAnimTilemap_MountainSnow[] = INCBIN_U32("graphics/battle_environment/mountain_snow/anim_map.bin.smolTM");
+
+const u32 gBattleEnvironmentTiles_MountainSnow2[] = INCBIN_U32("graphics/battle_environment/mountain_snow_2/tiles.4bpp.smol");
+const u16 gBattleEnvironmentPalette_MountainSnow2[] = INCBIN_U16("graphics/battle_environment/mountain_snow_2/palette.gbapal");
+const u32 gBattleEnvironmentTilemap_MountainSnow2[] = INCBIN_U32("graphics/battle_environment/mountain_snow_2/map.bin.smolTM");
+const u32 gBattleEnvironmentAnimTiles_MountainSnow2[] = INCBIN_U32("graphics/battle_environment/mountain_snow_2/anim_tiles.4bpp.smol");
+const u32 gBattleEnvironmentAnimTilemap_MountainSnow2[] = INCBIN_U32("graphics/battle_environment/mountain_snow_2/anim_map.bin.smolTM");

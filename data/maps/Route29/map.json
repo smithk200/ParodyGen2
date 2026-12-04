@@ -252,6 +252,7 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_FRY_ROUTE_29",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
       "x": 51,
       "y": 24,
@@ -290,6 +291,15 @@
       "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "Route29_Trigger_Monview"
+    },
+    {
+      "type": "trigger",
+      "x": 52,
+      "y": 24,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "Route29_EventScript_FrySetTempVar"
     }
   ],
   "bg_events": [

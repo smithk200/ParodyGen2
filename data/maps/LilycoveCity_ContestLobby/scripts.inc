@@ -136,7 +136,7 @@ LilycoveCity_ContestLobby_EventScript_SetPaintingFlag::
 	return
 
 LilycoveCity_ContestLobby_EventScript_MadeCoolPainting::
-	setflag FLAG_COOL_PAINTING_MADE
+	setflag FLAG_GARBAGEFLAG
 	return
 
 LilycoveCity_ContestLobby_EventScript_MadeBeautyPainting::

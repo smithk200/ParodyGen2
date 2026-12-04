@@ -56,6 +56,7 @@ PokemonLeague_HallOfFame_EventScript_CutsceneKantoChamp::
 
 PokemonLeague_HallOfFame_EventScript_SetFirstGameClearFlags::
 	clearflag FLAG_HIDE_LEAGUE_BLACKBELT
+	clearflag FLAG_HIDE_PETER_AND_LOIS_LAKE_OF_RAGE
 	setflag FLAG_IS_CHAMPION
 	setflag FLAG_HIDE_BATTLEFRONTIER_ENGINEER
 	setvar VAR_SHUCKIE, 2

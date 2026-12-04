@@ -169,7 +169,7 @@ MrPokemonHouse_Text_Intro3:
 
 
 MrPokemonHouse_Text_Intro4:
-	.string "Even Prof.Oak here recognizes\n"
+	.string "Even Prof. Oak here recognizes\n"
 	.string "that.$"
 
 MrPokemonHouse_Text_Intro5:
@@ -233,7 +233,7 @@ MrPokemonHouse_Text_GimmeTheScale:
 	.string "{PLAYER}, would you care to\n"
 	.string "trade it?\p"
 	.string "I can offer this Exp.Share\n"
-	.string "that I got from Prof.Oak.$"
+	.string "that I got from Prof. Oak.$"
 
 MrPokemonHouse_Text_Disappointed:
 	.string "That's disappointing.\n"

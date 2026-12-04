@@ -194,5 +194,7 @@ NationalPark_Normal_Text_Sign_BattleNotice:
 
 NationalPark_Normal_Text_TrainerTips:
 	.string "Trainer Tips\p"
-	.string "Print out Mail by opening it then\n"
-	.string "pressing Start.$"
+	.string "When delivering mail, make sure to\n"
+	.string "place it in the mailbox.\p"
+	.string "It's unprofessional if you place\n"
+	.string "the mail on the floor!$"

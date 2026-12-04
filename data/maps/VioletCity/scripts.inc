@@ -406,8 +406,7 @@ VioletCity_Text_LiquidJustice:
 VioletCity_Text_EarlAsksIfYouBeatFalkner:
 	.string "Hello!\n"
 	.string "You are trainer?\p"
-	.string "Battle Gym Leader,\n"
-	.string "win you did?$"
+	.string "Battle Gym Leader, win you did?$"
 
 VioletCity_Text_VeryNiceIndeed:
 	.string "Ooh, la la!\n"
@@ -422,11 +421,13 @@ VioletCity_Text_HereTeacherIAm:
 	.string "Good it is you study here!$"
 
 VioletCity_Text_Lass:
-	.string "Ghosts are rumored to appear\n"
+	.string "Grass types are rumored to appear\n"
 	.string "in Sprout Tower.\p"
-	.string "They say that Ghost-type\n"
+	.string "Get it?\n"
+	.string "Because sprouts come from the grass!\p"
+	.string "They say that Grass-type\n"
 	.string "moves can bypass the defenses\p"
-	.string "of tough Pokémon like Onix\n"
+	.string "of paltry Pokémon like Onix\n"
 	.string "and Geodude.$"
 
 VioletCity_Text_Boy:
@@ -435,8 +436,9 @@ VioletCity_Text_Boy:
 	.string "you might learn something new!$"
 
 VioletCity_Text_Gramps:
-	.string "Damian, from the Violet\n"
-	.string "Pokémon Gym, is a street thug.\p"
+	.string "They say Damian, the Violet\n"
+	.string "Pokémon Gym Leader, is a chef,\l"
+	.string "but he was raised on the streets.\p"
 	.string "Hmph!\p"
 	.string "It smells like marijuana in there.$"
 
@@ -483,18 +485,18 @@ VioletCity_Text_Kimono_Girl1:
 .string "That Egg must be...!$"
 
 VioletCity_Text_Kimono_Girl2:
-.string "I see...\p"
-.string "So it was handed from Mr. Pokémon\n"
-.string "to Prof. Elm, then from \l"
-.string "Prof. Elm to you.\p"
-.string "Now I get it...$"
+	.string "I see...\p"
+	.string "So it was handed from Mr. Pokémon\n"
+	.string "to Prof. Elm, then from \l"
+	.string "Prof. Elm to you.\p"
+	.string "Now I get it...$"
 
 VioletCity_Text_Kimono_Girl3:
-.string "That Egg is truly an important Egg.\p"
-.string "Please do take good care of it\n"
-.string "for me. Is that understood?$"
+	.string "That Egg is truly an important Egg.\p"
+	.string "Please do take good care of it\n"
+	.string "for me. Is that understood?$"
 
 VioletCity_Text_Kimono_Girl4:
-.string "I am counting on you.$"
+	.string "I am counting on you.$"
 
 

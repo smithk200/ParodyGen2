@@ -796,8 +796,8 @@ gSongTable::
 	song family_guy_theme, 0, 0
 	song seymour_theme, 0, 0
 	song surfin_bird, 0, 0
-	song mus_pl_spin_trade, 0, 0
-	song mus_pl_wifi_minigames, 0, 0
+	song rainbow_road_ds, 0, 0
+	song waluigi_stadium, 0, 0
 	song mus_pl_wifi_plaza, 0, 0
 	song mus_pl_wifi_parade, 0, 0
 	song mus_pl_giratina_appears_1, 0, 0

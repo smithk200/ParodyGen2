@@ -89,6 +89,9 @@ const u16 gItemIconPalette_BeastBall[] = INCGFX_U16("graphics/items/icon_palette
 const u32 gItemIcon_CherishBall[] = INCGFX_U32("graphics/items/icons/cherish_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_CherishBall[] = INCGFX_U16("graphics/items/icon_palettes/cherish_ball.pal", ".gbapal");
 
+const u32 gItemIcon_JunkBall[] = INCGFX_U32("graphics/items/icons/junk_ball.png", ".4bpp.smol");
+const u16 gItemIconPalette_JunkBall[] = INCGFX_U16("graphics/items/icon_palettes/junk_ball.pal", ".gbapal");
+
 // Medicine
 
 const u32 gItemIcon_Potion[] = INCGFX_U32("graphics/items/icons/potion.png", ".4bpp.smol");
@@ -2156,3 +2159,6 @@ const u16 gItemIcon_Palette_MagicMuffler[] = INCGFX_U16("graphics/items/icons/ma
 
 const u32 gItemIcon_SteamedHams[] = INCGFX_U32("graphics/items/icons/steamed_hams.png", ".4bpp.smol");
 const u16 gItemIconPalette_SteamedHams[] = INCGFX_U16("graphics/items/icon_palettes/steamed_hams.pal", ".gbapal");
+
+const u32 gItemIcon_Weed[] = INCGFX_U32("graphics/items/icons/weed.png", ".4bpp.smol");
+const u16 gItemIconPalette_Weed[] = INCGFX_U16("graphics/items/icon_palettes/weed.pal", ".gbapal");

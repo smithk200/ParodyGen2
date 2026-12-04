@@ -136,7 +136,7 @@ struct Trainer
     u16 multiTeamSize:1;
     u16 gender:1;
     u16 battleType:2;
-    u16 mugshotColor:3;
+    u16 mugshotColor:4;
     u16 partySize:3;
     u16 padding:1;
     enum TrainerPicID trainerPic;

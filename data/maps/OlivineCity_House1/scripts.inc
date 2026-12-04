@@ -32,37 +32,57 @@ OlivineCity_House1_EventScript_Tim::
 	end
 
 OlivineCity_House1_EventScript_DeclineTrade::
-	msgbox OlivineCity_House1_Text_YouWontTradeMe, MSGBOX_DEFAULT
+	msgbox OlivineCity_House1_Text_YouWontTradeMe, MSGBOX_AUTOCLOSE
 	release
 	end
 
 OlivineCity_House1_EventScript_NotRequestedMon::
 	bufferspeciesname STR_VAR_1, VAR_0x8009
-	msgbox OlivineCity_House1_Text_ThisIsntAMon, MSGBOX_DEFAULT
+	msgbox OlivineCity_House1_Text_ThisIsntAMon, MSGBOX_AUTOCLOSE
 	release
 	end
 
 OlivineCity_House1_EventScript_TradeCompleted::
-	msgbox OlivineCity_House1_Text_After, MSGBOX_DEFAULT
+	msgbox OlivineCity_House1_Text_After, MSGBOX_AUTOCLOSE
 	release
 	end
 
+OlivineCity_House1_EventScript_BigBro::
+	msgbox OlivineCity_House1_Text_BigBrother, MSGBOX_AUTOCLOSE
+	release
+	end
+
+OlivineCity_House1_EventScript_LittleBro::
+	msgbox OlivineCity_House1_Text_LilBrother, MSGBOX_AUTOCLOSE
+	release
+	end
+
+OlivineCity_House1_Text_LilBrother:
+	.string "big bro always scares me.$"
+
+OlivineCity_House1_Text_BigBrother:
+	.string "BOO!$"
+
 OlivineCity_House1_Text_YouWillTradeWontYou:
-	.string "I collect Pokémon!\n"
-	.string "Do you have a {STR_VAR_1}?\p"
-	.string "Want to trade it for my\n"
-	.string "{STR_VAR_2}?$"
+	.string "Big Brother is always watching.\p"
+	.string "They don't want me to have this\n"
+	.string "{STR_VAR_2}.\p"
+	.string "They think it's dangerous.\p"
+	.string "They'll let me have a {STR_VAR_1},\n"
+	.string "provided it comes from you and you\l"
+	.string "only.\p"
+	.string "Say, would you want to trade?$"
 
 OlivineCity_House1_Text_MonYouTakeCare:
-	.string "Yay! I got myself {STR_VAR_1}!\p"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "Okay then.$"
 
 OlivineCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "That isn't a {STR_VAR_1},\n"
+	.string "dumbass.$"
 
 OlivineCity_House1_Text_YouWontTradeMe:
-	.string "You don't want to trade? Aww...$"
+	.string "You don't want to trade?\n"
+	.string "Then I'll be sent to the gulag!$"
 
 OlivineCity_House1_Text_After:
 	.string "Hi, how's my old Voltorb doing?$"

@@ -1,12 +1,12 @@
 DewfordTown_House1_MapScripts::
 	.byte 0
 
-DewfordTown_House1_EventScript_Man::
+DewfordTown_House1_EventScript_Woman::
 	msgbox DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland, MSGBOX_NPC
 	end
 
-DewfordTown_House1_EventScript_Woman::
-	msgbox DewfordTown_House1_Text_LifeGoesSlowlyOnIsland, MSGBOX_NPC
+DewfordTown_House1_EventScript_Man::
+	msgbox DewfordTown_House1_Text_BackspaceRant, MSGBOX_NPC
 	end
 
 DewfordTown_House1_EventScript_Zigzagoon::
@@ -22,14 +22,17 @@ DewfordTown_House1_EventScript_Zigzagoon::
 DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:
 	.string "There's a lot to be said for living on\n"
 	.string "a small island like this in harmony with\l"
-	.string "Pokémon and the family.$"
+	.string "Pokémon and the family.\p"
+	.string "Though I don't like the crackheads that roam\n"
+	.string "our once peaceful little island.$"
 
-DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:
-	.string "I left the major port of Slateport\n"
-	.string "City when I married my husband here.\p"
-	.string "Life goes by slowly on this little\n"
-	.string "island. But being surrounded by the\l"
-	.string "beautiful sea--that's happiness, too.$"
+DewfordTown_House1_Text_BackspaceRant:
+	.string "Ya know what?\p"
+	.string "I can't fucking stand it when those\n"
+	.string "people backspace a whole fucking line\l"
+	.string "to just replace a simple little word.\p"
+	.string "It just makes them look stupid and wastes\n"
+	.string "my valuable time learning.$"
 
 DewfordTown_House1_Text_Zigzagoon:
 	.string "Zigzagoon: Guguuh!$"

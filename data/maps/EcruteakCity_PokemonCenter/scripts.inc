@@ -23,7 +23,6 @@ EcruteakCity_PokemonCenter_EventScript_Bill::
 	playse SE_EXIT
 	setflag FLAG_HIDE_ECRUTEAK_BILL
 	removeobject LOCALID_ECRUTEAK_BILL
-	setflag FLAG_GARBAGEFLAG
 	clearflag FLAG_HIDE_GOLDENROD_BILL
 	release
 	end
@@ -141,5 +140,5 @@ EcruteakCity_PokemonCenter1F_Text_GymGuide:
 	.string "Lake Of Rage…\p"
 	.string "The appearance of a Gyarados\n"
 	.string "swarm…\p"
-	.string "I smell a conspiracy. I know it!$"
+	.string "It's that darn Team Rocket, isn't it?$"
 

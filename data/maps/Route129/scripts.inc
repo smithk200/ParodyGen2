@@ -17,7 +17,6 @@ Route129_OnTransition:
 	end
 
 Route129_EventScript_CheckSetAbnormalWeather::
-	call_if_set FLAG_GARBAGEFLAG, Common_EventScript_SetAbnormalWeather
 	return
 
 Route129_OnFrame:

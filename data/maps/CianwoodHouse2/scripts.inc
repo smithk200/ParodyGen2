@@ -27,20 +27,16 @@ CianwoodHouse2_EventScript_Twin::
 	
 CianwoodCity_Text_LugiaHouseTeacher:
 	.string "You came from Olivine?\p"
-	.string "Do you remember the four islands\n"
-	.string "along the way?\p"
-	.string "I heard that a mythical sea creature\n"
-	.string "is hiding in them.$"
+	.string "They're known for their olives\n"
+	.string "and vines.\p"
+	.string "That's boring.\p"
+	.string "Though Cianwood isn't known to be\n"
+	.string "much more interesting.$"
 
 CianwoodCity_Text_LugiaHouseLass:
-	.string "I heard that you can only see it\n"
-	.string "if you have a Silver Wing.\p"
-	.string "It must have the same scent as\n"
-	.string "the creature.$"
+	.string "Lugia sucks!\n"
+	.string "Ho-oh rules!$"
 
 CianwoodCity_Text_LugiaHouseTwin:
-	.string "I've heard that the whirlpools\n"
-	.string "around the islands are caused by\l"
-	.string "the sea creature.\p"
-	.string "You might need a special move\n"
-	.string "to get past them.$"
+	.string "Ho-oh sucks!\n"
+	.string "Lugia rules!$"

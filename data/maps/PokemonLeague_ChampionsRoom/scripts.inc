@@ -372,7 +372,7 @@ PokemonLeague_ChampionsRoom_Text_BattleAfter:
 
 PokemonLeague_ChampionsRoom_Text_MaryOhNoOak:
     .string "Mary: Oh, no! It's all over!\p"
-    .string "Prof.Oak, if you weren't so slow…$"
+    .string "Prof. Oak, if you weren't so slow…$"
 
 PokemonLeague_ChampionsRoom_Text_OakCongratulations:
     .string "Prof. Oak: Ah, {PLAYER}!\p"

@@ -43,46 +43,46 @@ Route36_EventScript_Lass2::
 	release
 	end
 
-Route36_EventScript_Arthur::
+Route36_EventScript_Thor::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HARD_STONE, Route36_EventScript_ArthurCompleted
-	msgbox Route36_Text_MeetArthur, MSGBOX_DEFAULT
+	goto_if_set FLAG_GOT_HARD_STONE, Route36_EventScript_ThorCompleted
+	msgbox Route36_Text_MeetThor, MSGBOX_DEFAULT
 	closemessage
 	multichoice 20, 0, MULTI_DAYS_OF_WEEK, FALSE
 	switch VAR_RESULT
-	case 0, Route36_EventScript_ArthurNope
-	case 1, Route36_EventScript_ArthurNope
-	case 2, Route36_EventScript_ArthurNope
-	case 3, Route36_EventScript_ArthurNope
-	case 4, Route36_EventScript_ArthurYes
-	case 5, Route36_EventScript_ArthurNope
-	case 6, Route36_EventScript_ArthurNope
-	case 7, Route36_EventScript_ArthurCancel
-	case MULTI_B_PRESSED, Route36_EventScript_ArthurCancel
+	case 0, Route36_EventScript_ThorNope
+	case 1, Route36_EventScript_ThorNope
+	case 2, Route36_EventScript_ThorNope
+	case 3, Route36_EventScript_ThorNope
+	case 4, Route36_EventScript_ThorYes
+	case 5, Route36_EventScript_ThorNope
+	case 6, Route36_EventScript_ThorNope
+	case 7, Route36_EventScript_ThorCancel
+	case MULTI_B_PRESSED, Route36_EventScript_ThorCancel
 	closemessage
 	release
 	end
-Route36_EventScript_ArthurYes::
-	msgbox Route36_Text_ArthurGivesGift, MSGBOX_DEFAULT
+Route36_EventScript_ThorYes::
+	msgbox Route36_Text_ThorGivesGift, MSGBOX_DEFAULT
 	giveitem ITEM_HARD_STONE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_GOT_HARD_STONE
-	msgbox Route36_Text_ArthurGaveGift, MSGBOX_DEFAULT
+	msgbox Route36_Text_ThorGaveGift, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
-Route36_EventScript_ArthurNope::
-	msgbox Route36_Text_ArthurNope, MSGBOX_DEFAULT
+Route36_EventScript_ThorNope::
+	msgbox Route36_Text_ThorNope, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
-Route36_EventScript_ArthurCancel::
+Route36_EventScript_ThorCancel::
 	closemessage
 	release
 	end
-Route36_EventScript_ArthurCompleted::
-	msgbox Route36_Text_ArthurThursday, MSGBOX_DEFAULT
+Route36_EventScript_ThorCompleted::
+	msgbox Route36_Text_ThorThursday, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -273,25 +273,25 @@ Route36_Text_SchoolboyAlanAfter:
 	.string "There's more to learning than just\n"
 	.string "reading books.$"
 
-Route36_Text_MeetArthur:
-	.string "Arthur: Who are you?\n"
-	.string "I'm Arthur of the Weekday Family.\p"
+Route36_Text_MeetThor:
+	.string "Thor: Who are you?\n"
+	.string "I'm Thor of the Weekday Family.\p"
 	.string "If you can guess my favorite day,\n"
 	.string "I'll give you a reward.$"
 
-Route36_Text_ArthurNope:
+Route36_Text_ThorNope:
 	.string "Not quite!$"
 
-Route36_Text_ArthurGivesGift:
+Route36_Text_ThorGivesGift:
 	.string "Here. You can have this.$"
 
-Route36_Text_ArthurGaveGift:
-	.string "Arthur: A Pokémon that uses rock-\n"
+Route36_Text_ThorGaveGift:
+	.string "Thor: A Pokémon that uses Rock-\n"
 	.string "type moves should hold on to that.\p"
 	.string "It pumps up rock-type attacks.$"
 
-Route36_Text_ArthurThursday:
-	.string "Arthur: I'm Arthur of Thursday.\n"
+Route36_Text_ThorThursday:
+	.string "Thor: I'm Thor of Thursday.\n"
 	.string "I'm the fifth son out of seven.$"
 
 Route36_Text_Sign:
@@ -303,11 +303,11 @@ Route36_Text_Sign_RuinsNorth:
 
 Route36_Text_Tips1:
 	.string "Trainer Tips\n"
-	.string "Pokémon stats vary--even within\l"
-	.string "the same species.\p"
-	.string "Their stats may be similar at first.\p"
-	.string "However, differences will become\n"
-	.string "pronounced as the Pokémon grow.$"
+	.string "Some Pokémon have had their\l"
+	.string "stats changed.\p"
+	.string "Make sure you are playing with\n"
+	.string "modern stats, that's how the game is\l"
+	.string "meant to be played!$"
 
 Route36_Text_Tips2:
 	.string "Trainer Tips\n"

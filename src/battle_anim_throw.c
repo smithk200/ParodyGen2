@@ -458,6 +458,14 @@ static const struct PokeBallParticles sBallParticles[POKEBALL_COUNT] =
         .animNums = 0,
         .particleAnimationFunc = MasterBallOpenParticleAnimation,
     },
+
+    [BALL_JUNK] =
+    {
+        POKE_BALL_ANIMATION(TAG_PARTICLES_PREMIER_BALL, gBattleAnimSpriteGfx_Particles, gBattleAnimSpritePal_CircleImpact),
+        .openFadeColor = RGB(31, 31, 10),
+        .animNums = 4,
+        .particleAnimationFunc = PremierBallOpenParticleAnimation,
+    },
 };
 
 const struct SpriteTemplate gPokeblockSpriteTemplate =

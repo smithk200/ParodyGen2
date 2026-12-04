@@ -171,7 +171,7 @@ Route42_EventScript_Ben::
 	msgbox Route42_Text_HikerBenjaminAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route42_EventScript_Shane::
+Route42_EventScript_C::
 	trainerbattle_single TRAINER_C Route42_Text_CSeen, Route42_Text_CBeaten
 	msgbox Route42_Text_CAfter, MSGBOX_AUTOCLOSE
 	end

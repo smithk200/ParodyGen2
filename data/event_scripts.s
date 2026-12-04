@@ -1581,10 +1581,15 @@ EventScript_MoveMrBrineyToRoute109::
 	end
 
 EverGrandeCity_HallOfFame_EventScript_ResetEliteFour::
+	clearflag FLAG_DEFEATED_SIDNEY
+	clearflag FLAG_DEFEATED_PHOEBE
+	clearflag FLAG_DEFEATED_GLACIA
+	clearflag FLAG_DEFEATED_DRAKE
 	clearflag FLAG_DEFEATED_ELITE_4_WILL
 	clearflag FLAG_DEFEATED_ELITE_4_KOGA
 	clearflag FLAG_DEFEATED_ELITE_4_BRUNO
 	clearflag FLAG_DEFEATED_ELITE_4_KAREN
+	setvar VAR_LEAGUE_STATE, 0
 	setvar VAR_GARBAGEVAR, 0
 	return
 
@@ -2298,3 +2303,19 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Gate_Route37_EeveeFarm/scripts.inc"
 
 	.include "data/maps/EeveeFarm/scripts.inc"
+
+	.include "data/maps/PacifidlogTown_Mart/scripts.inc"
+
+	.include "data/maps/Boat_PeterGriffin_CutawayGagScene/scripts.inc"
+
+	.include "data/maps/MtMoon_Cave_Test/scripts.inc"
+
+	.include "data/maps/PaxtonCave/scripts.inc"
+
+	.include "data/maps/Route30_Field/scripts.inc"
+
+	.include "data/maps/UnionCave_FirePath/scripts.inc"
+
+	.include "data/maps/MtUnion/scripts.inc"
+
+	.include "data/maps/Mart_Peter_Griffin_CutawayGagScene/scripts.inc"

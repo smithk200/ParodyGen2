@@ -96,7 +96,7 @@ GoldenrodCity_RadioTower_4F4_Text_Proton_Seen:
 	.string "Be careful!\p"
 	.string "But since you seem to wish it, I'll\n"
 	.string "show you the full extent of a Team\l"
-	.string "Rocket Executive'swrath!$"
+	.string "Rocket Executive's wrath!$"
 
 GoldenrodCity_RadioTower_4F4_Text_Proton_Beaten:
 	.string "Phew...$"
@@ -182,7 +182,7 @@ GoldenrodCity_RadioTower_4F4_Text_ScientistRichAfter:
 	.string "Team Rocket?$"
 
 GoldenrodCity_RadioTower_4F4_Text_ProductionSign:
-	.string "4f Production$"
+	.string "4F Production$"
 
 GoldenrodCity_RadioTower_4F4_Text_Studio2Sign:
-	.string "4f Studio 2$"
+	.string "4F Studio 2$"

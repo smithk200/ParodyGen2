@@ -33,8 +33,13 @@ Gate_RuinsOfAlph_Route36_Text_Officer:
 	.string "Try the sliding stone panels!$"
 
 Gate_RuinsOfAlph_Route36_Text_PokefanM:
-	.string "You're studying the Ruins?\p"
-	.string "I see a scientist in the making.$"
+	.string "Oh? You say that the President\n"
+	.string "from 1936-1940 was Franklin D.\l"
+	.string "Roosevelt?\p"
+	.string "In the real world, that is true.\p"
+	.string "But in this world, Alf Landon won\n"
+	.string "instead.\p"
+	.string "Things sure are different here, huh?$"
 
 Gate_RuinsOfAlph_Route36_Text_Youngster:
 	.string "Who's Alf Landon?\n"

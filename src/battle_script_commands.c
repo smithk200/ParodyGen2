@@ -6329,6 +6329,11 @@ static void Cmd_removeitem(void)
     // Popped Air Balloon cannot be restored by any means.
     // Corroded items cannot be restored either.
     if (GetBattlerHoldEffect(battler) != HOLD_EFFECT_AIR_BALLOON
+     && GetBattlerHoldEffect(battler) != HOLD_EFFECT_COCAINE
+     && GetBattlerHoldEffect(battler) != HOLD_EFFECT_STEROIDS
+    && GetBattlerHoldEffect(battler) != HOLD_EFFECT_MARIJUANA
+    && GetBattlerHoldEffect(battler) != HOLD_EFFECT_PILLS
+    && GetBattlerHoldEffect(battler) != HOLD_EFFECT_MUSHROOMS
      && GetMoveEffect(gCurrentMove) != EFFECT_CORROSIVE_GAS)
         GetBattlerPartyState(battler)->usedHeldItem = itemId; // Remember if switched out
 
@@ -9875,6 +9880,9 @@ static void ComputeBallData(u32 wildMonBattler, u32 playerBattler, struct BallDa
     }
     switch (ballId)
     {
+    case BALL_JUNK: //Junk Ball is worse than normal ball
+        ball->multiplier = 50;
+        break;
     case BALL_GREAT:
         ball->multiplier = 200;
         break;
@@ -11803,6 +11811,34 @@ void BS_TryTrainerSlideDynamaxMsg(void)
     s32 shouldSlide;
 
     if ((shouldSlide = ShouldDoTrainerSlide(gBattleScripting.battler, TRAINER_SLIDE_DYNAMAX)))
+    {
+        BattleScriptPush(cmd->nextInstr);
+
+        switch (gBattleScripting.battler)
+        {
+        case B_POSITION_OPPONENT_LEFT:
+            gBattlescriptCurrInstr = BattleScript_TrainerASlideMsgRet;
+            break;
+        case B_POSITION_PLAYER_RIGHT:
+            gBattlescriptCurrInstr = BattleScript_TrainerPartnerSlideMsgRet;
+            break;
+        case B_POSITION_OPPONENT_RIGHT:
+            gBattlescriptCurrInstr = BattleScript_TrainerBSlideMsgRet;
+            break;
+        default:
+            break;
+        }
+    }
+    else
+        gBattlescriptCurrInstr = cmd->nextInstr;
+}
+
+void BS_TryTrainerSlideTeraMsg(void)
+{
+    NATIVE_ARGS();
+    s32 shouldSlide;
+
+    if ((shouldSlide = ShouldDoTrainerSlide(gBattleScripting.battler, TRAINER_SLIDE_TERA)))
     {
         BattleScriptPush(cmd->nextInstr);
 

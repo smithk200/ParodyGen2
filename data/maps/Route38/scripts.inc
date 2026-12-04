@@ -94,8 +94,9 @@ Route38_Text_LassDana1Beaten:
 
 Route38_Text_LassDanaAfter:
 	.string "I know something good!\p"
-	.string "Moomoo Farm's milk is\n"
-	.string "famous for its flavor.$"
+	.string "Moomoo Farm is\n"
+	.string "famous for it's milks flavor.\p"
+	.string "And for it's bad grammar.$"
 
 Route38_Text_BeautyValerieSeen:
 	.string "Hi! Aren't you a cute\n"
@@ -111,27 +112,29 @@ Route38_Text_BeautyValerieAfter:
 	.string "seems to soothe my nerves.$"
 
 Route38_Text_SailorHarrySeen:
-	.string "I've been overseas, so I\n"
-	.string "know about all sorts of Pokémon!$"
+	.string "Sailing, sailing, sailing…\p"
+	.string "It's a sailor's life for me!$"
 
 Route38_Text_SailorHarryBeaten:
-	.string "Your skill is world class!$"
+	.string "Override!\n"
+	.string "Override!$"
 
 Route38_Text_SailorHarryAfter:
-	.string "All kinds of people around\n"
-	.string "the world live happily with\l"
-	.string "Pokémon.$"
+	.string "Hey!\p"
+	.string "Don't you dare make fun of my\n"
+	.string "sailing skills!$"
 
 Route38_Text_BeautyOliviaSeen:
-	.string "Don't you think my Pokémon\n"
-	.string "and I are beautiful?$"
+	.string "We drink sulfuric acid every day.$"
 
 Route38_Text_BeautyOliviaBeaten:
-	.string "We drink sulfuric acid every day.$"
+	.string "Darn!\n"
+	.string "All that acid went to my head…$"
 
 Route38_Text_BeautyOliviaAfter:
 	.string "I'm just kidding.\n"
-	.string "If we did, we'd be burned to death!$"
+	.string "If we did, we'd be burned to death!\p"
+	.string "We actually take LSD.$"
 
 Route38_Text_Sign:
 	.string "Route 38\p"
@@ -139,15 +142,20 @@ Route38_Text_Sign:
 
 Route38_Text_TrainerTips:
 	.string "Trainer Tips\p"
-	.string "If a Pokémon is trying to\n"
-	.string "evolve, you can stop it.\p"
-	.string "Press the B Button during\n"
-	.string "evolution to cancel it.\p"
-	.string "That startles the Pokémon\n"
-	.string "and stops its evolution.$"
-
+	.string "Invest your money in a mutual\n"
+	.string "fund.\p"
+	.string "You can get great returns on it,\n"
+	.string "much faster than a standard savings\l"
+	.string "account.\p"
+	.string "It doesn't have to be much.\p"
+	.string "You can invest 1000 USD on\n"
+	.string "fidelity.com and watch your\l"
+	.string "money grow!\p"
+	.string "Results not guaranteed. Best\n"
+	.string "results after a few years or more.$"
 
 Route38_Text_WaterSign:
-	.string "No Swimming Or Fishing.\n"
+	.string "No Swimming, Fishing, or Drinking.\n"
 	.string "Water For Farming Only.\p"
-	.string "-Ecruteak Council$"
+	.string "-Ecruteak Council\p"
+	.string "“We Don't Want You To Have Fun”$"

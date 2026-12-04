@@ -141,7 +141,7 @@ Route39_Barn_EventScript_TwinsAfter::
 
 Route39_Text_BarnTwinMoomooIsSick:
 	.string "Moomoo is sick…\p"
-	.string "She needs lots of Oran Berries.$"
+	.string "She needs some Oran Berries.$"
 
 Route39_Text_BarnTwinFeedingMoomoo:
 	.string "Moomoo is all better!\n"
@@ -179,4 +179,4 @@ Route39_Text_BarnNoBerries:
 Route39_Text_BarnRefusedBerry:
 	.string "{PLAYER} wouldn't give an\n"
 	.string "Oran Berry.\p"
-	.string "Miltank looks sad.$"
+	.string "Miltank looks sad, but who cares?$"

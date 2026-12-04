@@ -4370,5 +4370,6 @@ static const u8 sMapsecToRegion[MAPSEC_COUNT] = {
     [MAPSEC_TRAINER_HILL]               = REGION_HOENN,
     [MAPSEC_ALOLA]                   = REGION_ALOLA,
     [MAPSEC_GRINDHAUS_RANCH]           = REGION_HOENN,
+    [MAPSEC_PAXTON_CAVE]                   = REGION_JOHTO,
 };
 

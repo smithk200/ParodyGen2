@@ -2107,7 +2107,7 @@ static void ItemMenu_UseInBattle(u8 taskId)
         return;
     
     //tx_randomizer_and_challenges
-    if (gSaveBlock1Ptr->tx_Challenges_NoItemPlayer && GetItemBattleUsage(gSpecialVar_ItemId) != EFFECT_ITEM_THROW_BALL)
+    if ((gSaveBlock1Ptr->tx_Challenges_NoItemPlayer == 1) && GetItemBattleUsage(gSpecialVar_ItemId) != EFFECT_ITEM_THROW_BALL)
     {
         DisplayItemMessage(taskId, FONT_NORMAL, gText_BattleRules_NoItems_Player, CloseItemMessage);
         return;

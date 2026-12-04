@@ -32,11 +32,11 @@ VioletCity_Mart_Text_Granny:
 	.string "it may be weak.\p"
 	.string "But it will eventually grow to\n"
 	.string "be strong.\p"
-	.string "It's important to treat Pokémon\n"
-	.string "with love.$"
+	.string "It's important to grind your\n"
+	.string "Pokémon to the elite level.$"
 
 VioletCity_Mart_Text_CooltrainerM:
 	.string "Pokémon can hold items like\n"
 	.string "Potion and Antidote.\p"
-	.string "But they don't appear to know\n"
-	.string "how to use manmade items.$"
+	.string "I heard somewhere your Pokémon\n"
+	.string "can do… uh… illegal drugs, too…$"

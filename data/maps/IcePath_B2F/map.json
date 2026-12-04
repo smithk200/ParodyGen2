@@ -177,7 +177,5 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [],
-  "game_version": "hns",
-  "region": "REGION_JOHTO"
+  "bg_events": []
 }

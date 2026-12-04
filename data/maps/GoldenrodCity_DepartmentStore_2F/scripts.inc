@@ -35,21 +35,20 @@ GoldenrodDeptStore2_EventScript_Sign::
 	end
 
 GoldenrodDeptStore_Text_2FYoungster:
-    .string "PokéGear can store up to 25 phone\n"
-    .string "numbers.\p"
-    .string "It's hard to decide which numbers\n"
-    .string "to keep.$"
+    .string "PokéGear is utterly worthless!\n"
+	.string "It can't store numbers!\p"
+	.string "But you know what can?\n"
+	.string "My new smartphone!$"
 
 GoldenrodDeptStore_Text_2FCooltrainerF:
     .string "I got my Abra at the Game Corner.\p"
     .string "Now it's my best partner.$"
 
 GoldenrodDeptStore_Text_2FGentleman:
-    .string "This Dept.Store makes me realize\n"
-    .string "that Goldenrod is a big city.\p"
-    .string "The selection here is unmatched\n"
-    .string "anywhere else.$"
+    .string "This Deptartment Store makes me\n"
+    .string "realize that Goldenrod is a big city.\p"
+    .string "Though not as big as Chicago.$"
 
 GoldenrodDeptStore_Text_2FDirectory:
     .string "Your Travel Companion\p"
-    .string "2f Trainer'sMarket$"
+    .string "2F: Trainer's Market$"

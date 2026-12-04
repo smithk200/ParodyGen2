@@ -34,16 +34,16 @@ Route41_EventScript_George::
 
 Route41_Text_SwimmermGeorgeSeen:
 	.string "I'm a bit tired.\n"
-	.string "If I win, lend me your Pokémon.$"
+	.string "If I win, lend me your wallet.$"
 
 Route41_Text_SwimmermGeorgeBeaten:
-	.string "Pant, pant…$"
+	.string "Great, now I have to lend\n"
+	.string "you MY wallet!$"
 
 Route41_Text_SwimmermGeorgeAfter:
-	.string "It's so far to Cianwood.\p"
-	.string "But it's no easy return trip\n"
-	.string "to Olivine either.\p"
-	.string "What should I do?$"
+	.string "Why the fuck did I swim\n"
+	.string "all the way out here?\p"
+	.string "I'm marooned!$"
 
 Route41_EventScript_Berke::
 	trainerbattle_single TRAINER_BERKE, Route41_Text_SwimmermBerkeSeen, Route41_Text_SwimmermBerkeBeaten

@@ -16,6 +16,30 @@ OlivineCity_Cafe_EventScript_Jasmine::
 	release
 	end
 
+OlivineCafe_Trigger_SetCutawayPosition1::
+	setvar VAR_CUTAWAY_POSITION, 1
+	end
+
+OlivineCafe_Trigger_SetCutawayPosition2::
+	setvar VAR_CUTAWAY_POSITION, 2
+	end
+
+OlivineCafe_Trigger_SetCutawayPosition3::
+	setvar VAR_CUTAWAY_POSITION, 3
+	end
+
+OlivineCafe_EventScript_PeterGriffin::
+	lock
+	faceplayer
+	goto_if_set FLAG_PETER_GRIFFIN_CUTAWAY_GAG, CommonEventScript_End
+	msgbox OlivineCity_Text_CafePeterGriffin, MSGBOX_AUTOCLOSE
+	setflag FLAG_PETER_GRIFFIN_CUTAWAY_GAG
+	setflag FLAG_SPAWN_INVISIBLE
+	setvar VAR_GARBAGEVAR, 1
+	warp MAP_BOAT_PETER_GRIFFIN_CUTAWAY_GAG_SCENE, 8, 8
+	release
+	end
+
 OlivineCity_Cafe_Text_Jasmine:
 	.string "Oh... Hello, {PLAYER}.\p"
 	.string "These dishes in front of me are\n"
@@ -73,7 +97,8 @@ OlivineCity_Text_CafeSailorGotStrength:
 OlivineCity_Text_CafeFishingGuru:
 	.string "Olivine Cafe's menu is packed\n"
 	.string "with hearty fare for beefy\l"
-	.string "Sailors like me!$"
+	.string "Sailors like me!\p"
+	.string "ARGH!$"
 
 OlivineCity_Text_CafeSailor:
 	.string "Whenever I roll into this town,\n"
@@ -81,3 +106,10 @@ OlivineCity_Text_CafeSailor:
 	.string "Everything on the menu makes me\n"
 	.string "feel stronger. I can't stop eating!$"
 
+OlivineCity_Text_CafePeterGriffin:
+	.string "Hey, {PLAYER}!\p"
+	.string "Look, I'm in the Olivine Café!\n"
+	.string "This café's got a lot of food!\p"
+	.string "Which reminds me of this one time when\n"
+	.string "I went to that buffet on that boat in\l"
+	.string "the middle of the Atlantic.$"

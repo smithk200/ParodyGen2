@@ -687,6 +687,23 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_CherishBall,
     },
 
+    [ITEM_JUNK_BALL] =
+    {
+        .name = ITEM_NAME("Junk Ball"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "Free, but incredibly\n"
+            "worthless. Worse\n"
+            "than a Poké Ball."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_JUNK,
+        .iconPic = gItemIcon_JunkBall,
+        .iconPalette = gItemIconPalette_JunkBall,
+    },
+
+
 // Medicine
 
     [ITEM_POTION] =
@@ -10603,7 +10620,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("Air Balloon"),
     #if I_PRICE >= GEN_9
-        .price = 15000,
+        .price = 1500,
     #elif I_PRICE >= GEN_7
         .price = 4000,
     #else
@@ -16155,6 +16172,118 @@ const struct ItemInfo gItemsInfo[] =
         .flingPower = 10,
         .iconPic = gItemIcon_SteamedHams,
         .iconPalette = gItemIconPalette_SteamedHams,
+    },
+    [ITEM_COCAINE] =
+    {
+        .name = ITEM_NAME("Cocaine"),
+        .pluralName = ITEM_PLURAL_NAME("Cocaine"),
+        .price = 10000,
+        .holdEffect = HOLD_EFFECT_COCAINE,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Speed,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Sand,
+        .iconPalette = gItemIconPalette_Star,
+    },
+    [ITEM_MUSHROOMS] =
+    {
+        .name = ITEM_NAME("Magic Mushrooms"),
+        .pluralName = ITEM_PLURAL_NAME("Magic Mushrooms"),
+        .price = 2000,
+        .holdEffect = HOLD_EFFECT_MUSHROOMS,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Sp. Atk,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_BigMushroom,
+        .iconPalette = gItemIconPalette_Mushroom,
+    },
+    [ITEM_MARIJUANA] =
+    {
+        .name = ITEM_NAME("Marijuana"),
+        .pluralName = ITEM_PLURAL_NAME("Marijuana"),
+        .price = 1000,
+        .holdEffect = HOLD_EFFECT_MARIJUANA,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Defense,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Weed,
+        .iconPalette = gItemIconPalette_Weed,
+    },
+
+	[ITEM_PILLS] =
+    {
+        .name = ITEM_NAME("Pills"),
+        .pluralName = ITEM_PLURAL_NAME("Pills"),
+        .price = 500,
+        .holdEffect = HOLD_EFFECT_PILLS,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Sp. Def,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Vitamin,
+        .iconPalette = gItemIconPalette_Carbos,
+    },
+
+    [ITEM_STEROIDS] =
+    {
+        .name = ITEM_NAME("Steroids"),
+        .pluralName = ITEM_PLURAL_NAME("Steroids"),
+        .price = 10000,
+        .holdEffect = HOLD_EFFECT_STEROIDS,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Attack,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Vitamin,
+        .iconPalette = gItemIconPalette_Carbos,
+    },
+
+    
+	[ITEM_HEROIN] = //unused
+    {
+        .name = ITEM_NAME("Heroin"),
+        .pluralName = ITEM_PLURAL_NAME("Heroin"),
+        .price = 10000,
+        .holdEffect = HOLD_EFFECT_STEROIDS,
+        .holdEffectParam = 1,
+        .description = COMPOUND_STRING(
+            "Sharply raises Speed,\n"
+            "but confuses. Usable\n"
+            "once only."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_HELD_ITEM,
+        .type = ITEM_USE_BAG_MENU,
+        .flingPower = 10,
+        .iconPic = gItemIcon_Sand,
+        .iconPalette = gItemIconPalette_Star,
     },
 };
 

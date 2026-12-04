@@ -310,8 +310,10 @@ BlackthornCooltrainerF1Text:
 	.string "Isn't that great?$"
 
 BlackthornYoungsterText:
-	.string "Dragon masters all come from the city\n"
-	.string "of Blackthorn.$"
+	.string "You know why it's called\n"
+	.string "Blackthorn?\p"
+	.string "Because of the black thorns.\p"
+	.string "There, wasn't that interesting?$"
 
 BlackthornCity_MeetSantosText:
 	.string "Santos: …\p"
@@ -337,7 +339,8 @@ BlackthornCity_SantosNopeText:
 
 BlackthornCooltrainerF2Text:
 	.string "Wow, you came through the Ice Path?\p"
-	.string "You must be a real hotshot trainer!$"
+	.string "You must be real cold.\p"
+	.string "Brrr…$"
 
 BlackthornCitySignText:
 	.string "Blackthorn City\p"

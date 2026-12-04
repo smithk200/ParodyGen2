@@ -379,6 +379,12 @@ const struct PokeBallSprite gPokeBalls[POKEBALL_COUNT] =
         POKE_BALL_SPRITE(GFX_TAG_CHERISH_BALL, gBallGfx_Cherish, gBallPal_Cherish),
         .itemId = ITEM_CHERISH_BALL,
     },
+    
+    [BALL_JUNK] =
+    {
+        POKE_BALL_SPRITE(GFX_TAG_CHERISH_BALL, gBallGfx_Junk, gBallPal_Junk),
+        .itemId = ITEM_JUNK_BALL,
+    },  
 };
 
 u8 DoPokeballSendOutAnimation(enum BattlerId battler, s16 pan, u8 kindOfThrow)

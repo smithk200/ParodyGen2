@@ -50,31 +50,9 @@ EcruteakCity_Gym_EventScript_Martha::
 	msgbox MediumMarthaAfterBattleText, MSGBOX_AUTOCLOSE
 	end
 
-EcruteakCity_Gym_EventScript_Grace::
-	trainerbattle_single TRAINER_ADVANCE MediumGraceSeenText, MediumGraceBeatenText
-	msgbox MediumGraceAfterBattleText, MSGBOX_AUTOCLOSE
-	end
-
-EcruteakCity_Gym_EventScript_Morty::
-	lock
-	faceplayer
-	goto_if_set FLAG_DEFEATED_ECRUTEAK_CITY_GYM, EcruteakCity_Gym_EventScript_Morty_Defeated
-	msgbox MortyIntroText, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_MORTY_1, MortyWinLossText
-	message Text_ReceivedFogBadge
-	waitmessage
-	call Common_EventScript_PlayGymBadgeFanfare
-	msgbox MortyText_FogBadgeSpeech, MSGBOX_DEFAULT
-	setflag FLAG_BADGE04_GET
-	setflag FLAG_DEFEATED_ECRUTEAK_CITY_GYM
-	addvar VAR_NUM_BADGES, 1
-	setvar VAR_0x8008, 4
-	call Common_EventScript_SetGymTrainers
-	giveitem ITEM_TM_SHADOW_BALL
-	msgbox MortyText_ShadowBallSpeech, MSGBOX_DEFAULT
-	setvar VAR_ECRUTEAK_CITY_STATE, 4
-	closemessage
-	release
+EcruteakCity_Gym_EventScript_Advance::
+	trainerbattle_single TRAINER_ADVANCE MediumAdvanceSeenText, MediumAdvanceBeatenText
+	msgbox MediumAdvanceAfterBattleText, MSGBOX_AUTOCLOSE
 	end
 
 EcruteakCity_Gym_EventScript_Morty_Defeated::
@@ -104,24 +82,6 @@ EcruteakCity_Gym_Text_GymStatueCertified:
 	.string "Ecruteak City Pokémon Gym\p"
 	.string "Rick and Morty's Certified Trainers:\n"
 	.string "Fry, {PLAYER}$"
-
-MortyIntroText:
-	.string "Rick: I'm Rick, master of ghost-types\n"
-	.string "'n' shit.\p"
-	.string "I don't really care anymore.\p"
-	.string "(drinks)\p"
-	.string "Morty: Aw, jeez, Rick, stop\n"
-	.string "drinking!\p"
-	.string "Anyway, I'm Morty, and this is\n"
-	.string "my grandpa Rick!\p"
-	.string "We've trained together for\n"
-	.string "many years, and we've been\l"
-	.string "through thick and thin!\p"
-	.string "Are you ready?\p"
-	.string "Rick: Lemme finish drinking\n"
-	.string "my beer, Morty!\np"
-	.string "Ah, whatever.\p"
-	.string "Pickle Rick!!!!$"
 
 MortyWinLossText:
 	.string "We're not good enough yet…\p"
@@ -186,7 +146,9 @@ SagePingBeatenText:
 SagePingAfterBattleText:
 	.string "We use Ghost-type Pokémon.\p"
 	.string "No Normal-type attacks can\n"
-	.string "harm them!$"
+	.string "harm them!\p"
+	.string "Unless your Pokémon have the\n"
+	.string "Scrappy ability.$"
 
 MediumMarthaSeenText:
 	.string "I shall win!$"
@@ -198,7 +160,7 @@ MediumMarthaAfterBattleText:
 	.string "The one who wants to win the\n"
 	.string "most is the one who will!$"
 
-MediumGraceSeenText:
+MediumAdvanceSeenText:
 	.string "I'm a tool!\p"
 	.string "No, not THAT kind of tool!\p"
 	.string "I'm a development tool!\p"
@@ -206,10 +168,10 @@ MediumGraceSeenText:
 	.string "I'm the best there is in binary\n"
 	.string "hacking!$"
 
-MediumGraceBeatenText:
+MediumAdvanceBeatenText:
 	.string "Wha-what?$"
 
-MediumGraceAfterBattleText:
+MediumAdvanceAfterBattleText:
 	.string "Well, I know that decomps are the\n"
 	.string "premier way to hack.\p"
 	.string "But they require such a large\n"

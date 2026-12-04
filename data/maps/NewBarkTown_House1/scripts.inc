@@ -62,7 +62,7 @@ NewBarkTown_House1_Text_FatherTakeGoodCareOfMachop:
 	.string "Take good care of Machop!$"
 
 NewBarkTown_House1_Text_NeighborsDaughter:
-	.string "Pikachu is an evolved Pokémon.\p"
+	.string "Pikachu is a Pokémon.\p"
 	.string "I was amazed by Prof. Elm's\n"
 	.string "findings.\p"
 	.string "He's so famous for his research\n"

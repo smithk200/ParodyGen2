@@ -63,6 +63,8 @@ extern const u32 gBallGfx_Beast[];
 extern const u16 gBallPal_Beast[];
 extern const u32 gBallGfx_Cherish[];
 extern const u16 gBallPal_Cherish[];
+extern const u32 gBallGfx_Junk[];
+extern const u16 gBallPal_Junk[];
 extern const u32 gOpenPokeballGfx[];
 
 // Pokémon gfx
@@ -403,6 +405,7 @@ extern const u16 gBattleEnvironmentPalette_Frontier_2[];
 extern const u16 gBattleEnvironmentPalette_StadiumLeader[];
 
 extern const u16 gBattleEnvironmentPalette_PeterGriffinsHouse[];
+extern const u16 gBattleEnvironmentPalette_PeterGriffinsHouse2[]; //to distinguish cutaway gag effect from peter's fight
 extern const u32 gBattleEnvironmentTiles_PeterGriffinsHouse[];
 extern const u32 gBattleEnvironmentTilemap_PeterGriffinsHouse[];
 
@@ -412,6 +415,17 @@ extern const u32 gBattleEnvironmentTilemap_IceCave[];
 extern const u32 gBattleEnvironmentAnimTiles_IceCave[];
 extern const u32 gBattleEnvironmentAnimTilemap_IceCave[];
 
+extern const u16 gBattleEnvironmentPalette_MountainSnow[];
+extern const u32 gBattleEnvironmentTiles_MountainSnow[];
+extern const u32 gBattleEnvironmentTilemap_MountainSnow[];
+extern const u32 gBattleEnvironmentAnimTiles_MountainSnow[];
+extern const u32 gBattleEnvironmentAnimTilemap_MountainSnow[];
+
+extern const u16 gBattleEnvironmentPalette_MountainSnow2[];
+extern const u32 gBattleEnvironmentTiles_MountainSnow2[];
+extern const u32 gBattleEnvironmentTilemap_MountainSnow2[];
+extern const u32 gBattleEnvironmentAnimTiles_MountainSnow2[];
+extern const u32 gBattleEnvironmentAnimTilemap_MountainSnow2[];
 
 // Pokédex
 extern const u32 gPokedexInterface_Gfx[];
@@ -549,6 +563,8 @@ extern const u32 gItemIcon_BeastBall[];
 extern const u16 gItemIconPalette_BeastBall[];
 extern const u32 gItemIcon_CherishBall[];
 extern const u16 gItemIconPalette_CherishBall[];
+extern const u32 gItemIcon_JunkBall[];
+extern const u16 gItemIconPalette_JunkBall[];
 // Medicine
 extern const u32 gItemIcon_Potion[];
 extern const u16 gItemIconPalette_Potion[];
@@ -3613,5 +3629,8 @@ extern const u16 gItemIconPalette_CapCandy[];
 
 extern const u32 gItemIcon_SteamedHams[];
 extern const u16 gItemIconPalette_SteamedHams[];
+
+extern const u32 gItemIcon_Weed[];
+extern const u16 gItemIconPalette_Weed[];
 
 #endif //GUARD_GRAPHICS_H

@@ -20,12 +20,16 @@ MahoganyTown_House1_EventScript_TeacherDuring::
 MahoganyRedGyaradosHouse_Text_BlackBelt:
     .string "I heard that a red Gyarados appeared\n"
     .string "at the Lake.\p"
-    .string "That's odd, since even ordinary\n"
-    .string "Gyarados are rare in that lake…$"
+    .string "I think they call it a “shiny”.\p"
+    .string "That's what it's called, right?$"
 
 MahoganyRedGyaradosHouse_Text_Teacher:
-    .string "My favorite radio program? I'd say\n"
-    .string "Pokémon Music.$"
+    .string "My favorite radio program?\p"
+    .string "It's been forever since I listened\n"
+    .string "to radio!\p"
+    .string "I just prefer the music to be\n"
+    .string "beamed directly to my brain,\l"
+    .string "thank you very much.$"
 
 MahoganyRedGyaradosHouse_Text_Teacher_Rockets:
     .string "I've been hearing laughter on the\n"

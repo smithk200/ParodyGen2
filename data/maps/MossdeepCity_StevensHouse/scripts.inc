@@ -155,7 +155,7 @@ MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
 	.string "This is my token of appreciation.\n"
 	.string "It's the Hidden Machine Dive.\p"
 	.string "No need to be shy--you've earned\n"
-	.string "this Hm.$"
+	.string "this HM.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
 	.string "Steven: While you're using Surf, you\n"

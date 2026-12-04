@@ -102,11 +102,15 @@ Route32_EventScript_SlowpokeTail_TriggerRight::
 	goto Route32_EventScript_SlowpokeTail_Trigger
 
 Route32_EventScript_SlowpokeTail_Trigger::
+	showmoneybox 0, 0
 	msgbox Route32_Text_SlowpokeTailOffer, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_SlowpokeTail_Trigger2
-	msgbox Route32_Text_RefusedSlowpokeTail, MSGBOX_DEFAULT
+	checkmoney 1000
+	goto_if_eq VAR_RESULT, FALSE, Route32_EventScript_SlowpokeTail_Trigger2
+	removemoney 1000
+	msgbox Route32_Text_AcceptedMagicMushrooms, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_SLOWPOKE_TAIL, 1
+	hidemoneybox
 	release
 	end	
 Route32_EventScript_SlowpokeTail_Trigger2::
@@ -133,16 +137,21 @@ Route32_EventScript_Movement_Right::
 	turnobject LOCALID_SLOWPOKETAIL_MAN, DIR_EAST
 	return 	
 
-Route32_EventScript_SlowpokeTail::
+Route32_EventScript_MagicMushrooms::
 	lock
 	faceplayer
+	showmoneybox 0, 0
 	msgbox Route32_Text_SlowpokeTailOffer, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, TRUE, Route32_EventScript_SlowpokeTail2
-	msgbox Route32_Text_RefusedSlowpokeTail, MSGBOX_DEFAULT
+	checkmoney 1000
+	goto_if_eq VAR_RESULT, FALSE, Route32_EventScript_MagicMushroomsGuy_Broke
+	removemoney 1000
+	msgbox Route32_Text_AcceptedMagicMushrooms, MSGBOX_DEFAULT
+	hidemoneybox
 	closemessage
 	release
 	end
-Route32_EventScript_SlowpokeTail2::
+
+Route32_EventScript_MagicMushroomsGuy_Broke::
 	msgbox Route32_Text_ThoughtKidsLoaded, MSGBOX_DEFAULT
 	closemessage
 	release
@@ -232,8 +241,30 @@ Route32_EventScript_BaldingManCheck::
 	goto_if_unset FLAG_HIDE_SPROUT_TOWER_SILVER, Route32_EventScript_BaldingManTower
 	goto_if_unset FLAG_DEFEATED_VIOLET_GYM, Route32_EventScript_BaldingManGym
 	goto_if_unset FLAG_RECEIVED_TOGEPI_EGG, Route32_EventScript_BaldingManEgg
+	goto_if_eq VAR_STARTER_MON, 0, Route32_EventScript_BaldingManGiveMiracleSeed
+	goto_if_eq VAR_STARTER_MON, 1, Route32_EventScript_BaldingManGiveCharcoal
+	goto_if_eq VAR_STARTER_MON, 2, Route32_EventScript_BaldingManGiveMysticWater
+	end
+
+Route32_EventScript_BaldingManGiveMiracleSeed::
 	msgbox Route32_Text_CooltrainerM_HaveThisSeed, MSGBOX_DEFAULT
 	giveitem ITEM_MIRACLE_SEED
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	closemessage
+	setvar VAR_VIOLET_CITY_STATE, 5
+	release
+	end
+Route32_EventScript_BaldingManGiveCharcoal::
+	msgbox Route32_Text_CooltrainerM_HaveThisCharcoal, MSGBOX_DEFAULT
+	giveitem ITEM_CHARCOAL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	closemessage
+	setvar VAR_VIOLET_CITY_STATE, 5
+	release
+	end
+Route32_EventScript_BaldingManGiveMysticWater::
+	msgbox Route32_Text_CooltrainerM_HaveThisMysticWater, MSGBOX_DEFAULT
+	giveitem ITEM_MYSTIC_WATER
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	closemessage
 	setvar VAR_VIOLET_CITY_STATE, 5
@@ -358,35 +389,58 @@ Route32_Text_CooltrainerM_HaveThisSeed:
 	.string "It increases the power of Grass-\n"
 	.string "type moves.$"
 
+Route32_Text_CooltrainerM_HaveThisCharcoal:
+	.string "You have some good Pokémon there.\n"
+	.string "It must be from the training you\p"
+	.string "gave them around Violet City.\n"
+	.string "The training at the Gym must have\p"
+	.string "been especially helpful. As a\n"
+	.string "souvenir of Violet City, take this.\p"
+	.string "It increases the power of Fire-\n"
+	.string "type moves.$"
+
+Route32_Text_CooltrainerM_HaveThisMysticWater:
+	.string "You have some good Pokémon there.\n"
+	.string "It must be from the training you\p"
+	.string "gave them around Violet City.\n"
+	.string "The training at the Gym must have\p"
+	.string "been especially helpful. As a\n"
+	.string "souvenir of Violet City, take this.\p"
+	.string "It increases the power of Water-\n"
+	.string "type moves.$"
+
 Route32_Text_CooltrainerM_Experiences:
 	.string "Your experiences in Violet City\n"
 	.string "should be useful for your journey.$"
 
 Route32_Text_SlowpokeTailOffer:
-	.string "How would you like to have this\n"
-	.string "tasty, nutritious Slowpoke Tail?\p"
+	.string "How would you like to have these\n"
+	.string "tasty, nutritious magic mushrooms?\p"
 	.string "For you right now, just\n"
-	.string "¥1,000,000!\p"
+	.string "¥1,000!\p"
 	.string "You'll want this!$"
 
 Route32_Text_ThoughtKidsLoaded:
-	.string "Tch! I thought kids\n"
-	.string "these days were loaded…$"
+	.string "Hey!\n"
+	.string "You're fucking broke!$"
 
-Route32_Text_RefusedSlowpokeTail:
-	.string "You don't want it?\n"
-	.string "Then scram. Shoo!$"
+Route32_Text_AcceptedMagicMushrooms:
+	.string "I guarantee your Pokémon\n"
+	.string "will love them!$"
 
 Route32_Text_FisherJustin_Seen:
-	.string "Whoa!\p"
-	.string "You made me lose that fish!$"
+	.string "I love fishing!\p"
+	.string "The only thing I do is fish!\p"
+	.string "And yet my wife asks me why I'm\n"
+	.string "constantly broke…$"
 
 Route32_Text_FisherJustin_Beaten:
-	.string "Sploosh!$"
+	.string "And there goes my money…$"
 
 Route32_Text_FisherJustin_After:
-	.string "Calm, collected… The essence of\n"
-	.string "fishing and Pokémon is the same.$"
+	.string "Great, now I just lost what little\n"
+	.string "money I had.\p"
+	.string "My wife's gonna get me for sure!$"
 
 Route32_Text_FisherRalph1_Seen:
 	.string "I'm really good at both\n"
@@ -394,43 +448,44 @@ Route32_Text_FisherRalph1_Seen:
 	.string "I'm not about to lose to any kid!$"
 
 Route32_Text_FisherRalph1_Beaten:
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "Well, maybe I'm not good at Pokémon…$"
 
 Route32_Text_FisherRalph1_After:
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "Pokémon are lifelong friends!$"
+	.string "You know, maybe I should only\n"
+	.string "focus on fishing.\p"
+	.string "Pokémon is too hard for someone like me.$"
 
 Route32_Text_FisherHenry_Seen:
-	.string "My Pokémon? Freshly caught!$"
+	.string "Wubble doo?$"
 
 Route32_Text_FisherHenry_Beaten:
-	.string "Splash?$"
+	.string "Waddle dee?$"
 
 Route32_Text_FisherHenry_After:
-	.string "Freshly caught Pokémon are\n"
-	.string "no match for properly raised ones.$"
+	.string "Hubba wubba bubble gum?$"
 
 Route32_Text_YoungsterAlbert_Seen:
-	.string "I haven't seen you around before.\n"
-	.string "So you think you are pretty tough?$"
-
-Route32_Text_YoungsterAlbert_Beaten:
-	.string "You're strong!$"
-
-Route32_Text_YoungsterAlbert_After:
 	.string "I'm going to try to be the\n"
 	.string "best with my favorites.\p"
-	.string "I'm not using the same tough\n"
-	.string "Pokémon as everyone else.$"
+	.string "I really love cute Pokémon.\p"
+	.string "Will I win?$"
+
+Route32_Text_YoungsterAlbert_Beaten:
+	.string "Hahaha!\n"
+	.string "I lost, but I don't care!$"
+
+Route32_Text_YoungsterAlbert_After:
+	.string "I'm going to the Violet City\n"
+	.string "Gym to beat Damian with my\l"
+	.string "cute Pokémon.\p"
+	.string "Aren't they the cutest?$"
 
 Route32_Text_GamerSmallAnt_Seen:
 	.string "Wooper is best boy!!$"
 
 Route32_Text_GamerSmallAnt_Beaten:
 	.string "Aw, dammit!\n"
-	.string "You're good, {PLAYER}$"
+	.string "You're good, {PLAYER}.$"
 
 Route32_Text_GamerSmallAnt_After:
 	.string "Wooper is the best Pokémon!\n"
@@ -446,7 +501,7 @@ Route32_Text_CamperRoland_Beaten:
 	.string "I'm gonna KICK your ass!$"
 
 Route32_Text_CamperRoland_After:
-	.string "IOh no…\n"
+	.string "Oh no…\n"
 	.string "They're going to unwind me…\p"
 	.string "That's when they strip you of your\n"
 	.string "internal organs.\p"
@@ -455,8 +510,8 @@ Route32_Text_CamperRoland_After:
 
 Route32_Text_PicnickerLiz1_Seen:
 	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "What? Battle? I'm on the phone.\n"
+	.string "Ugh, make it fast…$"
 
 Route32_Text_PicnickerLiz1_Beaten:
 	.string "Oh, fuck you!\p"
@@ -468,24 +523,30 @@ Route32_Text_PicnickerLiz1_After:
 
 Route32_Text_BirdKeeperPeter_Seen:
 	.string "That Badge! It's from Violet City!\n"
-	.string "You beat Damian?$"
+	.string "You beat Damian?\p"
+	.string "Ya know, that badge…\p"
+	.string "It reminds me of that one time where\n"
+	.string "I got a badge at the county fair for\l"
+	.string "baking the best pie.\p"
+	.string "And it was a damn good pie too!$"
 
 Route32_Text_BirdKeeperPeter_Beaten:
-	.string "I know what my weaknesses are.$"
+	.string "Ah, you're not too bad.\n"
+	.string "Who am I kidding?$"
 
 Route32_Text_BirdKeeperPeter_After:
-	.string "I should train again at the\n"
-	.string "Gym in Violet City.$"
+	.string "Maybe I should bring my wife, Lois\n"
+	.string "to the Johto region.\p"
+	.string "I'd bet she love it here!$"
 
 Route32_Text_RoarIntro:
-	.string "Wrooooar! People Run When I\n"
+	.string "WROOOOOOOAR! People Run When I\n"
 	.string "Roar! But You Came Looking!\p"
 	.string "That Pleases Me! Now Take This!$"
 
 Route32_Text_RoarOutro:
-	.string "Wrooooar! It's Roar!\p"
-	.string "Even Pokémon Run From A Good\n"
-	.string "Roar!$"
+	.string "WROOOOOOOAR! It's Roar!\p"
+	.string "Even Pokémon Run From A Good Roar!$"
 
 Route32_Text_MeetFrieda:
 	.string "Frieda: Yahoo!\p"
@@ -524,5 +585,4 @@ Route32_Text_Sign2:
 	.string "East Entrance$"
 
 Route32_Text_Sign3:
-	.string "Union Cave\n"
-	.string "Ahead$"
+	.string "Union Cave Ahead$"

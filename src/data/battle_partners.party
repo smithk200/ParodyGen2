@@ -60,7 +60,7 @@ Nature: Adamant
 - Giga Impact
 - Dragon Claw
 
-=== PARTNER_FRY ===
+=== PARTNER_FRY_DRAGONS_DEN ===
 Name: Fry
 Class: Philip J
 Pic: Fry
@@ -118,3 +118,170 @@ EVs: 128 Atk / 128 Def / 252 Spe
 - Brick Break
 - Slash
 - Howl
+
+=== PARTNER_FRY_LAKE_OF_RAGE ===
+Name: Fry
+Class: Philip J
+Pic: Fry
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Seymour (Obstagoon) (M)
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 67
+EVs: 6 HP / 252 Atk / 252 Spe
+- Obstruct
+- Night Slash
+- Pin Missile
+- Take Down
+
+Torterra @ Miracle Seed
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 68
+EVs: 4 HP / 252 Atk /  252 Spe
+- Crunch
+- Earthquake
+- Seed Bomb
+- Reflect
+
+Mew (M) @ Wise Glasses
+Adamant Nature
+Level: 70
+Ability: Static
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 SpA / 252 Spe
+- Thunderbolt
+- Psychic
+- Dazzling Gleam
+- Nasty Plot
+
+Togekiss
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 71
+EVs: 6 HP / 252 SpA / 252 Spe
+- Air Slash
+- Moonblast
+- Extrasensory
+- Calm Mind
+
+Ampharos (M) @ Magnet
+Adamant Nature
+Level: 73
+Ability: Static
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 6 HP / 252 Atk / 252 Spe
+- Thunderbolt
+- Thunder Wave
+- Ice Punch
+- Cotton Guard
+
+Zamazenta
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Level: 75
+EVs: 128 Atk / 128 Def / 252 Spe
+- Iron Head
+- Brick Break
+- Slash
+- Howl
+
+=== PARTNER_SILVER_TOTODILE ===
+Name: {RIVAL}
+Class: Rival
+Pic: Silver
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Feraligatr (M)
+Level: 60
+Ability: Torrent
+- Ice Fang
+- Slash
+- Aqua Tail
+- Crunch
+
+Crobat (M)
+Level: 58
+Ability: Inner Focus
+- Air Cutter
+- Bite
+- Confuse Ray
+- Toxic
+
+Gengar (M)
+Level: 56
+Ability: Levitate
+- Dark Pulse
+- Confuse Ray
+- Sludge Bomb
+- Shadow Ball
+
+=== PARTNER_SILVER_CHIKORITA ===
+Name: {RIVAL}
+Class: Rival
+Pic: Silver
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+
+Meganium (M)
+Level: 60
+Ability: Overgrow
+- Synthesis
+- Body Slam
+- Petal Dance
+- Light Screen
+
+Crobat (M)
+Level: 58
+Ability: Inner Focus
+- Air Cutter
+- Bite
+- Confuse Ray
+- Toxic
+
+Gengar (M)
+Level: 56
+Ability: Levitate
+- Dark Pulse
+- Confuse Ray
+- Sludge Bomb
+- Shadow Ball
+
+=== PARTNER_SILVER_CYNDAQUIL ===
+Name: {RIVAL}
+Class: Rival
+Pic: Silver
+Gender: Male
+Music: Male
+AI: Basic Trainer
+
+Typhlosion (M)
+Level: 60
+Ability: Blaze
+- Flamethrower
+- Rollout
+- Will-O-Wisp
+- Swift
+
+Crobat (M)
+Level: 58
+Ability: Inner Focus
+- Air Cutter
+- Bite
+- Confuse Ray
+- Toxic
+
+Gengar (M)
+Level: 56
+Ability: Levitate
+- Dark Pulse
+- Confuse Ray
+- Sludge Bomb
+- Shadow Ball

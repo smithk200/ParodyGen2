@@ -18,11 +18,16 @@ OlivineCity_EventScript_PunisherBoy::
 	end
 
 OlivineCity_Text_PunishmentBro:
-	.string "Along the way to Cianwood,\n"
-	.string "there are four deserted islands.\p"
-	.string "Bad kids are taken to those\n"
-	.string "islands as punishment!$"
+	.string "Past Cianwood, there are many\n"
+	.string "islands.\p"
+	.string "They are all inhabited by strange\n"
+	.string "people called “Miis”!\p"
+	.string "The islansds are called “Tomodachis”,\n"
+	.string "I think.$"
 
 OlivineCity_Text_PunishmentBoy:
-	.string "Whenever I get in trouble,\n"
-	.string "big bro always scares me.$"
+	.string "Did you know?\p"
+	.string "Matt, our Gym Leader, used to live on\n"
+	.string "an island called Chr Island.\p"
+	.string "It was named after some guy named\n"
+	.string "Chris, I guess.$"

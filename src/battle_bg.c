@@ -944,12 +944,15 @@ static u8 GetBattleEnvironmentOverride(void)
     else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
     {
         u32 trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
-        if (trainerClass == TRAINER_CLASS_LEADER)
+        if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_LANCE_DRAGONS_DEN_SILVER)
+            return BATTLE_ENVIRONMENT_CAVE;
+        else if (trainerClass == TRAINER_CLASS_LEADER)
             return BATTLE_ENVIRONMENT_LEADER;
         else if ((TRAINER_BATTLE_PARAM.opponentA == TRAINER_FRY_CHIKORITA_EVER_GRANDE) || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_FRY_TOTODILE_EVER_GRANDE) \
             || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_FRY_CYNDAQUIL_EVER_GRANDE))
             return BATTLE_ENVIRONMENT_CHAMPION;
-        else if (trainerClass == TRAINER_CLASS_CHAMPION)
+        else if ((TRAINER_BATTLE_PARAM.opponentA == TRAINER_LANCE_1)
+        || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_LANCE_2))
             return BATTLE_ENVIRONMENT_LANCE;
     }
 

@@ -80,7 +80,7 @@ BlackthornCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
 
 BlackthornCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
 	.string "{STR_VAR_1} knows only one move\n"
-	.string "so it can't be forgotten…$"
+	.string "so it can't be forgotten.$"
 
 BlackthornCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
 	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"

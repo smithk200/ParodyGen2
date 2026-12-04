@@ -67,11 +67,13 @@ Route45_Text_HikerErikSeen:
     .string "been raised properly!$"
 
 Route45_Text_HikerErikBeaten:
-    .string "Oh, I lost that!$"
+    .string "No, they haven't been raised\n"
+    .string "properly, you chud!$"
 
 Route45_Text_HikerErikAfter:
-    .string "I'll head back to Blackthorn's\n"
-    .string "Ice Path and train some more.$"
+    .string "Your Pokémon can only be raised\n"
+    .string "properly if they lose to mine in\l"
+    .string "battle.$"
 
 Route45_Text_HikerMichaelSeen:
     .string "Yo! You're spunky! But you know\n"
@@ -83,34 +85,39 @@ Route45_Text_HikerMichaelBeaten:
     .string "My Pokémon weren't spunky enough!$"
 
 Route45_Text_HikerMichaelAfter:
-    .string "Boy, do I love Hp Up! Mmmm, yum!\p"
-    .string "I keep drinking my Pokémon's!\p"
-    .string "I can't help it!$"
+    .string "Boy, do I love HP Up! Mmmm, yum!\p"
+    .string "Though I feel a little queasy after!\n"
+    .string "drinking it…\p"
+    .string "That stuff isn't for humans!$"
 
 Route45_Text_HikerParrySeen:
-    .string "My Pokémon are power packed!$"
+    .string "Did you know?\p"
+    .string "The first five letters of the\n"
+    .string "alphabet are A, B, C, D, and E!$"
 
 Route45_Text_HikerParryBeaten:
-    .string "Wahahah! I'm the big loser!$"
+    .string "Waah! I lost!$"
 
 Route45_Text_HikerParryAfter:
     .string "I'm not much good at thinking,\n"
     .string "see?\p"
-    .string "So, I just plow ahead with power!$"
-
+    .string "Acutally, I never passed kindergarten…$"
 
 Route45_Text_HikerTimothySeen:
     .string "Why do I climb mountains?\p"
     .string "Because they're there.\p"
     .string "Why do I train Pokémon?\p"
+    .string "Because they're there!\p"
+    .string "Why do I smoke cigars?\p"
     .string "Because they're there!$"
 
 Route45_Text_HikerTimothyBeaten:
-    .string "Losses… They're there too!$"
+    .string "Losses… They're there too!\p"
+    .string "And so is my ass!"
 
 Route45_Text_HikerTimothyAfter:
     .string "The best thing to ever happen to\n"
-    .string "me was discovering Pokémon.$"
+    .string "me was smoking my first cigar.$"
 
 Route45_Text_HikerParryGivesIron:
     .string "I just can't find a way to win!\p"
@@ -142,21 +149,23 @@ Route45_Text_BlackbeltKenjiNight:
 
 Route45_Text_CooltrainermRyanSeen:
     .string "What are your thoughts on\n"
-    .string "raising Pokémon?$"
+    .string "raisin Pokémon?\p"
+    .string "Oh, I guess there aren't any.$"
 
 Route45_Text_CooltrainermRyanBeaten:
-    .string "You've won my respect.$"
+    .string "You worm!\p"
+    .string "I'm not giving you my respect!$"
 
 Route45_Text_CooltrainermRyanAfter:
-    .string "I see you're raising your Pokémon\n"
-    .string "with care.\p"
-    .string "The bond you build will save you\n"
-    .string "in tough situations.$"
+    .string "Fuck you!\p"
+    .string "I'm going down to Minnesota State\n"
+    .string "after I get over this loss!$"
 
 Route45_Text_CooltrainerfKellySeen:
     .string "What is your battle strategy?\p"
-    .string "It is foolish to use strong moves\n"
-    .string "indiscriminately.$"
+    .string "Mine is to use moves that aren't\n"
+    .string "the most accurate, but they're\l"
+    .string "powerful.$"
 
 Route45_Text_CooltrainerfKellyBeaten:
     .string "Fine. I lost.$"
@@ -165,7 +174,7 @@ Route45_Text_CooltrainerfKellyAfter:
     .string "I'm not in favor of overly\n"
     .string "powerful moves.\p"
     .string "I want to win, but I also don't\n"
-    .string "want to harm Pokémon.$"
+    .string "want warm Pokémon.$"
 
 Route45_Text_CamperQuentinSeen:
     .string "I'm really, really tough!$"

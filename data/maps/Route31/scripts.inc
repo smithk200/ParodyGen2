@@ -103,7 +103,9 @@ Route31_Text_BugCatcherWade1_After:
 	.string "You can catch Pokémon even if\n"
 	.string "you have six with you.\p"
 	.string "If you catch one, it'll go to\n"
-	.string "your Box automatically.$"
+	.string "your Box automatically.\p"
+	.string "But how would I know?\n"
+	.string "I onlt have two Pokémon!$"
 
 Route31_Text_SleepyMan:
 	.string "… Hnuurg… Huh?\p"

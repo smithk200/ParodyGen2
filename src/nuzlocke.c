@@ -110,6 +110,7 @@ static u16 GetNuzlockeLocationId(u16 currLocation)
     case MAPSEC_JAGGED_PASS:
     case MAPSEC_SEALED_CHAMBER:
     case MAPSEC_SCORCHED_SLAB:
+    case MAPSEC_PAXTON_CAVE:
         return currLocation;
         
     // Underwater areas consolidated with their surface counterparts

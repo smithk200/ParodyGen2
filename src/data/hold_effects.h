@@ -611,4 +611,36 @@ const struct HoldEffectInfo gHoldEffectsInfo[HOLD_EFFECT_COUNT] =
     {
         .corruptOrbEndTurn = TRUE,
     },
+
+    [HOLD_EFFECT_COCAINE] =
+    {
+        .onTargetAfterHit = TRUE,
+        .onSwitchIn = TRUE,
+        .onHpThreshold = TRUE,
+    },
+    [HOLD_EFFECT_STEROIDS] =
+    {
+        .onTargetAfterHit = TRUE,
+        .onSwitchIn = TRUE,
+        .onHpThreshold = TRUE,
+    },
+    [HOLD_EFFECT_MARIJUANA] =
+    {
+        .onTargetAfterHit = TRUE,
+        .onSwitchIn = TRUE,
+        .onHpThreshold = TRUE,
+    },
+    [HOLD_EFFECT_PILLS] =
+    {
+        .onTargetAfterHit = TRUE,
+        .onSwitchIn = TRUE,
+        .onHpThreshold = TRUE,
+    },
+    [HOLD_EFFECT_MUSHROOMS] =
+    {
+        .onTargetAfterHit = TRUE,
+        .onSwitchIn = TRUE,
+        .onHpThreshold = TRUE,
+    },
+
 };

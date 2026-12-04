@@ -1320,5 +1320,5 @@ SlateportCity_Text_TakingBattleTentChallenge:
 
 SlateportCity_Text_GymSign:
 	.string "Slateport City Gym\n"
-	.string "Leader: Wallace\p"
-	.string "The graceful Water-type master!$"
+	.string "Leader: Marnie\p"
+	.string "Dark types are cool, I guess…$"

@@ -111,7 +111,7 @@ CharcoalKiln_Text_Apprentice3:
 
 CharcoalKiln_Text_Apprentice4:
 	.string "The Slowpoke came back, and you even\n"
-	.string "found Farfetch'D.\p"
+	.string "found Farfetch'd.\p"
 	.string "You're the coolest, man!$"
 
 CharcoalKiln_Text_Farfetchd:

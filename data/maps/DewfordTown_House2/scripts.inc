@@ -27,7 +27,7 @@ DewfordTown_House2_EventScript_Boy::
 	end
 
 DewfordTown_House2_Text_WantYouToHaveSilkScarf:
-	.string "Gorge your eyes on this!\p"
+	.string "George, look at this!\p"
 	.string "It's a Silk Scarf. It's right at the\n"
 	.string "cutting edge of fashion, yeah!\p"
 	.string "Oh, I can see your eyes twinkling!\n"
@@ -37,9 +37,9 @@ DewfordTown_House2_Text_WantYouToHaveSilkScarf:
 
 DewfordTown_House2_Text_NoRoom:
 	.string "Oh, you don't have room?\p"
-	.string "Now, listen tight, this Scarf is a must-\n"
-	.string "have! Why, I would sell all my items\l"
-	.string "in order to get it!$"
+	.string "Eh, it's not that valuable anyway.\p"
+	.string "Though you should empty out your bag,\n"
+	.string "it's quite full.$"
 
 DewfordTown_House2_Text_ExplainSilkScarf:
 	.string "The Silk Scarf raises the power of\n"
@@ -51,7 +51,7 @@ DewfordTown_House2_Text_BrawlySoCool:
 	.string "Wow, you bothered to cross the sea\n"
 	.string "to visit Dewford?\p"
 	.string "Did you maybe come here because you\n"
-	.string "heard about Brawly?\p"
-	.string "He's so cool…\n"
-	.string "Everyone idolizes him.$"
+	.string "heard about the crack?\p"
+	.string "It's so cool…\p"
+	.string "But it's highly addictive.$"
 

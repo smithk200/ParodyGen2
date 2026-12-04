@@ -93,6 +93,7 @@ MauvilleCity_Gym_EventScript_EllaDefeated::
 	setflag FLAG_BADGE18_GET
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox MauvilleCity_Gym_Text_EllaPostBattle, MSGBOX_AUTOCLOSE
+	clearflag FLAG_HIDE_WATTSON_MAUVILLE
 	closemessage
 	release
 	end

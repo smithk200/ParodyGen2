@@ -347,7 +347,8 @@ Route39_EventScript_Sign2::
 
 Route39_Text_MoomooFarmSign:
 	.string "Moomoo Farm\p"
-	.string "Enjoy Our Fresh and Tasty Milk$"
+	.string "Enjoy Our Frish and Tassty Mlk\p"
+	.string "Witch Comez Frum Cowz.$"
 
 Route39_EventScript_Sign3::
 	lock
@@ -358,9 +359,10 @@ Route39_EventScript_Sign3::
 
 Route39_Text_TrainerTips:
 	.string "Trainer Tips\p"
-	.string "Use Headbutt on trees to shake\n"
-	.string "Pokémon out.\p"
-	.string "Different kinds of Pokémon\n"
-	.string "drop out of trees.\p"
-	.string "Use Headbutt on any tree\n"
-	.string "you see!$"
+	.string "If you haven't figured out by\n"
+	.string "now, this game is much harder than\l"
+	.string "any mainline Pokémon game.\p"
+	.string "Don't like how hard it is?\n"
+	.string "Git gud.\p"
+	.string "Also, if you Nuzlocke this game,\n"
+	.string "do so at your own risk!$"

@@ -34201,38 +34201,38 @@
             "mons": [
               {
                 "min_level": 5,
-                "max_level": 8,
+                "max_level": 7,
                 "species": "SPECIES_ROOKIDEE"
               },
               {
                 "min_level": 6,
-                "max_level": 9,
-                "species": "SPECIES_NICKIT"
+                "max_level": 7,
+                "species": "SPECIES_SKWOVET"
               },
               {
                 "min_level": 5,
-                "max_level": 8,
+                "max_level": 7,
                 "species": "SPECIES_GOSSIFLEUR"
               },
               {
                 "min_level": 6,
-                "max_level": 9,
+                "max_level": 7,
                 "species": "SPECIES_BLIPBUG"
               },
               {
                 "min_level": 5,
-                "max_level": 8,
-                "species": "SPECIES_HATENNA"
+                "max_level": 7,
+                "species": "SPECIES_NICKIT"
               },
               {
                 "min_level": 6,
-                "max_level": 9,
+                "max_level": 7,
                 "species": "SPECIES_CHEWTLE"
               },
               {
                 "min_level": 5,
-                "max_level": 8,
-                "species": "SPECIES_SKWOVET"
+                "max_level": 7,
+                "species": "SPECIES_BLIPBUG"
               },
               {
                 "min_level": 6,
@@ -34242,7 +34242,7 @@
               {
                 "min_level": 5,
                 "max_level": 8,
-                "species": "SPECIES_SKWOVET"
+                "species": "SPECIES_BLIPBUG"
               },
               {
                 "min_level": 6,
@@ -34251,7 +34251,7 @@
               },
               {
                 "min_level": 5,
-                "max_level": 9,
+                "max_level": 8,
                 "species": "SPECIES_GOSSIFLEUR"
               },
               {
@@ -34589,7 +34589,7 @@
             "mons": [
               {
                 "min_level": 4,
-                "max_level": 4,
+                "max_level": 5,
                 "species": "SPECIES_ZIGZAGOON"
               },
               {
@@ -34599,13 +34599,13 @@
               },
               {
                 "min_level": 4,
-                "max_level": 4,
-                "species": "SPECIES_NINCADA"
+                "max_level": 5,
+                "species": "SPECIES_POOCHYENA"
               },
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_POOCHYENA"
+                "species": "SPECIES_SHROOMISH"
               },
               {
                 "min_level": 5,
@@ -34615,7 +34615,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_LOTAD"
+                "species": "SPECIES_SHROOMISH"
               },
               {
                 "min_level": 5,
@@ -34629,7 +34629,7 @@
               },
               {
                 "min_level": 4,
-                "max_level": 4,
+                "max_level": 5,
                 "species": "SPECIES_NINCADA"
               },
               {
@@ -34639,12 +34639,12 @@
               },
               {
                 "min_level": 4,
-                "max_level": 4,
+                "max_level": 5,
                 "species": "SPECIES_RALTS"
               },
               {
                 "min_level": 5,
-                "max_level": 5,
+                "max_level": 7,
                 "species": "SPECIES_ZIGZAGOON"
               }
             ]
@@ -35393,12 +35393,12 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_LITLEO"
+                "species": "SPECIES_SKIDDO"
               },
               {
                 "min_level": 5,
                 "max_level": 6,
-                "species": "SPECIES_SKIDDO"
+                "species": "SPECIES_LITLEO"
               },
               {
                 "min_level": 4,
@@ -35616,22 +35616,22 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_UNOWN"
+                "species": "SPECIES_YAMASK"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_UNOWN"
+                "species": "SPECIES_SIGILYPH"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_UNOWN"
+                "species": "SPECIES_YAMASK_GALAR"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_UNOWN"
+                "species": "SPECIES_YAMASK_GALAR"
               },
               {
                 "min_level": 5,
@@ -35998,7 +35998,7 @@
               {
                 "min_level": 15,
                 "max_level": 18,
-                "species": "SPECIES_NACLI"
+                "species": "SPECIES_KRICKETOT"
               },
               {
                 "min_level": 15,
@@ -36843,7 +36843,7 @@
               {
                 "min_level": 15,
                 "max_level": 20,
-                "species": "SPECIES_SNOM"
+                "species": "SPECIES_FURFROU"
               },
               {
                 "min_level": 15,
@@ -36853,7 +36853,7 @@
               {
                 "min_level": 15,
                 "max_level": 20,
-                "species": "SPECIES_EISCUE"
+                "species": "SPECIES_GROWLITHE"
               },
               {
                 "min_level": 15,
@@ -47507,7 +47507,7 @@
               {
                 "min_level": 54,
                 "max_level": 58,
-                "species": "SPECIES_GIGALITH"
+                "species": "SPECIES_BOLDORE"
               },
               {
                 "min_level": 54,
@@ -48586,17 +48586,17 @@
               {
                 "min_level": 5,
                 "max_level": 14,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_BASCULIN"
               },
               {
                 "min_level": 5,
                 "max_level": 14,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_BASCULIN"
               },
               {
                 "min_level": 5,
                 "max_level": 14,
-                "species": "SPECIES_PSYDUCK"
+                "species": "SPECIES_BASCULIN"
               },
               {
                 "min_level": 10,
@@ -51255,12 +51255,12 @@
               {
                 "min_level": 50,
                 "max_level": 60,
-                "species": "SPECIES_NIDORINO"
+                "species": "SPECIES_KARRABLAST"
               },
               {
                 "min_level": 50,
                 "max_level": 60,
-                "species": "SPECIES_NIDORINA"
+                "species": "SPECIES_LITWICK"
               },
               {
                 "min_level": 50,
@@ -51320,12 +51320,12 @@
               {
                 "min_level": 25,
                 "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
                 "min_level": 25,
                 "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
                 "min_level": 25,
@@ -51415,7 +51415,7 @@
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
                 "min_level": 20,
@@ -51430,7 +51430,7 @@
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_QUAGSIRE"
+                "species": "SPECIES_ALOMOMOLA"
               },
               {
                 "min_level": 40,
@@ -51673,12 +51673,12 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINO"
+                "species": "SPECIES_KARRABLAST"
               },
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINA"
+                "species": "SPECIES_CUBCHOO"
               },
               {
                 "min_level": 25,
@@ -51693,12 +51693,12 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINO"
+                "species": "SPECIES_GOLETT"
               },
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINA"
+                "species": "SPECIES_GOLETT"
               },
               {
                 "min_level": 25,
@@ -52389,7 +52389,7 @@
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINO"
+                "species": "SPECIES_RUFFLET"
               },
               {
                 "min_level": 23,
@@ -52404,12 +52404,12 @@
               {
                 "min_level": 25,
                 "max_level": 27,
-                "species": "SPECIES_HOPPIP"
+                "species": "SPECIES_HEATMOR"
               },
               {
                 "min_level": 23,
                 "max_level": 23,
-                "species": "SPECIES_NIDORINO"
+                "species": "SPECIES_DURANT"
               },
               {
                 "min_level": 23,
@@ -68623,6 +68623,282 @@
                 "min_level": 10,
                 "max_level": 20,
                 "species": "SPECIES_EEVEE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_PAXTON_CAVE",
+          "base_label": "gPaxtonCave",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_ONIX"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_ONIX"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ROUTE30_FIELD",
+          "base_label": "gRoute30_Field",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_SHROOMISH"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_CACNEA"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_CACNEA"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_TOEDSCOOL"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_TURTWIG"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_TREECKO"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_SHROOMISH"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_SHROOMISH"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_TOEDSCOOL"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_BULBASAUR"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_BULBASAUR"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_BULBASAUR"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_UNION_CAVE_FIRE_PATH",
+          "base_label": "gUnionCave_FirePath",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_PONYTA"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_LITLEO"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_CHIMCHAR"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_TORCHIC"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_TORKOAL"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_LARVESTA"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_TORKOAL"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_VULPIX"
+              },
+              {
+                "min_level": 8,
+                "max_level": 15,
+                "species": "SPECIES_VULPIX"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_MT_UNION",
+          "base_label": "gMtUnion",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SNOM"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_CETODDLE"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_BERGMITE"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_BERGMITE"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SMOOCHUM"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_EISCUE"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_EISCUE"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SMOOCHUM"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SNORUNT"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SNORUNT"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SNORUNT"
+              },
+              {
+                "min_level": 10,
+                "max_level": 15,
+                "species": "SPECIES_SNORUNT"
               }
             ]
           }

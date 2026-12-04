@@ -907,6 +907,10 @@ const u8 *const gBattleStringsTable[STRINGID_COUNT] =
     [STRINGID_MEGAEVOEVOLVED_CORRUPT]               = COMPOUND_STRING("{B_ATK_NAME_WITH_PREFIX} has Mega Evolved into Corrupt {B_BUFF1}!"),
     [STRINGID_CUTAWAY_GAG]                        = COMPOUND_STRING("This reminds me of that one time…"),
     [STRINGID_SHOWSOVER]                        = COMPOUND_STRING("Show's over, folks."),
+    [STRINGID_PKMN_SNORTED_COCAINE]             = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} snorted the {B_LAST_ITEM}!\p"),
+    [STRINGID_PKMN_TOOK_DRUGS]             = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} took the {B_LAST_ITEM}!\p"),
+    [STRINGID_PKMN_SMOKED_WEED]             = COMPOUND_STRING("{B_SCR_NAME_WITH_PREFIX} smoked the {B_LAST_ITEM}!\p"),
+    [STRINGID_DRUGS_CONFUSE_PKMN]             = COMPOUND_STRING("The {B_LAST_ITEM} made {B_SCR_NAME_WITH_PREFIX2} confused!"),
 };
 
 const u16 gTrainerUsedItemStringIds[] =
@@ -1541,7 +1545,7 @@ const u8 gText_Body[] = _("Body");
 const u8 gText_Judgment[] = _("{B_BUFF1}{CLEAR 13}Judgment{CLEAR 13}{B_BUFF2}");
 static const u8 sText_TwoTrainersSentPkmn[] = _("{B_TRAINER1_NAME_WITH_CLASS} sent out {B_OPPONENT_MON1_NAME}!\p{B_TRAINER2_NAME_WITH_CLASS} sent out {B_OPPONENT_MON2_NAME}!");
 static const u8 sText_Trainer2SentOutPkmn[] = _("{B_TRAINER2_NAME_WITH_CLASS} sent out {B_BUFF1}!");
-static const u8 sText_TwoTrainersWantToBattle[] = _("{B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}!\nwould like to battle!");
+static const u8 sText_TwoTrainersWantToBattle[] = _("{B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}\nwould like to battle!\p");
 static const u8 sText_TwoTrainersWantToBattleNuzlocke[] = _("{B_TRAINER1_NAME_WITH_CLASS} and {B_TRAINER2_NAME_WITH_CLASS}\nare trying to end your run!\p");
 static const u8 sText_InGamePartnerSentOutZGoN[] = _("{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON2_NAME}! Go, {B_PLAYER_MON1_NAME}!");
 static const u8 sText_InGamePartnerSentOutNGoZ[] = _("{B_PARTNER_NAME_WITH_CLASS} sent out {B_PLAYER_MON1_NAME}! Go, {B_PLAYER_MON2_NAME}!");

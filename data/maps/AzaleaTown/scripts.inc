@@ -378,14 +378,18 @@ AzaleaTown_Text_RivalLoss:
 AzaleaTown_Text_Rocket1:
 	.string "It's unsafe to go in there,\n"
 	.string "so I'm standing guard.\p"
-	.string "I'm just doing my good deed!$"
+	.string "I'm just doing my good deed,\n"
+	.string "unlike you.\p"
+	.string "Why don't you just get a job\n"
+	.string "instead of roaming out here on\l"
+	.string "your own!$"
 
 AzaleaTown_Text_Rocket2:
 	.string "We're trying to see if Slowpoke can\n"
 	.string "Mega Evolve into Mega Slowpoke!\p"
 	.string "It's never been done on a Pokémon as\n"
 	.string "weak as Slowpoke, but we'll be the\l"
-	.string "first$"
+	.string "first!$"
 
 AzaleaTown_Text_GrampsBefore:
 	.string "The Slowpoke have disappeared\n"

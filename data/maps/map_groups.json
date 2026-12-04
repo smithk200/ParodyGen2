@@ -33,7 +33,8 @@
     "gMapGroup_Emerald4",
     "gMapGroup_Emerald5",
     "gMapGroup_Alola",
-    "gMapGroup_Grindhaus_Ranch"
+    "gMapGroup_Grindhaus_Ranch",
+    "gMapGroup_Miscellaneous"
   ],
   "gMapGroup_TownsAndRoutes": [
     "NewBarkTown",
@@ -445,7 +446,6 @@
     "VictoryRoadKanto_B1F",
     "VictoryRoadKanto_1F",
     "ViridianForest",
-    "MtMoon_Cave",
     "MtMoon_Outside",
     "RockTunnel_B1F",
     "RockTunnel_1F",
@@ -455,10 +455,6 @@
     "DiglettsCave_EntranceNorth",
     "DiglettsCave_EntranceSouth",
     "DiglettsCave_Tunnel",
-    "SeafoamIslands_1F",
-    "SeafoamIslands_Gym",
-    "SeafoamIslands_B1F",
-    "SeafoamIslands_SecretCave",
     "MtSilver_Outside",
     "MtSilver_1F_ItemRoom",
     "MtSilver_1F_WaterfallRoom",
@@ -480,14 +476,20 @@
     "RuinsOfAlph_WordsRoom4",
     "Route19_Cave",
     "DragonsDen_UpperLevel",
-    "DragonsDen_UpperLevel2"
+    "DragonsDen_UpperLevel2",
+    "PaxtonCave",
+    "UnionCave_FirePath",
+    "MtUnion"
   ],
   "gMapGroup_IndoorDynamic": [
     "IcePath_1F",
     "IcePath_B1F",
     "IcePath_B2F",
     "IcePath_B3F",
-    "IcePath_B4F"
+    "IcePath_B4F",
+    "SeafoamIslands_1F",
+    "SeafoamIslands_Gym",
+    "SeafoamIslands_B1F"
   ],
   "gMapGroup_SpecialArea": [
     "SSAqua_1F",
@@ -516,7 +518,8 @@
     "SafariZone2",
     "SafariZone3",
     "SafariZoneIndoor",
-    "Saffron_Temp"
+    "Saffron_Temp",
+    "Route30_Field"
   ],
   "gMapGroup_Emerald1": [
     "InsideOfTruck",
@@ -1063,7 +1066,8 @@
     "Route119_House",
     "Route124_DivingTreasureHuntersHouse",
     "Route130_Cave",
-    "Route130_Cave2"
+    "Route130_Cave2",
+    "PacifidlogTown_Mart"
   ],
   "gMapGroup_Alola": [
     "Alola1",
@@ -1082,5 +1086,12 @@
     "GrindhausRanch_SpeedRoom",
     "GrindhausRanch_EXPRoom",
     "GrindhausRanch_MoneyRoom"
+  ],
+  "gMapGroup_Miscellaneous": [
+    "SeafoamIslands_SecretCave",
+    "Boat_PeterGriffin_CutawayGagScene",
+    "MtMoon_Cave_Test",
+    "MtMoon_Cave",
+    "Mart_Peter_Griffin_CutawayGagScene"
   ]
 }

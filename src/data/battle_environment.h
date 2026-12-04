@@ -479,6 +479,9 @@ const struct BattleEnvironment gBattleEnvironmentInfo[BATTLE_ENVIRONMENT_COUNT] 
         .secretPowerEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
         .camouflageType = TYPE_ICE,
         .camouflageBlend = DEFAULT_CAMOUFLAGE_BLEND,
+        .entry = ENVIRONMENT_ENTRY(MountainSnow),
+        .background = ENVIRONMENT_BACKGROUND(MountainSnow),
+        .palette = gBattleEnvironmentPalette_MountainSnow,
     },
 
     [BATTLE_ENVIRONMENT_ICE] =
@@ -625,7 +628,6 @@ const struct BattleEnvironment gBattleEnvironmentInfo[BATTLE_ENVIRONMENT_COUNT] 
         .palette = gBattleEnvironmentPalette_Cave,
         .battleIntroSlide = CAVE_BATTLE_INTRO_SLIDE,
     },
-    
 };
 
 const struct BattleEnvironment gBattleEnvironmentInfo2[BATTLE_ENVIRONMENT_COUNT] =
@@ -1040,6 +1042,9 @@ const struct BattleEnvironment gBattleEnvironmentInfo2[BATTLE_ENVIRONMENT_COUNT]
         .secretPowerEffect = MOVE_EFFECT_FREEZE_OR_FROSTBITE,
         .camouflageType = TYPE_ICE,
         .camouflageBlend = DEFAULT_CAMOUFLAGE_BLEND,
+        .entry = ENVIRONMENT_ENTRY(MountainSnow2),
+        .background = ENVIRONMENT_BACKGROUND(MountainSnow2),
+        .palette = gBattleEnvironmentPalette_MountainSnow2,
     },
 
     [BATTLE_ENVIRONMENT_ICE] =
@@ -1186,7 +1191,6 @@ const struct BattleEnvironment gBattleEnvironmentInfo2[BATTLE_ENVIRONMENT_COUNT]
         .palette = gBattleEnvironmentPalette_IceCave,
         .battleIntroSlide = CAVE_BATTLE_INTRO_SLIDE,
     },
-    
 };
 
 static const struct {

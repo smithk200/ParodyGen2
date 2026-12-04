@@ -106,7 +106,7 @@ CianwoodCity_Text_ChucksWifeBeatChuck:
 
 CianwoodCity_Text_ChucksWifeGiveHM:
 	.string "That's Cianwood's Gym Badge!\p"
-	.string "Then you should take this Hm.$"
+	.string "Then you should take this HM.$"
 
 CianwoodCity_Text_ChucksWifeFlySpeech:
 	.string "Teach Fly to your Pokémon.\p"

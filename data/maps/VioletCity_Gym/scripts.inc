@@ -65,7 +65,7 @@ VioletGym_Text_Falkner_Intro:
 	.string "It won't be fuckin' easy!\p"
 	.string "You better prepare yo' ass\n"
 	.string "if you want to defeat me!\p"
-	.string "Fuck yeah!\p"
+	.string "Fuck yeah!\n"
 	.string "Bring it on!$"
 
 VioletGym_Text_Falkner_WinLoss:

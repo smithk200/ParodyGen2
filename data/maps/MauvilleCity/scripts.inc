@@ -326,8 +326,10 @@ MauvilleCity_EventScript_BegunNewMauville::
 
 MauvilleCity_EventScript_CompletedNewMauville::
 	msgbox MauvilleCity_Text_WattsonThanksTakeTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM_THUNDERBOLT
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_SET_SHINY
+	givenamedmon 5
+	call Common_EventScript_GiftMonNamed
+	clearflag FLAG_SET_SHINY
 	setflag FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
 	msgbox MauvilleCity_Text_WattsonYoungTakeCharge, MSGBOX_DEFAULT
 	release
@@ -468,10 +470,11 @@ MauvilleCity_Text_ScottYouDidntHoldBack:
 	.string "I'll be cheering for you!$"
 
 MauvilleCity_Text_WattsonNeedFavorTakeKey:
-	.string "Wattson: Oh, {PLAYER}{KUN}!\n"
-	.string "You look like you have a lot of zip!\l"
-	.string "That's a good thing, wahahahaha!\p"
-	.string "Fine! I've decided!\n"
+	.string "Wattson: Hey, {PLAYER}{KUN}!\n"
+	.string "I'm Wattson!\p"
+	.string "Some little girl took over as leader\n"
+	.string "of my Gym, but I have some zip in me!\p"
+	.string "Wahahahaha!\p"
 	.string "I need a favor, {PLAYER}{KUN}!\p"
 	.string "Mauville City has an underground\n"
 	.string "sector called New Mauville.\p"
@@ -494,8 +497,8 @@ MauvilleCity_Text_WattsonThanksTakeTM:
 	.string "Wattson: Wahahahaha!\p"
 	.string "I knew it, {PLAYER}{KUN}! I knew I'd made\n"
 	.string "the right choice asking you!\p"
-	.string "This is my thanks--a TM containing\n"
-	.string "Thunderbolt!\p"
+	.string "This is my thanks--one of my\n"
+	.string "famous Voltorb!\p"
 	.string "Go on, you've earned it!$"
 
 MauvilleCity_Text_WattsonYoungTakeCharge:
@@ -543,14 +546,14 @@ MauvilleCity_Text_GameCornerSign:
 	.string "Mauville Game Corner$"
 
 MauvilleCity_Text_ExplainTV:
-	.string "Hi, do you check out Tv at all?\p"
+	.string "Hi, do you check out TV at all?\p"
 	.string "They've added a bunch of cool new\n"
 	.string "shows recently.\p"
 	.string "Tv is so cool. I've seen my friends on\n"
 	.string "Tv just out of the blue.\p"
 	.string "And, sometimes, they even put you on Tv\n"
 	.string "without telling you.\p"
-	.string "I wish I would be on Tv sometime.\p"
+	.string "I wish I would be on TV sometime.\p"
 	.string "That's why I think you should check\n"
 	.string "out TVs whenever you can.$"
 

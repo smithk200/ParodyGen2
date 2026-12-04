@@ -297,7 +297,7 @@
 #define TRAINER_PHIL_2                      290
 #define TRAINER_CAROL_2                     291
 #define TRAINER_VICTOR                      292
-#define TRAINER_CLAIR_DRAGONS_DEN          293
+#define TRAINER_CLAIR_DRAGONS_DEN_FRY          293
 #define TRAINER_GRUNT_26                      294
 #define TRAINER_MIGUEL_1                    295
 #define TRAINER_DICK                    296
@@ -525,7 +525,7 @@
 #define TRAINER_WALLY_VR_1                  519
 #define TRAINER_THOM_AND_KAE    520
 #define TRAINER_DUFF_AND_EDA    521
-#define TRAINER_BRENDAN_ROUTE_119_MUDKIP    522
+#define TRAINER_TRACY    522
 #define TRAINER_BRENDAN_ROUTE_103_TREECKO   523
 #define TRAINER_BRENDAN_ROUTE_110_TREECKO   524
 #define TRAINER_BRENDAN_ROUTE_119_TREECKO   525
@@ -693,8 +693,8 @@
 #define TRAINER_LILA_AND_ROY_1              687
 #define TRAINER_DEREK_2                     688
 #define TRAINER_HAYDEN                      689
-#define TRAINER_LILA_AND_ROY_4              690
-#define TRAINER_LILA_AND_ROY_5              691
+#define TRAINER_ROXANNE_2                   690
+#define TRAINER_BRANSON                     691
 #define TRAINER_LISA_AND_RAY                692
 #define TRAINER_GRUNT_17                       693
 #define TRAINER_JOEL                      694
@@ -722,10 +722,10 @@
 #define TRAINER_GRUNT_MAGMA_HIDEOUT_1       716
 #define TRAINER_RICHARDO       717
 #define TRAINER_NARD       718
-#define TRAINER_GRUNT_MAGMA_HIDEOUT_4       719
-#define TRAINER_GRUNT_MAGMA_HIDEOUT_5       720
-#define TRAINER_GRUNT_MAGMA_HIDEOUT_6       721
-#define TRAINER_GRUNT_MAGMA_HIDEOUT_7       722
+#define TRAINER_CLAIR_DRAGONS_DEN_SILVER    719
+#define TRAINER_LANCE_DRAGONS_DEN_SILVER    720
+#define TRAINER_PETER_GRIFFIN_LAKE_OF_RAGE  721
+#define TRAINER_LOIS_GRIFFIN_LAKE_OF_RAGE   722
 #define TRAINER_GRUNT_MAGMA_HIDEOUT_8       723
 #define TRAINER_GRUNT_MAGMA_HIDEOUT_9       724
 #define TRAINER_GRUNT_MAGMA_HIDEOUT_10      725
@@ -756,7 +756,7 @@
 #define TRAINER_BILL                        750
 #define TRAINER_HELENE                     751
 #define TRAINER_MARLENE                     752
-#define TRAINER_KATE                       753
+#define TRAINER_WENDY_2                       753
 #define TRAINER_JOHNSON                     754
 #define TRAINER_MELINA                      755
 #define TRAINER_BRANDI                      756
@@ -794,7 +794,7 @@
 #define TRAINER_EDWARD_2                    788
 #define TRAINER_PCHAL                       789
 #define TRAINER_WINONA_2                    790
-#define TRAINER_WINONA_3                    791
+#define TRAINER_PRISCILLA                    791
 #define TRAINER_SIMON_2                    792
 #define TRAINER_SHANNON_2                    793
 #define TRAINER_TATE_AND_LIZA_2             794

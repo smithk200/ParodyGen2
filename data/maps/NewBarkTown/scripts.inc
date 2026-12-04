@@ -214,8 +214,8 @@ NewBarkTown_EventScript_LeaveTriggersState4::
 NewBarkTown_EventScript_FatMan::
 	lock
 	faceplayer
-	goto_if_eq VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_EventScript_FatManState2
-	msgbox NewBarkTown_Text_FatManState3, MSGBOX_DEFAULT
+	msgbox NewBarkTown_Text_FatManState2, MSGBOX_DEFAULT
+	closemessage
 	closemessage
 	release
 	end
@@ -340,8 +340,11 @@ NewBarkTown_Text_Dachsbun:
 	.string "Dachsbun: Ruff! Ruff-ruff!$"
 
 NewBarkTown_Text_FatManState2:
-	.string "Wow, your Pokégear is impressive!\n"
-	.string "Did your mom get it for you?$"
+	.string "Technology sure is incredible!\p"
+	.string "We can watch movies from home with\n"
+	.string "VHS tapes!\p"
+	.string "Surely that is quite a modern\n"
+	.string "technology!$"
 
 NewBarkTown_Text_FatManState3:
 	.string "Yo, {PLAYER}!\p"
@@ -398,8 +401,8 @@ NewBarkTown_Text_VsSeekerMan:
 	.string "Before you go, take this!$"
 
 NewBarkTown_Text_VsSeekerMan2:
-	.string "The VS. SEEKER allows you to\n"
+	.string "The Vs. Seeker allows you to\n"
 	.string "battle trainers you have already\l"
 	.string "battled before.\p"
 	.string "You can use it to help train your\n"
-	.string "POKéMON to the elite level!$"
+	.string "Pokémon to the elite level!$"

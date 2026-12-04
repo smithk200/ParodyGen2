@@ -352,6 +352,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE30_MR_POKEMONS_HOUSE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 31,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_PAXTON_CAVE",
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [

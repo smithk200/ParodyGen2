@@ -28,14 +28,15 @@ Route33_EventScript_Trainer_Ben::
 Route33_Text_HikerAnthony2Seen:
 	.string "I came through the tunnel,\n"
 	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "of energy left.\p"
+	.string "HII-yah.$"
 
 Route33_Text_HikerAnthony2Beaten:
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "WHOA! YOU GOT MORE ZIP…\n"
+	.string "than me.$"
 
 Route33_Text_HikerAnthony2After:
-	.string "We Hikers are at our best\n"
+	.string "WE HIKERS ARE AT OUR BEST…\n"
 	.string "in the mountains.$"
 
 Route33_Text_HikerAnthonyDunsparce:

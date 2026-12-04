@@ -53,8 +53,33 @@ DewfordTown_EventScript_SailBackToPetalburg::
 	goto DewfordTown_EventScript_SailToPetalburg
 	end
 
-DewfordTown_EventScript_Woman::
-	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_NPC
+DewfordTown_EventScript_CocaineDealer::
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	msgbox DewfordTown_Text_WannaBuyCocaine, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, FALSE, DewfordTown_EventScript_MerchantRefused
+	checkmoney 10000, 0
+	goto_if_eq VAR_RESULT, FALSE, DewfordTown_EventScript_MerchantBroke
+	removemoney 10000
+	updatemoneybox 0
+	playse SE_SHOP
+	msgbox DewfordTown_Text_CocaineMerchantSavorIt, MSGBOX_DEFAULT
+	giveitem ITEM_COCAINE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	hidemoneybox
+	closemessage
+	release
+	end
+
+DewfordTown_EventScript_MerchantRefused::
+	msgbox DewfordTown_Text_MerchantRefused, MSGBOX_AUTOCLOSE
+	hidemoneybox
+	end
+
+DewfordTown_EventScript_MerchantBroke::
+	msgbox DewfordTown_Text_MerchantBroke, MSGBOX_AUTOCLOSE
+	hidemoneybox
 	end
 
 DewfordTown_EventScript_TownSign::
@@ -72,11 +97,15 @@ DewfordTown_EventScript_HallSign::
 DewfordTown_EventScript_OldRodFisherman::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_OLD_ROD, DewfordTown_EventScript_HowsFishing
-	msgbox DewfordTown_Text_GettingItchToFish, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, DewfordTown_EventScript_GiveOldRod
-	goto_if_eq VAR_RESULT, NO, DewfordTown_EventScript_NotGettingItchToFish
+	msgbox DewfordTown_Text_TrendyPhrase2, MSGBOX_AUTOCLOSE
+	release
 	end
+
+DewfordTown_EventScript_CocaineAddict::
+	msgbox DewfordTown_Text_CocaineAddict, MSGBOX_DEFAULT
+	release
+	end
+
 
 DewfordTown_EventScript_GiveOldRod::
 	msgbox DewfordTown_Text_GiveYouOneOfMyRods, MSGBOX_DEFAULT
@@ -129,10 +158,6 @@ DewfordTown_EventScript_SailToPetalburg::
 	applymovement LOCALID_PLAYER, DewfordTown_Movement_ExitBoatPetalburg
 	waitmovement 0
 	showobjectat LOCALID_PLAYER, MAP_ROUTE104
-	clearflag FLAG_GARBAGEFLAG
-	clearflag FLAG_GARBAGEFLAG
-	clearflag FLAG_GARBAGEFLAG
-	setflag FLAG_GARBAGEFLAG
 	hideobjectat LOCALID_DEWFORD_BOAT, MAP_DEWFORD_TOWN
 	setvar VAR_GARBAGEVAR, 2
 	resetobjectsubpriority LOCALID_PLAYER, MAP_DEWFORD_TOWN
@@ -590,9 +615,7 @@ DewfordTown_EventScript_TrendyPhraseBoy::
 	lock
 	faceplayer
 	call Common_EventScript_BufferTrendyPhrase
-	msgbox DewfordTown_Text_XIsTheBiggestHappeningThingRight, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, DewfordTown_EventScript_ConfirmTrendyPhrase
-	goto_if_eq VAR_RESULT, NO, DewfordTown_EventScript_RejectTrendyPhrase
+	msgbox DewfordTown_Text_XIsTheBiggestHappeningThingRight, MSGBOX_AUTOCLOSE
 	end
 
 DewfordTown_EventScript_ConfirmTrendyPhrase::
@@ -627,19 +650,15 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	release
 	end
 
-DewfordTown_Text_TinyIslandCommunity:
-	.string "Dewford is a tiny island community.\n"
-	.string "If something gets trendy here,\l"
-	.string "everyone picks up on it right away.$"
-
 DewfordTown_Text_TownSign:
 	.string "Dewford Town\n"
-	.string "“A tiny island in the blue sea.”$"
+	.string "A tiny island in the blue sea.\p"
+	.string "Now a place to deal crack.$"
 
 DewfordTown_Text_GymSign:
 	.string "Dewford Town Pokémon Gym\n"
 	.string "Leader: Brawly\l"
-	.string "“A big wave in fighting!”$"
+	.string "“A crackhead!”$"
 
 DewfordTown_Text_HallSign:
 	.string "Dewford Hall\n"
@@ -691,9 +710,19 @@ DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
 	.string "Mr. Briney: You just tell me whenever\n"
 	.string "you need to set sail again!$"
 
-DewfordTown_Text_GettingItchToFish:
-	.string "This is a renowned fishing spot.\n"
-	.string "Are you getting the itch to fish?$"
+DewfordTown_Text_TrendyPhrase2:
+	.string "I like what's hip, hop, cool, and trendy.\n"
+	.string "I'm always checking it out.\p"
+	.string "Listen, have you heard about this new\n"
+	.string "“I Love Lucy”?\p"
+	.string "That's right!\n"
+	.string "Of course you know!\p"
+	.string "I mean, gosh,\n"
+	.string "“I Love Lucy”…\l"
+	.string "It's very new, hip, and trendy!\p"
+	.string "Wherever you're from,\n"
+	.string "“I Love Lucy”\l"
+	.string "is the biggest happening thing!$"
 
 DewfordTown_Text_GiveYouOneOfMyRods:
 	.string "I hear you, and I like what\n"
@@ -740,15 +769,15 @@ DewfordTown_Text_XIsTheBiggestHappeningThingRight:
 	.string "I like what's hip, happening, and trendy.\n"
 	.string "I'm always checking it out.\p"
 	.string "Listen, have you heard about this new\n"
-	.string "“{STR_VAR_1}”?\p"
+	.string "“Tung Tung Tung Sahur”?\p"
 	.string "That's right!\n"
 	.string "Of course you know!\p"
 	.string "I mean, sheesh,\n"
-	.string "“{STR_VAR_1}”…\l"
-	.string "It's the hottest thing in cool!\p"
+	.string "“Tung Tung Tung Sahur”…\l"
+	.string "It's the hottest thing since 2017!\p"
 	.string "Wherever you're from,\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "is the biggest happening thing, right?$"
+	.string "“Tung Tung Tung Sahur”\l"
+	.string "is the biggest happening thing!$"
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
 	.string "Hunh?\n"
@@ -789,3 +818,23 @@ DewfordTown_Text_YeahDefinitionOfInRightNow:
 	.string "Yeah, absolutely right!\p"
 	.string "“{STR_VAR_1}” is the\n"
 	.string "definition of “in” right now.$"
+
+DewfordTown_Text_WannaBuyCocaine:
+	.string "Hey, kid.\n"
+	.string "Wanna buy some cocaine?$"
+
+DewfordTown_Text_MerchantRefused:
+	.string "Are ya sure, kid?\n"
+	.string "It's very good for its price.$"
+
+DewfordTown_Text_MerchantBroke:
+	.string "Ah, no way!\n"
+	.string "Ya too fuckin' broke!$"
+
+DewfordTown_Text_CocaineMerchantSavorIt:
+	.string "Give it to your Pokémon, kid.\n"
+	.string "I guarantee it will be worth what\l"
+	.string "you paid for.$"
+
+DewfordTown_Text_CocaineAddict:
+	.string "CRACK! CRAAAACK!!$"

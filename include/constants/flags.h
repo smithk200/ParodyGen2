@@ -179,7 +179,7 @@
 #define FLAG_FORCE_MIRAGE_TOWER_VISIBLE      0x9D
 #define FLAG_HIDE_PETER_GRIFFFIN_ROUTE35     0x9E
 #define FLAG_HIDE_PETER_GRIFFFIN_POKEMON_LEAGUE     0x9F
-#define FLAG_COOL_PAINTING_MADE              0xA0
+#define FLAG_HIDE_FRY_LAKE_OF_RAGE           0xA0
 #define FLAG_BEAUTY_PAINTING_MADE            0xA1
 #define FLAG_CUTE_PAINTING_MADE              0xA2
 #define FLAG_SMART_PAINTING_MADE             0xA3
@@ -309,14 +309,14 @@
 #define FLAG_RECEIVED_FOCUS_BAND             0x11B
 #define FLAG_DECLINED_WALLY_BATTLE_MAUVILLE  0x11C
 #define FLAG_RECEIVED_DEVON_SCOPE            0x11D
-#define FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE  0x11E
+#define FLAG_HIDE_PETER_ROUTE_32             0x11E
 #define FLAG_MET_DEVON_EMPLOYEE              0x11F
-#define FLAG_MET_RIVAL_RUSTBORO              0x120
+#define FLAG_HIDE_WATTSON_MAUVILLE           0x120
 #define FLAG_RECEIVED_SILK_SCARF             0x121
-#define FLAG_NOT_READY_FOR_BATTLE_ROUTE_120  0x122
+#define FLAG_PETER_GRIFFIN_CUTAWAY_GAG       0x122
 #define FLAG_RECEIVED_SS_TICKET              0x123
-#define FLAG_MET_RIVAL_LILYCOVE              0x124
-#define FLAG_MET_RIVAL_IN_HOUSE_AFTER_LILYCOVE 0x125
+#define FLAG_SPAWN_INVISIBLE                 0x124
+#define FLAG_SPAWN_VISIBLE                   0x125
 #define FLAG_EXCHANGED_SCANNER               0x126
 #define FLAG_KECLEON_FLED_FORTREE            0x127
 #define FLAG_PETALBURG_MART_EXPANDED_ITEMS   0x128
@@ -330,7 +330,7 @@
 #define FLAG_ADDED_MATCH_CALL_TO_POKENAV     0x130
 #define FLAG_REGISTERED_STEVEN_POKENAV       0x131
 #define FLAG_ENABLE_NORMAN_MATCH_CALL        0x132
-#define FLAG_STEVEN_GUIDES_TO_CAVE_OF_ORIGIN 0x133 // Set after you follow Steven to the entrance of the Cave of Origin.
+#define FLAG_HIDE_PETER_GRIFFIN_ROUTE_2      0x133
 #define FLAG_MET_ARCHIE_SOOTOPOLIS           0x134
 #define FLAG_MET_MAXIE_SOOTOPOLIS            0x135
 #define FLAG_MET_SCOTT_RUSTBORO              0x136
@@ -644,7 +644,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_113_NUGGET                    (FLAG_HIDDEN_ITEMS_START + 0x62)
 #define FLAG_HIDDEN_ITEM_ROUTE_123_PP_UP                     (FLAG_HIDDEN_ITEMS_START + 0x63)
 #define FLAG_HIDDEN_ITEM_ROUTE_121_MAX_REVIVE                (FLAG_HIDDEN_ITEMS_START + 0x64)
-#define FLAG_HIDDEN_ITEM_ARTISAN_CAVE_B1F_CALCIUM            (FLAG_HIDDEN_ITEMS_START + 0x65)
+#define FLAG_HIDDEN_ITEM_MT_UNION_ICE_STONE                   (FLAG_HIDDEN_ITEMS_START + 0x65) //artisan cave items no longer appear
 #define FLAG_HIDDEN_ITEM_ARTISAN_CAVE_B1F_ZINC               (FLAG_HIDDEN_ITEMS_START + 0x66)
 #define FLAG_HIDDEN_ITEM_ARTISAN_CAVE_B1F_PROTEIN            (FLAG_HIDDEN_ITEMS_START + 0x67)
 #define FLAG_HIDDEN_ITEM_ARTISAN_CAVE_B1F_IRON               (FLAG_HIDDEN_ITEMS_START + 0x68)
@@ -661,7 +661,7 @@
 #define FLAG_OLD_MAN_AND_DUSCLOPS  0x266
 #define FLAG_CERULEAN_CAVE_LUCKY_EGG  0x267
 #define FLAG_MET_FRONTIER_ELEMENTAL_MOVE_TUTOR  0x268 //HnSFLAGS SPILLOVER
-#define FLAG_HIDE_WHIRL_ISLANDS_KIMONO_GIRLS  0x269 // Set after compelted legendary event
+#define FLAG_HIDE_WHIRL_ISLANDS_KIMONO_GIRLS  0x269 // Set after completed legendary event
 #define FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS  0x26A // Set after completing legendary event
 #define FLAG_NIGHT_POKEMON  0x26B // Set at day to hide nighttime overworld pokemon
 #define FLAG_DAY_POKEMON  0x26C // Set at night to hide daytime overworld pokemon
@@ -737,7 +737,7 @@
 #define FLAG_FRY_ROUTE_29  0x2B2
 #define FLAG_FRY_GIVE_TM_ROUTE_29  0x2B3
 #define FLAG_FRY_ROUTE_34  0x2B4
-#define FLAG_FRY_GIVE_TM_ROUTE_34  0x2B5
+#define FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE  0x2B5
 #define FLAG_HIDE_GYM_BOY  0x2B6
 #define FLAG_FRY_BLACKTHORN  0x2B7
 #define FLAG_FRY_GIVE_TM_BLACKTHORN  0x2B8
@@ -805,7 +805,7 @@
 #define FLAG_GOT_FRUSTRATION                                        0x2F2
 #define FLAG_HIDE_GOLDENROD_BILL                                    0x2F3
 #define FLAG_GOT_EEVEE                                              0x2F4
-#define FLAG_FIXED_TRAIN                                            0x2F5//unused
+#define FLAG_HIDE_PETER_AND_LOIS_LAKE_OF_RAGE                       0x2F5
 #define FLAG_GOLDENROD_MACHOKE_1                                    0x2F6
 #define FLAG_GOLDENROD_MACHOKE_2                                    0x2F7
 #define FLAG_GOLDENROD_MACHOKE_3                                    0x2F8
@@ -846,7 +846,7 @@
 #define FLAG_INDIGOJUNCTION_HIDE_SILVER_GUARD                       0x31B
 #define FLAG_HIDE_VERMILION_EUSINE_SUICUNE                          0x31C //HnS NormalFlags Block 3
 #define FLAG_GOT_VERMILION_HP_UP                                    0x31D
-#define FLAG_UNUSED_FLAG_999                                        0x31E
+#define FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR_MULTI                    0x31E
 #define FLAG_HIDE_VERMILION_SNORLAX                                 0x31F
 #define FLAG_HIDE_LUGIA                                             0x320
 #define FLAG_HIDE_HO_OH                                             0x321
@@ -915,7 +915,7 @@
 #define FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_ALT_1           0x360
 #define FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_ALT_2           0x361
 #define FLAG_FUCHSIA_CITY_DRAGONITE_NPC                             0x362
-#define FLAG_VISITED_NEW_BARK_LAB                                   0x363 //unused flag
+#define FLAG_ITEM_ICEPATH3_MAX_POTION                               0x363
 #define FLAG_HIDE_MOMS_FRIEND                                       0x364 //HnS NormalFlags Block 1
 #define FLAG_MOM_VISITED                                            0x365 //mom gives good luck speech
 #define FLAG_HIDE_SILVER_NEWBARKTOWN                                0x366 //for beginning
@@ -1101,11 +1101,11 @@
 #define FLAG_ITEM_WHIRL_ISLANDS_1F_RARE_CANDY                       0x417
 #define FLAG_ITEM_WHIRL_ISLANDS_1F_FULL_RESTORE                     0x418
 #define FLAG_ITEM_WHIRL_ISLANDS_1F_GUARD_SPEC                       0x419
-#define FLAG_ITEM_WHIRL_ISLANDS_B1F_MAX_REVIVE                      0x41A
+#define FLAG_ITEM_WHIRL_ISLANDS_B1F_PEARL                           0x41A
 #define FLAG_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE                    0x41B
 #define FLAG_ITEM_WHIRL_ISLANDS_B1F_PP_MAX                          0x41C
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_BIG_NUGGET                      0x41D
-#define FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE                    0x41E
+#define FLAG_ITEM_WHIRL_ISLANDS_B2F_REVIVE                    0x41E
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_CARBOS                          0x41F
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_CALCIUM                         0x420
 #define FLAG_ITEM_WHIRL_ISLANDS_B2F_ESCAPE_ROPE                     0x421
@@ -1185,7 +1185,7 @@
 #define FLAG_ITEM_ROUTE13_CALCIUM                                   0x46A
 #define FLAG_ITEM_ROUTE15_PP_UP                                     0x46B
 #define FLAG_ITEM_ROUTE2_CARBOS                                     0x46C
-#define FLAG_ITEM_ROUTE2_NUGGET                                     0x46D // Unused Flag, leftover from R/S. HM08 is given to the player directly in Emerald
+#define FLAG_ITEM_ROUTE2_NUGGET                                     0x46D
 #define FLAG_ITEM_VIRIDIANFOREST_MAX_POTION                         0x46E
 #define FLAG_ITEM_VIRIDIANFOREST_DIRE_HIT                           0x46F
 #define FLAG_CAUGHT_CELEBI                                          0x470

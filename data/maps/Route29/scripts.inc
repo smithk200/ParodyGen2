@@ -47,10 +47,6 @@ Route29_EventScript_OldMan::
 
 Route29_EventScript_OldMan2::
 	msgbox Route29_Text_OldMan2, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, Route29_EventScript_OldMan_Tutorial
-	waitmessage
-	msgbox Route29_Text_OldManDeclined, MSGBOX_DEFAULT
-	closemessage
 	release
 	end
 
@@ -157,36 +153,77 @@ Route29_EventScript_ItemPotion::
 	finditem ITEM_POTION
 	end
 
+Route29_EventScript_FrySetTempVar::
+	goto_if_set FLAG_FRY_ROUTE_29, Common_EventScript_End
+	setvar VAR_TEMP_1, 1
+	goto Route29_EventScript_Fry
+
 Route29_EventScript_Fry::
-	trainerbattle_single TRAINER_FRY_ROUTE_29, Route29_Text_FrySeen, Route29_Text_FryBeaten
-	goto Route29_EventScript_FryPostBattle
+	trainerbattle_single TRAINER_FRY_ROUTE_29, Route29_Text_FrySeen, Route29_Text_FryBeaten, Route29_EventScript_FryPostBattle
+	end
 
 Route29_EventScript_FryPostBattle::
 	goto_if_set FLAG_FRY_GIVE_TM_ROUTE_29, Route29_EventScript_FryPostBattle2
 	msgbox Route29_Text_FryAfter, MSGBOX_AUTOCLOSE
-	call_if_unset FLAG_FRY_GIVE_TM_ROUTE_29, Route30_EventScript_Item_A_TM
+	call_if_unset FLAG_FRY_GIVE_TM_ROUTE_29, Route29_EventScript_Item_A_TM
 	end
 
-Route30_EventScript_Item_A_TM::
+Route29_EventScript_Item_A_TM::
 	giveitem ITEM_TM_TRAILBLAZE
 	setflag FLAG_FRY_GIVE_TM_ROUTE_29
-	msgbox Route30_Text_FryExplainTrailblaze, MSGBOX_DEFAULT
-	return
+	msgbox Route29_Text_FryExplainTrailblaze, MSGBOX_AUTOCLOSE
+	msgbox Route29_Text_FryPostBattle2, MSGBOX_AUTOCLOSE
+	goto_if_eq VAR_TEMP_1, 1, Route29_EventScript_FryPostBattle_Exit_TempVarSet
+	applymovement LOCALID_FRY_ROUTE_29, Route29_Movement_FryExit
+	waitmovement 0
+	removeobject LOCALID_FRY_ROUTE_29
+	setflag FLAG_FRY_ROUTE_29
+	end
+
+Route29_EventScript_FryPostBattle_Exit_TempVarSet::
+	applymovement LOCALID_FRY_ROUTE_29, Route29_Movement_FryExit2
+	waitmovement 0
+	removeobject LOCALID_FRY_ROUTE_29
+	setflag FLAG_FRY_ROUTE_29
+	end
 
 Route29_EventScript_FryPostBattle2::
 	msgbox Route29_Text_FryPostBattle2, MSGBOX_DEFAULT
 	closemessage
 	end
 
+Route29_Movement_FryExit:	
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+Route29_Movement_FryExit2:
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
 Route29_Text_OldMan1:
 	.string "Pokémon hide in the grass.\n"
-	.string "Who knows when they'll pop out…$"
+	.string "Sometimes, you'll catch them\l"
+	.string "playing checkers.$"
 
 Route29_Text_OldMan2:
 	.string "I've seen you a couple times.\n"
 	.string "How many Pokémon have you caught?\p"
-	.string "Would you like me to tell you\n"
-	.string "how to catch Pokémon?$"
+	.string "You know, I've caught exactly 69\n"
+	.string "Pokémon. Nice.$"
 
 Route29_Text_OldManExplanation:
 	.string "If you weaken them first,\n"
@@ -210,9 +247,15 @@ Route29_Text_OldManDeclined:
 	.string "Pokémon.$"
 
 Route29_Text_Youngster:
-	.string "Yo. How are your Pokémon?\p"
-	.string "If they're weak and not ready\n"
-	.string "for battle, keep out of the grass.$"
+	.string "So, did you hear about the\n"
+	.string "new Pokémon League?\p"
+	.string "I heard they got new Gym Leaders!\p"
+	.string "Falkner's no longer in Violet City,\n"
+	.string "Bugsy's no longer in Azalea Town,\l"
+	.string "and from what I've heard, almost all\l"
+	.string "the Gym Leaders and Elite Four\l"
+	.string "got replaced, except for one.\p"
+	.string "But I don't remember who it was…$"
 
 Route29_Text_Lass:
 	.string "See those ledges?\n"
@@ -222,7 +265,12 @@ Route29_Text_Lass:
 
 Route29_Text_Girl:
 	.string "I wanted to take a break,\n"
-	.string "so I saved to record my progress.$"
+	.string "but my boss complained about “time\l"
+	.string "theft”.\p"
+	.string "If I make only twelve dollars\n"
+	.string "an hour, and they make me work\l"
+	.string "my ass off, I should be able to\l"
+	.string "take as long of a break as I need!$"
 
 Route29_Text_Boy_WaitingForDay:
 	.string "I'm waiting for Pokémon that\n"
@@ -259,7 +307,8 @@ Route29_Text_TuscanyTuesday:
 	.string "my older sister?\p"
 	.string "Or my younger brother, Wesley?\p"
 	.string "I am the third of seven\n"
-	.string "children.$"
+	.string "children.\p"
+	.string "My parents were Amish.$"
 
 Route29_Text_Sign1:
 	.string "Route 29\p"
@@ -277,16 +326,11 @@ Route29_Text_FryAfter:
 	.string "I'm getting the feeling\n"
 	.string "I'm going to see you more often as\l"
 	.string "we travel around Johto.\p"
-	.string "I heard the League's got new Gym Leaders!\p"
-	.string "Falkner's no longer in Violet City,\n"
-	.string "Bugsy's no longer in Azalea Town,\l"
-	.string "and from what I've heard, almost all\l"
-	.string "the Gym Leaders and Elite Four\l"
-	.string "got replaced, except for one.\p"
-	.string "But I don't remember who it was…\p"
+	.string "Wonder who the Gym Leaders are\n"
+	.string "now. I heard they're different.\p"
 	.string "Hey, before you go, take this!$"
 
-Route30_Text_FryExplainTrailblaze:
+Route29_Text_FryExplainTrailblaze:
 	.string "This TM- it contains Trailblaze.\n"
 	.string "It blazes a trail!\p"
 	.string "Though what it does in battle, besides\n"

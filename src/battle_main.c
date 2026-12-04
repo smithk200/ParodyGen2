@@ -437,13 +437,14 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_POLICEMAN] = {_("Officer")},
     [TRAINER_CLASS_TEAM_ROCKET] = {_("Team Rocket")},
     [TRAINER_CLASS_ROCKET_ADMIN] = {_("Rocket Admin")},
-    [TRAINER_CLASS_PHILIP] = {_("Philip")},
+    [TRAINER_CLASS_PHILIP] = {_("Philip"), 20},
     [TRAINER_CLASS_ROCKETA] = {_("Rocket Admin"), 10},
     [TRAINER_CLASS_SCIENTIST] = {_("Scientist"), 3},
     [TRAINER_CLASS_HOENN_LEADER] = {_("Leader"), 25},
     [TRAINER_CLASS_GAME_DEV] = {_("Game Dev"), 50},
-    [TRAINER_CLASS_PHILIP_J] = {_("Philip J.")},
-    [TRAINER_CLASS_PETER] = {_("Peter")},
+    [TRAINER_CLASS_PHILIP_J] = {_("Philip J."), 20},
+    [TRAINER_CLASS_PETER] = {_("Peter"), 5},
+    [TRAINER_CLASS_LOIS] = {_("Lois")},
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =
@@ -1959,6 +1960,12 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
 					else if ((GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_SPECIES) == SPECIES_NONE) && (GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES) != SPECIES_NONE))
 						fixedLVL = GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL);
 	}
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        u16 species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG);
+        if (species == SPECIES_EGG)
+            fixedLVL = (fixedLVL * 1.5);
+    }
     {
         if (gSaveBlock1Ptr->tx_Challenges_YouAreWhatYouBeat == 1)
         {
@@ -1968,8 +1975,8 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
             
         else
         {
-            min = fixedLVL-2;
-            max = fixedLVL;
+            min = fixedLVL-1;
+            max = fixedLVL+1;
         }
             range = max - min + 1;
             rand = Random() % range;
@@ -2074,7 +2081,9 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                         highest = 1; //making sure the level doesn't go below 1
                     CreateMon(&party[i], partyData[monIndex].species, highest, personalityValue, otId);
                 }
-            else if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_MARIA_1) //list of trainers who will use the default settings
+            else if ((TRAINER_BATTLE_PARAM.opponentA == TRAINER_MARIA_1
+                    || TRAINER_BATTLE_PARAM.opponentA ==TRAINER_IAN))
+                    //list of trainers who will use the default settings
                 {
                     CreateMon(&party[i], partyData[monIndex].species, partyData[monIndex].lvl, personalityValue, otId);
                     //default
@@ -5619,6 +5628,7 @@ static void HandleEndTurn_BattleWon(void)
         gBattlescriptCurrInstr = BattleScript_LinkBattleWonOrLost;
         gBattleOutcome &= ~B_OUTCOME_LINK_BATTLE_RAN;
     }
+
     else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER
             && gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL | BATTLE_TYPE_EREADER_TRAINER))
     {
@@ -5631,122 +5641,126 @@ static void HandleEndTurn_BattleWon(void)
             PlayBGM(MUS_VICTORY_TRAINER);
     }
     else if (gBattleTypeFlags & BATTLE_TYPE_TRAINER && !(gBattleTypeFlags & BATTLE_TYPE_LINK))
-    {
-        BattleStopLowHpSound();
-        gBattlescriptCurrInstr = BattleScript_LocalTrainerBattleWon;
-
-        switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
         {
-        case TRAINER_CLASS_ELITE_FOUR:
+            BattleStopLowHpSound();
+            gBattlescriptCurrInstr = BattleScript_LocalTrainerBattleWon;
+        if (!FlagGet(FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE))
+        {
+            switch (GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA))
             {
-                if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
-                    PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
-                    PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
-                    {
-                        if((Random() % 2) == 1)
-                            PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+            case TRAINER_CLASS_ELITE_FOUR:
+                {
+                    if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
+                        PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
+                        PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
+                        {
+                            if((Random() % 2) == 1)
+                                PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+                            else
+                                PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
+                        }
+                }
+                break;
+            case TRAINER_CLASS_CHAMPION:
+                {
+                    if (TRAINER_BATTLE_PARAM.opponentA == TRAINER_LANCE_DRAGONS_DEN_SILVER)
+                        PlayBGM(MUS_HG_VICTORY_TRAINER);
+                    else if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
+                        PlayBGM(MUS_DP_VICTORY_CHAMPION);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
+                        PlayBGM(MUS_DP_VICTORY_CHAMPION);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
+                        {
+                            if((Random() % 2) == 1)
+                                PlayBGM(MUS_DP_VICTORY_CHAMPION);
+                            else
+                                PlayBGM(MUS_DP_VICTORY_CHAMPION);
+                        }
+                }
+                break;
+            case TRAINER_CLASS_TEAM_AQUA:
+            case TRAINER_CLASS_TEAM_MAGMA:
+            case TRAINER_CLASS_AQUA_ADMIN:
+            case TRAINER_CLASS_AQUA_LEADER:
+            case TRAINER_CLASS_MAGMA_ADMIN:
+            case TRAINER_CLASS_MAGMA_LEADER:
+                {
+                    if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
+                        PlayBGM(MUS_VICTORY_AQUA_MAGMA);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
+                        PlayBGM(MUS_DP_VICTORY_GALACTIC);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
+                        {
+                            if((Random() % 2) == 1)
+                                PlayBGM(MUS_DP_VICTORY_GALACTIC);
+                            else
+                                PlayBGM(MUS_VICTORY_AQUA_MAGMA);
+                        }
+                }
+                break;
+            case TRAINER_CLASS_LEADER:
+                {
+                    if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) //Dark Gold
+                        if (gMapHeader.region == REGION_HOENN)
+                            PlayBGM(MUS_VICTORY_GYM_LEADER);
                         else
-                            PlayBGM(MUS_DP_VICTORY_ELITE_FOUR);
-                    }
-            }
-            break;
-        case TRAINER_CLASS_CHAMPION:
-            {
-                if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
-                    PlayBGM(MUS_DP_VICTORY_CHAMPION);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
-                    PlayBGM(MUS_DP_VICTORY_CHAMPION);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
-                    {
-                        if((Random() % 2) == 1)
-                            PlayBGM(MUS_DP_VICTORY_CHAMPION);
-                        else
-                            PlayBGM(MUS_DP_VICTORY_CHAMPION);
-                    }
-            }
-            break;
-        case TRAINER_CLASS_TEAM_AQUA:
-        case TRAINER_CLASS_TEAM_MAGMA:
-        case TRAINER_CLASS_AQUA_ADMIN:
-        case TRAINER_CLASS_AQUA_LEADER:
-        case TRAINER_CLASS_MAGMA_ADMIN:
-        case TRAINER_CLASS_MAGMA_LEADER:
-            {
-                if ((gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) || (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4))
-                    PlayBGM(MUS_VICTORY_AQUA_MAGMA);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2)
-                    PlayBGM(MUS_DP_VICTORY_GALACTIC);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
-                    {
-                        if((Random() % 2) == 1)
-                            PlayBGM(MUS_DP_VICTORY_GALACTIC);
-                        else
-                            PlayBGM(MUS_VICTORY_AQUA_MAGMA);
-                    }
-            }
-            break;
-        case TRAINER_CLASS_LEADER:
-            {
-                if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) //Dark Gold
-                    if (gMapHeader.region == REGION_HOENN)
-                        PlayBGM(MUS_VICTORY_GYM_LEADER);
-                    else
+                            PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) //Kanto
+                        PlayBGM(MUS_RG_VICTORY_GYM_LEADER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2) //Sinnoh
+                        PlayBGM(MUS_DP_VICTORY_GYM_LEADER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) //Johto
                         PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) //Kanto
-                    PlayBGM(MUS_RG_VICTORY_GYM_LEADER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2) //Sinnoh
-                    PlayBGM(MUS_DP_VICTORY_GYM_LEADER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) //Johto
-                    PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4) //Hoenn
-                    PlayBGM(MUS_VICTORY_GYM_LEADER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4) //Hoenn
+                        PlayBGM(MUS_VICTORY_GYM_LEADER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
+                        {
+                            if((Random() % 3) == 1)
+                                PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
+                            if((Random() % 3) == 2)
+                                PlayBGM(MUS_DP_VICTORY_GYM_LEADER);
+                            else
+                                PlayBGM(MUS_VICTORY_GYM_LEADER);
+                        }
+                }
+                break;
+            default:
+                {
+                    if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) //Dark Gold
+                        if (gMapHeader.region == REGION_HOENN)
+                            PlayBGM(MUS_VICTORY_TRAINER);
+                        else
+                            PlayBGM(MUS_HG_VICTORY_TRAINER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) //Kanto
+                        PlayBGM(MUS_RG_VICTORY_TRAINER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2) //Sinnoh
+                        PlayBGM(MUS_DP_VICTORY_TRAINER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) //Johto
+                        PlayBGM(MUS_HG_VICTORY_TRAINER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4) //Hoenn
+                        PlayBGM(MUS_VICTORY_TRAINER);
+                    else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
                     {
                         if((Random() % 3) == 1)
-                            PlayBGM(MUS_HG_VICTORY_GYM_LEADER);
+                            PlayBGM(MUS_HG_VICTORY_TRAINER);
                         if((Random() % 3) == 2)
-                            PlayBGM(MUS_DP_VICTORY_GYM_LEADER);
+                            PlayBGM(MUS_RG_VICTORY_TRAINER);
                         else
-                            PlayBGM(MUS_VICTORY_GYM_LEADER);
-                    }
+                            PlayBGM(MUS_DP_VICTORY_TRAINER);
+                    }  
+                }
+                break;
             }
-            break;
-        default:
-            {
-                if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 0) //Dark Gold
-                    if (gMapHeader.region == REGION_HOENN)
-                        PlayBGM(MUS_VICTORY_TRAINER);
-                    else
-                        PlayBGM(MUS_HG_VICTORY_TRAINER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 1) //Kanto
-                    PlayBGM(MUS_RG_VICTORY_TRAINER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 2) //Sinnoh
-                    PlayBGM(MUS_DP_VICTORY_TRAINER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 3) //Johto
-                    PlayBGM(MUS_HG_VICTORY_TRAINER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 4) //Hoenn
-                    PlayBGM(MUS_VICTORY_TRAINER);
-                else if (gSaveBlock2Ptr->optionsTrainerBattleMusic == 5)
-                {
-                    if((Random() % 3) == 1)
-                        PlayBGM(MUS_HG_VICTORY_TRAINER);
-                    if((Random() % 3) == 2)
-                        PlayBGM(MUS_RG_VICTORY_TRAINER);
-                    else
-                        PlayBGM(MUS_DP_VICTORY_TRAINER);
-                }  
-            }
-            break;
         }
-    }
-    else
-    {
-        gBattlescriptCurrInstr = BattleScript_PayDayMoneyAndPickUpItems;
-    }
+        else
+        {
+            gBattlescriptCurrInstr = BattleScript_PayDayMoneyAndPickUpItems;
+        }
 
-    gBattleMainFunc = HandleEndTurn_FinishBattle;
+        gBattleMainFunc = HandleEndTurn_FinishBattle;
+    }
 }
 
 static void HandleEndTurn_BattleLost(void)
@@ -5795,6 +5809,7 @@ static void HandleEndTurn_BattleLost(void)
         gBattlescriptCurrInstr = BattleScript_LocalBattleLost;
     }
 
+    FlagClear(FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE); //if player whites out, we don't want the flag to be set permanently
     gBattleMainFunc = HandleEndTurn_FinishBattle;
 }
 
@@ -5930,7 +5945,8 @@ static void HandleEndTurn_FinishBattle(void)
         }
 
         BeginFastPaletteFade(3);
-        FadeOutMapMusic(5);
+        if (!FlagGet(FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE))
+            FadeOutMapMusic(5);
         if (B_TRAINERS_KNOCK_OFF_ITEMS == TRUE || B_RESTORE_HELD_BATTLE_ITEMS >= GEN_9)
             TryRestoreHeldItems();
 

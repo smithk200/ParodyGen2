@@ -168,7 +168,8 @@ NewBarkTown_PlayersHouse_1F_Text_ObtainedPokeGear:
 	.string "{PLAYER} obtained the PokéGear.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
-	.string "Mom: There's so many apps on the Pokégear!\p"
+	.string "Mom: There's so many apps on the!\n"
+	.string "Pokégear!\p"
 	.string "Gee, isn't that convenient?$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
@@ -180,10 +181,10 @@ NewBarkTown_PlayersHouse_1F_Text_SwitchShoesWithRunningShoes:
 	.string "Running Shoes.$"
 
 NewBarkTown_PlayersHouse_1F_Text_ExplainRunningShoes:
-	.string "Mom: {PLAYER}, just use the shoes to run,\n"
-	.string "run, run as fast as you can!\p"
-	.string "If you disable the auto-run feature, just\n"
-	.string "press the B Button to run!$"
+	.string "Mom: {PLAYER}, just use the shoes\n"
+	.string "to run, run, run as fast as you can!\p"
+	.string "If you disable the auto-run feature,\n"
+	.string "just press the B Button to run!$"
 
 NewBarkTown_PlayersHouse_1F_Text_MomHurryUpElmIsWaiting:
 	.string "Mom: Prof. Elm is waiting for you.\p"

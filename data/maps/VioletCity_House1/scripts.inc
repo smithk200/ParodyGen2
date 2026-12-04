@@ -78,5 +78,5 @@ VioletCity_House1_Text_After:
 VioletCity_House1_Text_PokefanM:
 	.string "A Pokémon you get in a trade\n"
 	.string "grows quickly.\p"
-	.string "But if you don't have the right\n"
-	.string "Gym Badge, they may disobey you.$"
+	.string "They will obey you, until the very\n"
+	.string "end.$"

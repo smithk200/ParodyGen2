@@ -968,6 +968,71 @@ static enum ItemEffect StatRaiseBerry(enum BattlerId battler, enum Item itemId, 
     return effect;
 }
 
+static enum ItemEffect CocaineEffect(enum BattlerId battler, enum Item itemId, enum Stat statId)
+{
+    if (CompareStat(battler, STAT_SPEED, MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battler)))
+        return ITEM_NO_EFFECT;
+
+    if (CanBeInfinitelyConfused(battler))
+        gBattleMons[battler].volatiles.confusionTurns = RandomUniform(RNG_RAMPAGE_TURNS, 2, 5);;
+
+    SetStatChange(battler, STAT_SPEED, 2);
+    BattleScriptCall(BattleScript_PokemonSnortedCocaine);
+    return ITEM_STATS_CHANGE;
+}
+
+static enum ItemEffect SteroidsEffect(enum BattlerId battler, enum Item itemId, enum Stat statId)
+{
+    if (CompareStat(battler, STAT_ATK, MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battler)))
+        return ITEM_NO_EFFECT;
+
+    if (CanBeInfinitelyConfused(battler))
+        gBattleMons[battler].volatiles.confusionTurns = RandomUniform(RNG_RAMPAGE_TURNS, 2, 5);;
+
+    SetStatChange(battler, STAT_ATK, 2);
+    BattleScriptCall(BattleScript_PokemonTookDrugs);
+    return ITEM_STATS_CHANGE;
+}
+
+static enum ItemEffect MushroomsEffect(enum BattlerId battler, enum Item itemId, enum Stat statId)
+{
+    if (CompareStat(battler, STAT_SPATK, MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battler)))
+        return ITEM_NO_EFFECT;
+
+    if (CanBeInfinitelyConfused(battler))
+        gBattleMons[battler].volatiles.confusionTurns = RandomUniform(RNG_RAMPAGE_TURNS, 2, 5);;
+
+    SetStatChange(battler, STAT_SPATK, 2);
+    BattleScriptCall(BattleScript_PokemonTookDrugs);
+    return ITEM_STATS_CHANGE;
+}
+
+static enum ItemEffect PillsEffect(enum BattlerId battler, enum Item itemId, enum Stat statId)
+{
+    if (CompareStat(battler, STAT_SPDEF, MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battler)))
+        return ITEM_NO_EFFECT;
+
+    if (CanBeInfinitelyConfused(battler))
+        gBattleMons[battler].volatiles.confusionTurns = RandomUniform(RNG_RAMPAGE_TURNS, 2, 5);;
+
+    SetStatChange(battler, STAT_SPDEF, 2);
+    BattleScriptCall(BattleScript_PokemonTookDrugs);
+    return ITEM_STATS_CHANGE;
+}
+
+static enum ItemEffect MarijuanaEffect(enum BattlerId battler, enum Item itemId, enum Stat statId)
+{
+    if (CompareStat(battler, STAT_DEF, MAX_STAT_STAGE, CMP_EQUAL, GetBattlerAbility(battler)))
+        return ITEM_NO_EFFECT;
+
+    if (CanBeInfinitelyConfused(battler))
+        gBattleMons[battler].volatiles.confusionTurns = RandomUniform(RNG_RAMPAGE_TURNS, 2, 5);;
+
+    SetStatChange(battler, STAT_DEF, 2);
+    BattleScriptCall(BattleScript_PokemonSmokedWeed);
+    return ITEM_STATS_CHANGE;
+}
+
 static enum ItemEffect CriticalHitRatioUp(enum BattlerId battler, enum Item itemId)
 {
     enum ItemEffect effect = ITEM_NO_EFFECT;
@@ -1253,6 +1318,21 @@ enum ItemEffect ItemBattleEffects(enum BattlerId itemBattler, enum BattlerId bat
         break;
     case HOLD_EFFECT_CORRUPT_ORB:
         effect = CorruptOrbRaiseAllStats(itemBattler, item);
+        break;
+    case HOLD_EFFECT_COCAINE:
+        effect = CocaineEffect(itemBattler, item, STAT_SPEED);
+        break;
+    case HOLD_EFFECT_STEROIDS:
+        effect = SteroidsEffect(itemBattler, item, STAT_SPEED);
+        break;
+    case HOLD_EFFECT_MARIJUANA:
+        effect = MarijuanaEffect(itemBattler, item, STAT_SPEED);
+        break;
+    case HOLD_EFFECT_PILLS:
+        effect = PillsEffect(itemBattler, item, STAT_SPEED);
+        break;
+    case HOLD_EFFECT_MUSHROOMS:
+        effect = MushroomsEffect(itemBattler, item, STAT_SPEED);
         break;
     default:
         break;

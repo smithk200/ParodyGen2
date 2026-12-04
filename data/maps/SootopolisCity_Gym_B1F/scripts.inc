@@ -72,18 +72,15 @@ SootopolisCity_Gym_B1F_Text_CrissyPostBattle:
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
 	.string "The sight of Damian conducting\n"
 	.string "a battle…\p"
-	.string "The very beauty of it compelled me to\n"
-	.string "become a Trainer.$"
+	.string "The very aroma of his cooking\n"
+	.string "inspired me to become a Trainer.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
-	.string "You battled with more beauty than\n"
-	.string "I could muster…$"
+	.string "Damian can cook a good meal, but\n"
+	.string "sometimes he takes smoke breaks.$"
 
 SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
-	.string "The grace you bring to battle is\n"
-	.string "fabulous.\p"
-	.string "Oh… I'm so fortunate to have found\n"
-	.string "Pokémon.$"
+	.string "Damian smokes a mean good cigar!$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
 	.string "I should teach you how harsh battles\n"
@@ -109,8 +106,8 @@ SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
 	.string "Damian works his ass off, but\n"
 	.string "some other members don't pull\l"
 	.string "their weight.\p"
-	.string "Like that one trainer on Route\n"
-	.string "107.$"
+	.string "Like that one trainer in Petalburg\n"
+	.string "Woods.$"
 
 SootopolisCity_Gym_B1F_Text_OliviaIntro:
 	.string "I train my Pokémon together with\n"

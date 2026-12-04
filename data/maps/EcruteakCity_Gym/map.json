@@ -102,7 +102,7 @@
       "movement_range_y": 3,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
-      "script": "EcruteakCity_Gym_EventScript_Grace",
+      "script": "EcruteakCity_Gym_EventScript_Advance",
       "flag": "0"
     },
     {

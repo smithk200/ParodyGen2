@@ -32,37 +32,18 @@ u32 GetCurrentLevelCap(void)
         {FLAG_IS_CHAMPION, 70},
     };
     u32 i;
-    if (gSaveBlock1Ptr->tx_Challenges_LevelCap == 1)
-    {
-        if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
-            {
-                for (i = 0; i < ARRAY_COUNT(sLevelCapFlagMap); i++)
-                {
-                    if (!FlagGet(sLevelCapFlagMap[i][0]))
-                        return sLevelCapFlagMap[i][1];
-                }
-            }
-        else if (B_LEVEL_CAP_TYPE == LEVEL_CAP_VARIABLE)
+    if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
         {
-            return VarGet(B_LEVEL_CAP_VARIABLE);
-        }
-    }
-    if (gSaveBlock1Ptr->tx_Challenges_LevelCap == 2)
-    {
-        if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
+            for (i = 0; i < ARRAY_COUNT(sLevelCapFlagMap); i++)
             {
-                for (i = 0; i < ARRAY_COUNT(sLevelCapFlagMapHard); i++)
-                {
-                    if (!FlagGet(sLevelCapFlagMapHard[i][0]))
-                        return sLevelCapFlagMapHard[i][1];
-                }
+                if (!FlagGet(sLevelCapFlagMap[i][0]))
+                    return sLevelCapFlagMap[i][1];
             }
-        else if (B_LEVEL_CAP_TYPE == LEVEL_CAP_VARIABLE)
-        {
-            return VarGet(B_LEVEL_CAP_VARIABLE);
         }
+    else if (B_LEVEL_CAP_TYPE == LEVEL_CAP_VARIABLE)
+    {
+        return VarGet(B_LEVEL_CAP_VARIABLE);
     }
-    
 
     return MAX_LEVEL;
 }

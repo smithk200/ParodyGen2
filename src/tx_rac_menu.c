@@ -248,6 +248,7 @@ static void DrawOptionMenuChoice(const u8 *text, u8 x, u8 y, u8 style, bool8 act
 static void DrawChoices_Options_Three(const u8 *const *const strings, int selection, int y, bool8 active);
 static void DrawChoices_Options_Four(const u8 *const *const strings, int selection, int y, bool8 active);
 static void DrawChoices_Options_Five(const u8 *const *const strings, int selection, int y, bool8 active);
+static void DrawChoices_Options_Six(const u8 *const *const strings, int selection, int y, bool8 active);
 static void ReDrawAll(void);
 static void DrawBgWindowFrames(void);
 
@@ -373,7 +374,7 @@ struct // MENU_FEATURES
 } static const sItemFunctionsFeatures[MENUITEM_FEATURES_COUNT] =
 {
     [MENUITEM_FEATURES_RTC_TYPE]              = {DrawChoices_Features_Rtc_Type,             ProcessInput_Options_Two},
-    [MENUITEM_FEATURES_SHINY_CHANCE]          = {DrawChoices_Features_ShinyChance,          ProcessInput_Options_Five},
+    [MENUITEM_FEATURES_SHINY_CHANCE]          = {DrawChoices_Features_ShinyChance,          ProcessInput_Options_Six},
     [MENUITEM_FEATURES_ITEM_DROP]             = {DrawChoices_Features_ItemDrop,             ProcessInput_Options_Two},
     [MENUITEM_FEATURES_EASY_FEEBAS]           = {DrawChoices_Features_EasyFeebas,           ProcessInput_Options_Two},
     [MENUITEM_FEATURES_PKMN_DEATH]            = {DrawChoices_Features_Pkmn_Death,           ProcessInput_Options_Hardcoded},
@@ -780,12 +781,13 @@ static const u8 *const sOptionMenuItemDescriptionsMode[MENUITEM_MODE_COUNT][5] =
 static const u8 sText_Description_Features_RTC_Type_RTC[]             = _("Use vanilla Real Time Clock.");
 static const u8 sText_Description_Features_RTC_Type_FakeRTC[]         = _("Use a fake Real Time Clock.\n1h in real life = 1 day in-game.");
 static const u8 sText_Description_Features_ItemDrop_On[]              = _("Wild {PKMN} will drop their hold item\nafter defeating them.");
-static const u8 sText_Description_Features_ItemDrop_Off[]             = _("Wild {PKMN} items will be only obtainable\nvia capture or THIEF.");
-static const u8 sText_Description_Features_ShinyChance_8192[]         = _("Very low chance of SHINY encounter.\nDefault chance from Generation III.");
-static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Low chance of SHINY encounter.\nDefault chance from Generation VI+.");
-static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Decent chance of SHINY encounter.");
-static const u8 sText_Description_Features_ShinyChance_1024[]         = _("High chance of SHINY encounter.");
-static const u8 sText_Description_Features_ShinyChance_512[]          = _("Very high chance of SHINY encounter.");
+static const u8 sText_Description_Features_ItemDrop_Off[]             = _("Wild {PKMN} items will be only obtainable\nvia capture or Thief.");
+static const u8 sText_Description_Features_ShinyChance_8192[]         = _("Very low chance of Shiny encounter.\nDefault chance from Generation III.");
+static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Low chance of Shiny encounter.\nDefault chance from Generation VI+.");
+static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Still quite low chance of Shiny\nencounter, but double that of Gen VI+.");
+static const u8 sText_Description_Features_ShinyChance_1024[]         = _("4x Shiny encounter chance from\nGen VI+.");
+static const u8 sText_Description_Features_ShinyChance_512[]          = _("8x Shiny encounter chance from\nGen VI+.");
+static const u8 sText_Description_Features_ShinyChance_256[]          = _("16x Shiny encounter chance from\nGen VI+.");
 static const u8 sText_Description_Features_EasyFeebas_On[]            = _("Easier chance to find Feebas.");
 static const u8 sText_Description_Features_EasyFeebas_Off[]           = _("Default chance to find Feebas.\nIt's very low.");
 static const u8 sText_Description_Features_Pkmn_Death_On[]            = _("{COLOR 7}{COLOR 8}YOUR {PKMN} WILL DIE!! Getting to zero\n{PKMN} could be the end of your save."); //{COLOR 1}{COLOR 2} 
@@ -794,10 +796,10 @@ static const u8 sText_Description_Features_Unlimited_WT_On[]          = _("{COLO
 static const u8 sText_Description_Features_Unlimited_WT_Off[]         = _("{COLOR 7}{COLOR 8}This feature is not currently\nsupported for this game.");
 static const u8 sText_Description_Features_Next[]                     = _("Continue to Randomizer options.");
 
-static const u8 *const sOptionMenuItemDescriptionsFeatures[MENUITEM_FEATURES_COUNT][5] =
+static const u8 *const sOptionMenuItemDescriptionsFeatures[MENUITEM_FEATURES_COUNT][6] =
 {
     [MENUITEM_FEATURES_RTC_TYPE]              = {sText_Description_Features_RTC_Type_RTC,           sText_Description_Features_RTC_Type_FakeRTC,      sText_Empty,                                        sText_Empty,                                        sText_Empty},
-    [MENUITEM_FEATURES_SHINY_CHANCE]          = {sText_Description_Features_ShinyChance_8192,       sText_Description_Features_ShinyChance_4096,      sText_Description_Features_ShinyChance_2048,        sText_Description_Features_ShinyChance_1024,        sText_Description_Features_ShinyChance_512},
+    [MENUITEM_FEATURES_SHINY_CHANCE]          = {sText_Description_Features_ShinyChance_8192,       sText_Description_Features_ShinyChance_4096,      sText_Description_Features_ShinyChance_2048,        sText_Description_Features_ShinyChance_1024,        sText_Description_Features_ShinyChance_512, sText_Description_Features_ShinyChance_256},
     [MENUITEM_FEATURES_ITEM_DROP]             = {sText_Description_Features_ItemDrop_Off,           sText_Description_Features_ItemDrop_On,           sText_Empty,                                        sText_Empty,                                        sText_Empty},
     [MENUITEM_FEATURES_EASY_FEEBAS]           = {sText_Description_Features_EasyFeebas_Off,         sText_Description_Features_EasyFeebas_On,         sText_Empty,                                        sText_Empty,                                        sText_Empty},
     [MENUITEM_FEATURES_PKMN_DEATH]            = {sText_Description_Features_Pkmn_Death_Off,         sText_Description_Features_Pkmn_Death_On,         sText_Empty,                                        sText_Empty,                                        sText_Empty},
@@ -857,7 +859,7 @@ static const u8 *const sOptionMenuItemDescriptionsRandomizer[MENUITEM_RANDOM_COU
     [MENUITEM_RANDOM_NEXT]                      = {sText_Description_Random_Next,                  sText_Empty},
 };
 
-static const u8 sText_Description_Nuzlocke_Base[]               = _("Nuzlocke rules will not apply.");
+static const u8 sText_Description_Nuzlocke_Base[]               = _("Nuzlocke rules will not apply.\p{COLOR 7}{COLOR 8}Recommended for first playthrough.");
 static const u8 sText_Description_Nuzlocke_Normal[]             = _("One catch per route! Fainted Pokémon\ncan't be used anymore.");
 static const u8 sText_Description_Nuzlocke_Hard[]               = _("Same rules as Normal but also\n{COLOR 7}{COLOR 8}deletes save on battle loss!");
 static const u8 sText_Description_Nuzlocke_SpeciesClause_Off[]  = _("The player can catch more than\none of the same species of Pokémon..");
@@ -888,7 +890,7 @@ static const u8 sText_Description_Difficulty_ExpMultiplier_1_5[]        = _("Pok
 static const u8 sText_Description_Difficulty_ExpMultiplier_2_0[]        = _("Pokémon gain double EXP. Points! \n{COLOR 7}{COLOR 8}You will be EXTREMELY overleveled!");
 static const u8 sText_Description_Difficulty_ExpMultiplier_0_0[]        = _("Pokémon gain {COLOR 7}{COLOR 8}ZERO EXP. Points!!!");
 static const u8 sText_Description_Difficulty_Items_Player_Yes[]         = _("The player can use battle items.");
-static const u8 sText_Description_Difficulty_Items_Player_No[]          = _("The player can {COLOR 7}{COLOR 8}NOT use battle items.\nHold items are allowed!");
+static const u8 sText_Description_Difficulty_Items_Player_No[]          = _("The player can {COLOR 7}{COLOR 8}NOT use battle items.\nHeld items are allowed!");
 static const u8 sText_Description_Difficulty_Items_Trainer_Yes[]        = _("Enemy trainers can use battle items.");
 static const u8 sText_Description_Difficulty_Items_Trainer_No[]         = _("Enemy trainers can {COLOR 7}{COLOR 8}NOT use battle\nitems.");
 static const u8 sText_Description_Difficulty_NoEVs_Off[]                = _("The player's Pokémon gain effort\nvalues as expected.");
@@ -2150,6 +2152,25 @@ static void DrawChoices_Options_Five(const u8 *const *const strings, int selecti
     DrawOptionMenuChoice(strings[order[2]], GetStringRightAlignXOffset(1, strings[order[2]], 198), y, styles[order[2]], active);
 }
 
+static void DrawChoices_Options_Six(const u8 *const *const strings, int selection, int y, bool8 active)
+{
+    static const u8 choiceOrders[][2] =
+    {
+        {0, 1},
+        {1, 2},
+        {2, 3},
+        {3, 4},
+        {4, 5},
+        {5, 0},
+    };
+    u8 styles[6] = {0};
+    const u8 *order = choiceOrders[selection];
+    styles[selection] = 1;
+
+    DrawOptionMenuChoice(strings[order[0]], 104, y, styles[order[0]], active);
+    DrawOptionMenuChoice(strings[order[1]], GetStringRightAlignXOffset(1, strings[order[1]], 198), y, styles[order[1]], active);
+}
+
 static void ReDrawAll(void)
 {
     u8 menuItem = sOptions->menuCursor[sOptions->submenu] - sOptions->visibleCursor[sOptions->submenu];
@@ -2566,11 +2587,27 @@ static void DrawChoices_Challenges_YesNo(int selection, int y, bool8 active)
 static void DrawChoices_Challenges_ItemsPlayer(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_ITEM_PLAYER);
+    if (selection == 1)
+    {
+        gSaveBlock1Ptr->tx_Challenges_NoItemPlayer = 0;
+    }
+    else if (selection == 2)
+    {
+        gSaveBlock1Ptr->tx_Challenges_NoItemPlayer = 1;
+    }
     DrawChoices_Challenges_YesNo(selection, y, active);
 }
 static void DrawChoices_Challenges_ItemsTrainer(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_DIFFICULTY_ITEM_TRAINER);
+    if (selection == 1)
+    {
+        gSaveBlock1Ptr->tx_Challenges_NoItemTrainer = 0;
+    }
+    else if (selection == 2)
+    {
+        gSaveBlock1Ptr->tx_Challenges_NoItemTrainer = 1;
+    }
     DrawChoices_Challenges_YesNo(selection, y, active);
 }
 static void DrawChoices_Challenges_NoEVs(int selection, int y)
@@ -2998,11 +3035,12 @@ static const u8 sText_Challenges_ShinyChance_4096[]   = _("4096");
 static const u8 sText_Challenges_ShinyChance_2048[]   = _("2048");
 static const u8 sText_Challenges_ShinyChance_1024[]   = _("1024");
 static const u8 sText_Challenges_ShinyChance_512[]    = _("512");
-static const u8 *const sText_Challenges_ShinyChance_Strings[] = {sText_Challenges_ShinyChance_8192,  sText_Challenges_ShinyChance_4096,  sText_Challenges_ShinyChance_2048,  sText_Challenges_ShinyChance_1024,  sText_Challenges_ShinyChance_512};
+static const u8 sText_Challenges_ShinyChance_256[]    = _("256");
+static const u8 *const sText_Challenges_ShinyChance_Strings[] = {sText_Challenges_ShinyChance_8192,  sText_Challenges_ShinyChance_4096,  sText_Challenges_ShinyChance_2048,  sText_Challenges_ShinyChance_1024,  sText_Challenges_ShinyChance_512, sText_Challenges_ShinyChance_256};
 static void DrawChoices_Features_ShinyChance(int selection, int y)
 {
     bool8 active = CheckConditions(MENUITEM_FEATURES_SHINY_CHANCE);
-    DrawChoices_Options_Five(sText_Challenges_ShinyChance_Strings, selection, y, active);
+    DrawChoices_Options_Six(sText_Challenges_ShinyChance_Strings, selection, y, active);
     
     if (selection == 0)
     {
@@ -3020,9 +3058,13 @@ static void DrawChoices_Features_ShinyChance(int selection, int y)
     {
         gSaveBlock1Ptr->tx_Features_ShinyChance = 3; // 1/1024
     }
-    else //(selection == 4)
+    else if (selection == 4)
     {
         gSaveBlock1Ptr->tx_Features_ShinyChance = 4; // 1/512
+    }
+    else //(selection == 5)
+    {
+        gSaveBlock1Ptr->tx_Features_ShinyChance = 5; // 1/256
     }
 }
 

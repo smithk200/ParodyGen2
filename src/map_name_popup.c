@@ -111,7 +111,7 @@ static const u16 sMapPopUp_Palette_Underwater[16] = INCGFX_U16("graphics/map_pop
 // -1 in the size excludes MAPSEC_NONE.
 // The MAPSEC values for Kanto (between MAPSEC_DYNAMIC and MAPSEC_AQUA_HIDEOUT) are also excluded,
 // and this is then handled by subtracting KANTO_MAPSEC_COUNT here and in LoadMapNamePopUpWindowBg.
-static const u8 sMapSectionToThemeId[MAPSEC_COUNT] =
+static const u16 sMapSectionToThemeId[MAPSEC_COUNT] =
 {
     [MAPSEC_NEW_BARK_TOWN] = MAPPOPUP_THEME_TOWN,
     [MAPSEC_VIOLET_CITY] = MAPPOPUP_THEME_HISTORIC,
@@ -232,7 +232,8 @@ static const u8 sMapSectionToThemeId[MAPSEC_COUNT] =
     [MAPSEC_BIRTH_ISLAND] = MAPPOPUP_THEME_UNDERWATER,
     [MAPSEC_SOUTHERN_ISLAND] = MAPPOPUP_THEME_UNDERWATER,
     [MAPSEC_FARAWAY_ISLAND] = MAPPOPUP_THEME_UNDERWATER,
-    [MAPSEC_SHOAL_CAVE] = MAPPOPUP_THEME_STONE, 
+    [MAPSEC_SHOAL_CAVE] = MAPPOPUP_THEME_STONE,
+    [MAPSEC_PAXTON_CAVE] = MAPPOPUP_THEME_STONE, 
 
 };
 
@@ -249,7 +250,7 @@ static const u16 sMapPopUpTilesPalette_BW_Black[] = {0};
 static const u16 sMapPopUpTilesPalette_BW_White[] = {0};
 #endif
 
-static const u8 sRegionMapSectionId_To_PopUpThemeIdMapping_BW[] =
+static const u16 sRegionMapSectionId_To_PopUpThemeIdMapping_BW[] =
 {
     [MAPSEC_LITTLEROOT_TOWN] = MAPPOPUP_THEME_BW_DEFAULT,
     [MAPSEC_OLDALE_TOWN] = MAPPOPUP_THEME_BW_DEFAULT,
@@ -709,6 +710,7 @@ static void LoadMapNamePopUpWindowBg(void)
     if (OW_POPUP_GENERATION == GEN_5)
         secondaryPopUpWindowId = GetSecondaryPopUpWindowId();
 
+    /*
     if (regionMapSectionId >= KANTO_MAPSEC_START)
     {
         if (regionMapSectionId > KANTO_MAPSEC_END)
@@ -716,6 +718,7 @@ static void LoadMapNamePopUpWindowBg(void)
         else
             regionMapSectionId = 0; // Discard kanto region sections;
     }
+    */        
 
     if (OW_POPUP_GENERATION == GEN_5)
     {
@@ -740,6 +743,7 @@ static void LoadMapNamePopUpWindowBg(void)
     else
     {
         popUpThemeId = sMapSectionToThemeId[regionMapSectionId];
+        DebugPrintf("Popup theme: %d", popUpThemeId);
         LoadBgTiles(GetWindowAttribute(popupWindowId, WINDOW_BG), sMapPopUp_OutlineTable[popUpThemeId], 0x400, 0x21D);
         CallWindowFunction(popupWindowId, DrawMapNamePopUpFrame);
         PutWindowTilemap(popupWindowId);

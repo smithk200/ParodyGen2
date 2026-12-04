@@ -71,9 +71,41 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
         {
             [TRAINER_SLIDE_DYNAMAX] = COMPOUND_STRING("I'm gonna smoke my weed!{PAUSE_UNTIL_PRESS}"),
         },
+        [TRAINER_BRIE_1] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Are you ready to face against\nmy cute Pokémon?{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_NORMAN_1] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("The power of Normal-type Pokémon…\nYou don't know the full power, kid!{PAUSE_UNTIL_PRESS}"),
+        },
         [TRAINER_MORTY_1] =
         {  
             [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Rick: Wow, you made it this far? Well, shit!\pMorty: C'mon, Pokémon!\nD-don't give up on us now!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_BEA_1] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Alright, it's time we put the\npedal to the metal!\pI'm not giving up, so neither should you!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_BEA_1_2] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Alright, it's time we put the\npedal to the metal!\pI'm not giving up, so neither should you!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_BEA_1_3] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Alright, it's time we put the\npedal to the metal!\pI'm not giving up, so neither should you!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_MATT_1] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Oh! Ah!\nI'm going all in on this fight!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_MATT_1_2] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Oh! Ah!\nI'm going all in on this fight!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_MATT_1_3] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Oh! Ah!\nI'm going all in on this fight!{PAUSE_UNTIL_PRESS}"),
         },
         [TRAINER_CLAY_1] =
         {
@@ -86,6 +118,10 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
         [TRAINER_CLAY_1_3] =
         {
             [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("WHY DO YOU QUIT WORKING ON ME!!!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_CLAIR_1] =
+        {
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("I'm on my last Pokémon?\nHow could this be?{PAUSE_UNTIL_PRESS}"),
         },
         [TRAINER_NATE_1] =
         {
@@ -352,6 +388,7 @@ enum TrainerSlideTargets ShouldDoTrainerSlide(enum BattlerId battler, enum Train
     case TRAINER_SLIDE_MEGA_EVOLUTION:
     case TRAINER_SLIDE_Z_MOVE:
     case TRAINER_SLIDE_DYNAMAX:
+    case TRAINER_SLIDE_TERA:
         shouldRun = TRUE;
         break;
     default:

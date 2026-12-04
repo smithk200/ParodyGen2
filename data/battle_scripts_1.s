@@ -46,6 +46,7 @@ BattleScript_MagnitudeMessage::
 
 BattleScript_Terastallization::
 	@ TODO: no string prints in S/V, but right now this helps with clarity
+	trytrainerslideteramsg
 	printstring STRINGID_PKMNTERAS
 	playanimation BS_ATTACKER, B_ANIM_TERA_CHARGE
 	waitanimation
@@ -6264,6 +6265,81 @@ BattleScript_TargetProtected::
 BattleScript_CouldntFullyProtect::
 	printstring STRINGID_COULDNTFULLYPROTECT
 	waitmessage B_WAIT_TIME_LONG
+	return
+
+BattleScript_PokemonSnortedCocaine::
+	playanimation BS_SCRIPTING, B_ANIM_HELD_ITEM_EFFECT, sB_ANIM_ARG1
+	printstring STRINGID_PKMN_SNORTED_COCAINE
+	printstring STRINGID_DRUGS_CONFUSE_PKMN
+	goto BattleScript_CocaineRet
+BattleScript_CocaineRet::
+	trybattlerstatchange BS_SCRIPTING, STAT_CHANGE_ITEM
+	jumpifability BS_SCRIPTING, ABILITY_OWN_TEMPO, BattleScript_CocaineRet_OwnTempoPrevents
+	jumpifsafeguard BattleScript_CocaineRet_SafeguardProtected
+	seteffectprimary BS_SCRIPTING, BS_SCRIPTING, MOVE_EFFECT_CONFUSION
+	goto BattleScript_CocaineRet_End
+BattleScript_CocaineRet_SafeguardProtected::
+	pause B_WAIT_TIME_SHORT
+	printstring STRINGID_PKMNUSEDSAFEGUARD
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_CocaineRet_End
+BattleScript_CocaineRet_OwnTempoPrevents:
+	pause B_WAIT_TIME_SHORT
+	call BattleScript_AbilityPopUpScripting
+	printstring STRINGID_PKMNPREVENTSCONFUSIONWITH
+	waitmessage B_WAIT_TIME_LONG
+BattleScript_CocaineRet_End:
+	removeitem BS_SCRIPTING
+	return
+
+BattleScript_PokemonTookDrugs::
+	playanimation BS_SCRIPTING, B_ANIM_HELD_ITEM_EFFECT, sB_ANIM_ARG1
+	printstring STRINGID_PKMN_TOOK_DRUGS
+	printstring STRINGID_DRUGS_CONFUSE_PKMN
+	goto BattleScript_DrugsRet
+BattleScript_DrugsRet::
+	trybattlerstatchange BS_SCRIPTING, STAT_CHANGE_ITEM
+	jumpifability BS_SCRIPTING, ABILITY_OWN_TEMPO, BattleScript_DrugsRet_OwnTempoPrevents
+	jumpifsafeguard BattleScript_DrugsRet_SafeguardProtected
+	seteffectprimary BS_SCRIPTING, BS_SCRIPTING, MOVE_EFFECT_CONFUSION
+	goto BattleScript_DrugsRet_End
+BattleScript_DrugsRet_SafeguardProtected::
+	pause B_WAIT_TIME_SHORT
+	printstring STRINGID_PKMNUSEDSAFEGUARD
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_DrugsRet_End
+BattleScript_DrugsRet_OwnTempoPrevents:
+	pause B_WAIT_TIME_SHORT
+	call BattleScript_AbilityPopUpScripting
+	printstring STRINGID_PKMNPREVENTSCONFUSIONWITH
+	waitmessage B_WAIT_TIME_LONG
+BattleScript_DrugsRet_End:
+	removeitem BS_SCRIPTING
+	return
+
+BattleScript_PokemonSmokedWeed::
+	playanimation BS_SCRIPTING, B_ANIM_HELD_ITEM_EFFECT, sB_ANIM_ARG1
+	printstring STRINGID_PKMN_SMOKED_WEED
+	printstring STRINGID_DRUGS_CONFUSE_PKMN
+	goto BattleScript_WeedRet
+BattleScript_WeedRet::
+	trybattlerstatchange BS_SCRIPTING, STAT_CHANGE_ITEM
+	jumpifability BS_SCRIPTING, ABILITY_OWN_TEMPO, BattleScript_WeedRet_OwnTempoPrevents
+	jumpifsafeguard BattleScript_WeedRet_SafeguardProtected
+	seteffectprimary BS_SCRIPTING, BS_SCRIPTING, MOVE_EFFECT_CONFUSION
+	goto BattleScript_WeedRet_End
+BattleScript_WeedRet_SafeguardProtected::
+	pause B_WAIT_TIME_SHORT
+	printstring STRINGID_PKMNUSEDSAFEGUARD
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_WeedRet_End
+BattleScript_WeedRet_OwnTempoPrevents:
+	pause B_WAIT_TIME_SHORT
+	call BattleScript_AbilityPopUpScripting
+	printstring STRINGID_PKMNPREVENTSCONFUSIONWITH
+	waitmessage B_WAIT_TIME_LONG
+BattleScript_WeedRet_End:
+	removeitem BS_SCRIPTING
 	return
 
 BattleScript_BerserkGeneRet::

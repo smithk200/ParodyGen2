@@ -81,7 +81,7 @@ EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
 	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
 	special DrawWholeMapView
-	msgbox EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
+	msgbox EverGrandeCity_ChampionsRoom_TextPhilipJFryPostBattle, MSGBOX_DEFAULT
 	closemessage
 	playse SE_DOOR
 	goto EverGrandeCity_ChampionsRoom_EventScript_ExitForHoF
@@ -103,10 +103,9 @@ EverGrandeCity_ChampionsRoom_EventScript_BrendanAdvice::
 
 EverGrandeCity_ChampionsRoom_EventScript_ExitForHoF::
 	closemessage
-	applymovement LOCALID_CHAMPIONS_ROOM_WALLACE, EverGrandeCity_ChampionsRoom_Movement_WallaceExit
 	applymovement LOCALID_PLAYER, EverGrandeCity_ChampionsRoom_Movement_PlayerExit
 	waitmovement 0
-	warp MAP_EVER_GRANDE_CITY_HALL_OF_FAME, 7, 16
+	warp MAP_EVER_GRANDE_CITY_HALL_OF_FAME, 7, 11
 	releaseall
 	end
 
@@ -132,12 +131,14 @@ EverGrandeCity_ChampionsRoom_Movement_PlayerExitStart:
 	walk_up
 	walk_up
 	step_end
-
+	
 EverGrandeCity_ChampionsRoom_Movement_PlayerExit:
+	walk_left
 	walk_up
-	delay_16
 	walk_up
-	delay_8
+	walk_right
+	walk_up
+	walk_up
 	set_invisible
 	step_end
 
@@ -320,4 +321,4 @@ EverGrandeCity_ChampionsRoom_TextPhilipJFryPostBattle:
 	.string "(Sigh…)\p"
 	.string "I barely got to hold my title as Champion…\p"
 	.string "Damn him and his stupid rules!\p"
-	.string "Anyway, follow me.$"
+	.string "Go into the room behind me, I guess…$"

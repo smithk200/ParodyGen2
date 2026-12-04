@@ -187,7 +187,7 @@
 #define FLAG_FORCE_MIRAGE_TOWER_VISIBLE      0x9D
 #define FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE   0x9E
 #define FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE     0x9F
-#define FLAG_COOL_PAINTING_MADE              0xA0
+#define FLAG_GARBAGEFLAG              0xA0
 #define FLAG_BEAUTY_PAINTING_MADE            0xA1
 #define FLAG_CUTE_PAINTING_MADE              0xA2
 #define FLAG_SMART_PAINTING_MADE             0xA3
@@ -319,12 +319,12 @@
 #define FLAG_RECEIVED_DEVON_SCOPE            0x11D
 #define FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE  0x11E
 #define FLAG_MET_DEVON_EMPLOYEE              0x11F
-#define FLAG_MET_RIVAL_RUSTBORO              0x120
+#define FLAG_GARBAGEFLAG              0x120
 #define FLAG_RECEIVED_SILK_SCARF             0x121
-#define FLAG_NOT_READY_FOR_BATTLE_ROUTE_120  0x122
+#define FLAG_GARBAGEFLAG  0x122
 #define FLAG_RECEIVED_SS_TICKET              0x123
-#define FLAG_MET_RIVAL_LILYCOVE              0x124
-#define FLAG_MET_RIVAL_IN_HOUSE_AFTER_LILYCOVE 0x125
+#define FLAG_GARBAGEFLAG              0x124
+#define FLAG_GARBAGEFLAG 0x125
 #define FLAG_EXCHANGED_SCANNER               0x126
 #define FLAG_KECLEON_FLED_FORTREE            0x127
 #define FLAG_PETALBURG_MART_EXPANDED_ITEMS   0x128
@@ -787,7 +787,7 @@
 #define FLAG_ITEM_HEAVY_BALL                                        0x2D9 // Unused Flag
 
 #define FLAG_GOT_SILK_SCARF                                         0x2DA //HnS NormalFlags Block 2
-#define FLAG_GOT_MYSTICWATER                                        0x2DB
+#define FLAG_GOT_BLACK_GLASSES                                        0x2DB
 #define FLAG_GOT_BERRY_ROUTE_30_HOUSE                               0x2DC
 #define FLAG_HIDE_VIOLET_CITY_EARL                                  0x2DD
 #define FLAG_HIDE_TRAINER_SCHOOL_EARL                               0x2DE

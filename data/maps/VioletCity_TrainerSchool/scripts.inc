@@ -92,9 +92,8 @@ VioletCity_TrainerSchool_Text_Teacher:
 	.string "but will eventually become a\l"
 	.string "mighty Tyranitar, at the cost of\l"
 	.string "much Exp.\p"
-	.string "Only the most dedicated trainers\n"
-	.string "should attempt to train such a\l"
-	.string "Pokémon.$"
+	.string "If you train your Pokémon\n"
+	.string "long enough, it will evolve.$"
 
 VioletCity_TrainerSchool_Text_TeachHowToWin:
 	.string "Good! Teach you, I will!\p"

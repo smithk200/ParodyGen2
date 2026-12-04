@@ -4,7 +4,7 @@ LilycoveCity_LilycoveMuseum_2F_MapScripts::
 	.byte 0
 
 LilycoveCity_LilycoveMuseum_2F_OnLoad:
-	goto_if_set FLAG_COOL_PAINTING_MADE, LilycoveCity_LilycoveMuseum_2F_EventScript_SetCoolPainting
+	goto_if_set FLAG_GARBAGEFLAG, LilycoveCity_LilycoveMuseum_2F_EventScript_SetCoolPainting
 	goto LilycoveCity_LilycoveMuseum_2F_EventScript_CheckBeautyPainting
 	end
 
@@ -151,7 +151,7 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_ToughPainting::
 
 LilycoveCity_LilycoveMuseum_2F_EventScript_CoolPainting::
 	lockall
-	goto_if_set FLAG_COOL_PAINTING_MADE, LilycoveCity_LilycoveMuseum_2F_EventScript_ShowCoolPainting
+	goto_if_set FLAG_GARBAGEFLAG, LilycoveCity_LilycoveMuseum_2F_EventScript_ShowCoolPainting
 	msgbox LilycoveCity_LilycoveMuseum_2F_Text_ItsRedPictureFrame, MSGBOX_SIGN
 	end
 

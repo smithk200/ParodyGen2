@@ -297,18 +297,21 @@ Route104_Text_BillyPostBattle:
 	.string "but it caused the world to freeze…$"
 
 Route104_Text_HaleyIntro:
-	.string "Should I…\n"
-	.string "Or shouldn't I?\p"
-	.string "Okay, sure, I will battle!$"
+	.string "Come the fuck on!\n"
+	.string "Why do I have to battle you!\p$"
 
 Route104_Text_HaleyDefeat:
-	.string "I shouldn't have battled…$"
+	.string "This isn't fair…\n"
+	.string "You cheated!$"
 
 Route104_Text_HaleyPostBattle:
 	.string "If you're faced with a decision and\n"
 	.string "you let someone else choose for you,\l"
 	.string "you will regret it, however things\l"
-	.string "turn out.$"
+	.string "turn out.\p"
+	.string "Just like when I let my husband choose\n"
+	.string "to augment that one part of me…\p"
+	.string "COME ON, MAN!$"
 
 Route104_Text_HaleyRegister1:
 	.string "You're strong, but should I register\n"
@@ -343,7 +346,8 @@ Route104_Text_WinstonDefeat:
 
 Route104_Text_WinstonPostBattle:
 	.string "There are some things money can't buy.\n"
-	.string "That's Pokémon…$"
+	.string "Like a planet.\p"
+	.string "Oh, WHY can't I get that new planet?$"
 
 Route104_Text_WinstonRegister1:
 	.string "Hm?\n"
@@ -378,8 +382,8 @@ Route104_Text_CindyDefeat:
 	.string "Oh, my!$"
 
 Route104_Text_CindyPostBattle:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "“Hello” starts with “Hell.”\n"
+	.string "I wish hell on you!$"
 
 Route104_Text_CindyRegister1:
 	.string "Hello, we meet again.\p"

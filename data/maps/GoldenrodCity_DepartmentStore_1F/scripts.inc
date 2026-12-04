@@ -48,12 +48,11 @@ GoldenrodDeptStore1_Text_Gentleman:
     .string "as Game Corner prizes.$"
 
 GoldenrodDeptStore1_Text_PokefanF:
-    .string "I'm raring to shop again today!$"
+    .string "Billy, don't call me names!$"
 
 GoldenrodDeptStore1_Text_BugCatcher:
-    .string "Mom's good at bargain hunting.\p"
-    .string "She always buys stuff at lower\n"
-    .string "prices.$"
+    .string "Fatty!\n"
+	.string "Fatty McFatFat!$"
 
 GoldenrodDeptStore1_Text_Directory:
     .string "<1F Service Counter>\p"

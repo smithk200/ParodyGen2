@@ -17,6 +17,30 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	release
 	end
 
+Azalea_Mart_EventScript_PeterGriffin::
+	lock
+	faceplayer
+	goto_if_set FLAG_PETER_GRIFFIN_CUTAWAY_GAG, CommonEventScript_End
+	msgbox Azalea_Mart_Text_CafePeterGriffin, MSGBOX_AUTOCLOSE
+	setflag FLAG_PETER_GRIFFIN_CUTAWAY_GAG
+	setflag FLAG_SPAWN_INVISIBLE
+	setvar VAR_GARBAGEVAR, 1
+	warp MAP_MART_PETER_GRIFFIN_CUTAWAY_GAG_SCENE, 8, 6
+	release
+	end
+
+AzaleaMart_Trigger_SetCutawayPosition1::
+	setvar VAR_CUTAWAY_POSITION, 1
+	end
+
+AzaleaMart_Trigger_SetCutawayPosition2::
+	setvar VAR_CUTAWAY_POSITION, 2
+	end
+
+AzaleaMart_Trigger_SetCutawayPosition3::
+	setvar VAR_CUTAWAY_POSITION, 3
+	end
+
 AzaleaMart_Text_CooltrainerM:
 	.string "Are you able to buy a Great Ball?\n"
 	.string "All I can buy are Poké Balls.\p"
@@ -32,3 +56,12 @@ AzaleaMart_Text_BugCatcher:
 	.string "Pokémon than a Poké Ball.\p"
 	.string "Great balls, great balls of fire!$"
 
+Azalea_Mart_Text_CafePeterGriffin:
+	.string "Hey, {PLAYER}!\p"
+	.string "I'm shopping for items at a Pokémon\n"
+	.string "Mart!\p"
+	.string "Never have I ever seen items like\n"
+	.string "these!\p"
+	.string "Which reminds me of that one time\n"
+	.string "where I went to that organic\l"
+	.string "grocery store.$"

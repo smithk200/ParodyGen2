@@ -138,6 +138,7 @@ CherryGroveCity_EventScript_GentTour::
 CherryGroveCity_EventScript_Fisherman::
 	lock
 	faceplayer
+	goto_if_unset FLAG_BADGE01_GET, CherryGroveCity_EventScript_Fisherman3
 	goto_if_set FLAG_GOT_MYSTICWATER, CherryGroveCity_EventScript_Fisherman2
 	msgbox CherrygroveCity_Text_MysticWaterGuyBefore, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CherryGroveCity_EventScript_Fisherman2
@@ -150,6 +151,12 @@ CherryGroveCity_EventScript_Fisherman::
 
 CherryGroveCity_EventScript_Fisherman2::
 	msgbox CherrygroveCity_Text_MysticWaterGuyAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+CherryGroveCity_EventScript_Fisherman3::
+	msgbox CherrygroveCity_Text_Fisherman3, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -306,7 +313,7 @@ CherrygroveCity_Text_GuideGentMart:
 	.string "They sell Balls for catching wild\n"
 	.string "Pokémon and other useful items.\p"
 	.string "If you get real good, you can\n"
-	.string "buy items such as Elixirs and\n"
+	.string "buy items such as Elixirs and\l"
 	.string "Max Elixirs.$"
 
 CherrygroveCity_Text_GuideGentRoute30:
@@ -366,26 +373,39 @@ CherrygroveCity_Text_RivalID:
 	.string "You saw my name...$"
 
 CherrygroveCity_Text_TeacherHaveMapCard:
-	.string "When you're with Pokémon,\n"
-	.string "going anywhere is fun.$"
+	.string "What's up with New Bark Town?\n"
+	.string "Apparently they have some sort\l"
+	.string "of dog overload.\p"
+	.string "Personally, I'd steer clear.\n"
+	.string "I'm not a dog person.$"
 
 CherrygroveCity_Text_YoungsterNoPokedex:
 	.string "Mr. Pokémon's house is still\n"
-	.string "farther up ahead.$"
+	.string "farther up ahead.\p"
+	.string "Mr. Pokémon is in a serious\n"
+	.string "relationship with his Rapidash.\p"
+	.string "Grown-ups are so weird!$"
 
 CherrygroveCity_Text_YoungsterHavePokedex:
 	.string "I battled the trainers on the\n"
 	.string "road.\p"
-	.string "My Pokémon lost. They're a\n"
-	.string "mess! I must take them to a\l"
-	.string "Pokémon Center.$"
+	.string "My Pokémon lost. They're no\n"
+	.string "match for that Joey guy!$"
 
 CherrygroveCity_Text_MysticWaterGuyBefore:
-	.string "A Pokémon I caught had an\n"
-	.string "item.\p"
-	.string "I think it's Mystic Water.\p"
+	.string "Wow, you beat Damian! Neat-o!\p"
+	.string "As promised, I'll give you this\n"
+	.string "legal item.\p"
+	.string "It's a Mystic Water.\p"
 	.string "I don't need it, so do you\n"
 	.string "want it?$"
+
+CherrygroveCity_Text_Fisherman3:
+	.string "Hey.\p"
+	.string "If you can prove to me your\n"
+	.string "strength as a Pokémon Trainer,\l"
+	.string "I'll give you something good.\p"
+	.string "And legal, too!$"
 
 CherrygroveCity_Text_MysticWaterGuyAfter:
 	.string "Back to fishing for me, then.$"

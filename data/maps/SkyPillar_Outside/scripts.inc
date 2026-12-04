@@ -14,7 +14,6 @@ SkyPillar_Outside_EventScript_HideMapNamePopup::
 	return
 
 SkyPillar_Outside_EventScript_CheckSetAbnormalWeather::
-	call_if_set FLAG_GARBAGEFLAG, Common_EventScript_SetAbnormalWeather
 	return
 
 SkyPillar_Outside_OnLoad:

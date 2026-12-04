@@ -56,21 +56,29 @@ PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
 	.string "That PC-based Pokémon Storage\n"
 	.string "System…\p"
 	.string "Whoever made it must be some kind\n"
-	.string "of a scientific wizard!$"
+	.string "of a scientific wizard!\p"
+	.string "Inventing things sure is fun!$"
 
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
 	.string "When my Pokémon ate an\n"
-	.string "Oran Berry, it regained Hp!$"
+	.string "Oran Berry, it regained HP!\p"
+	.string "And when my Pokémon ate a metal\n"
+	.string "sprocket, we had to rush it to the\l"
+	.string "hospital.\p"
+	.string "Aren't Pokémon the darndest things?$"
 
 PetalburgCity_PokemonCenter_1F_Text_ManyTypesOfPokemon:
 	.string "There are many types of Pokémon.\p"
 	.string "All types have their strengths and\n"
 	.string "weaknesses against other types.\p"
 	.string "Depending on the types of Pokémon,\n"
-	.string "a battle could be easy or hard.$"
+	.string "a battle could be easy or hard.\p"
+	.string "I just hope that you have your\n"
+	.string "wits about you when you play\l"
+	.string "Pokémon Too Many Types 2!$"
 
 PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
-	.string "For example, your Treecko\n"
+	.string "For example, your Chikorita\n"
 	.string "is a Grass type.\p"
 	.string "It's strong against the Water and\n"
 	.string "Ground types.\p"
@@ -78,7 +86,7 @@ PetalburgCity_PokemonCenter_1F_Text_TreeckoIsGrassType:
 	.string "Pokémon.$"
 
 PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
-	.string "For example, your Torchic\n"
+	.string "For example, your Cyndaquil\n"
 	.string "is a Fire type.\p"
 	.string "It's strong against the Grass and\n"
 	.string "Bug types.\p"
@@ -86,7 +94,7 @@ PetalburgCity_PokemonCenter_1F_Text_TorchicIsFireType:
 	.string "Pokémon.$"
 
 PetalburgCity_PokemonCenter_1F_Text_MudkipIsWaterType:
-	.string "For example, your Mudkip\n"
+	.string "For example, your Totodile\n"
 	.string "is a Water type.\p"
 	.string "It's strong against the Fire type.\p"
 	.string "But, it's weak against Grass-type\n"

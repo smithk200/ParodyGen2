@@ -22,6 +22,14 @@ Route2_EventScript_Doug::
 	msgbox Route2_Text_BugCatcherDoug_AfterBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route2_EventScript_PeterGriffin::
+	trainerbattle_single TRAINER_DOUG, Route2_Text_PeterGriffin_Seen, Route2_Text_PeterGriffin_Beaten
+	msgbox Route2_Text_PeterGriffin_AfterBattle, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_PETERGRIFFIN_ROUTE2, Route2_Movement_PeterGriffinExit
+	waitmovement 0
+	setflag FLAG_HIDE_PETER_GRIFFIN_ROUTE_2
+	end
+
 Route2_EventScript_Sign::
 	msgbox Route2_Text_Sign, MSGBOX_SIGN
 	end
@@ -38,6 +46,27 @@ Route2_EventScript_Nugget::
     finditem ITEM_NUGGET
     end
 
+Route2_Text_PeterGriffin_Seen:
+	.string "Oh my God, it's you!\n"
+	.string "God, those kids were annoying,\l"
+	.string "I tell ya.\p"
+	.string "But you're no match for me.\n"
+	.string "I mean it.\p"
+	.string "I'm not going to let you humiliate me\n"
+	.string "again.$"
+
+Route2_Text_PeterGriffin_Beaten:
+	.string "Waah! Waah!$"
+
+Route2_Text_PeterGriffin_AfterBattle:
+	.string "God, you're really starting to piss\n"
+	.string "me off.\p"
+	.string "You're just a pathetic little kid!\n"
+	.string "I'm WAY older than you!\p"
+	.string "Ah, well I better get back to the\n"
+	.string "Clam.\p"
+	.string "And I hope I never see you again.$"
+
 Route2_Text_BugCatcherRob_Seen:
 	.string "My bug Pokémon are tough. Prepare to\n"
 	.string "lose!$"
@@ -51,17 +80,20 @@ Route2_Text_BugCatcherRob_AfterBattle:
 
 Route2_Text_BugCatcherEd_Seen:
 	.string "If you walk in tall grass wearing\n"
-	.string "shorts, do you get nicks and cuts?$"
+	.string "shorts, do you get nicks and cuts?\p"
+	.string "'Cause I sure do, lil' feller!$"
 
 Route2_Text_BugCatcherEd_Beaten:
 	.string "Ouch, ouch, ouch!$"
 
 Route2_Text_BugCatcherEd_AfterBattle:
-	.string "They'll really sting when you take a\n"
-	.string "bath.$"
+	.string "Maybe I should stop walking in the\n"
+	.string "tall grass.\p"
+	.string "Then maybe my Lyme disease will go\n"
+	.string "away.$"
 
 Route2_Text_BugCatcherDoug_Seen:
-	.string "Why don't girls like bug Pokémon?$"
+	.string "Why don't robots like bug Pokémon?$"
 
 Route2_Text_BugCatcherDoug_Beaten:
 	.string "No good!$"
@@ -69,7 +101,7 @@ Route2_Text_BugCatcherDoug_Beaten:
 Route2_Text_BugCatcherDoug_AfterBattle:
 	.string "Bug Pokémon squish like plush toys\n"
 	.string "when you squeeze their bellies.\p"
-	.string "I love how they feel!$"
+	.string "Wiggly giggly woo!$"
 
 Route2_Text_Sign:
 	.string "Route 2\p"
@@ -78,3 +110,13 @@ Route2_Text_Sign:
 Route2_Text_DiglettsCaveSign:
 	.string "Wiglett's Cave$"
 
+Route2_Movement_PeterGriffinExit:
+	walk_down
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end

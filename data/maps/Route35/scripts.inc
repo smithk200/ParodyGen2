@@ -100,15 +100,18 @@ Route35_PeterGriffin_Movement::
 	step_end
 
 Route35_Text_CamperIvanSeen:
-	.string "I've been getting Pokémon data off\n"
-	.string "my radio. I think I'm good.$"
+	.string "Back in my day, we didn't HAVE those\n"
+	.string "lil' Pokémon fellers!\p"
+	.string "Times sure have changed!$"
 
 Route35_Text_CamperIvanBeaten:
+	.string "Uncle\n"
 	.string "I give!$"
 
 Route35_Text_CamperIvanAfter:
-	.string "Music on the radio changes the\n"
-	.string "moods of wild Pokémon.$"
+	.string "I like listening to doo-wop on\n"
+	.string "my Radio here.\p"
+	.string "It's music from my day!$"
 
 Route35_Text_CamperElliotSeen:
 	.string "I'm gonna show my girlfriend I'm\n"
@@ -157,22 +160,27 @@ Route35_Text_BirdKeeperBryanAfter:
 	.string "He turns it into a custom Ball.$"
 
 Route35_Text_JugglerIrwinSeen:
-	.string "Behold my graceful Ball dexterity!$"
+	.string "You know what my favorite\n"
+	.string "Pokémon is?\p"
+	.string "Gulpin!\p"
+	.string "You wanna know why?\p"
+	.string "GULPIN DEEZ NUTS!!!$"
 
 Route35_Text_JugglerIrwinBeaten:
-	.string "Whew! That was a jolt!$"
+	.string "Gaah!\n"
+	.string "My nuts!$"
 
 Route35_Text_JugglerIrwinAfter:
-	.string "I was going to dazzle you with my\n"
-	.string "prize Pokémon.\p"
-	.string "But your prowess electrified me!$"
+	.string "You know, even after my loss,\n"
+	.string "I'll still be Gulpin deez nuts\l"
+	.string "for a long while.$"
 
 Route35_Text_BugCatcherArnieSeen:
-	.string "I'll go anywhere if bug Pokémon\n"
-	.string "appear there.$"
+	.string "I just LOVE catching bugs!\n"
+	.string "They are just so googly-moogly!$"
 
 Route35_Text_BugCatcherArnieBeaten:
-	.string "Huh? I shouldn't have lost that…$"
+	.string "My cutesy-wootsy little bugs…$"
 
 Route35_Text_BugCatcherArnieAfter:
 	.string "My Venonat won me the Bug-Catching\n"

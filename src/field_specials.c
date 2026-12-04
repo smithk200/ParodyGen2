@@ -1032,6 +1032,11 @@ static bool32 IsBuildingPCTileFrlg(u32 tileId)
     return FALSE;
 }
 
+static bool32 IsBuildingPCTileHoenn(u32 tileId)
+{
+    return gMapHeader.mapLayout->primaryTileset == &gTileset_Building && (tileId == METATILE_Building_PC_On_Hoenn || tileId == METATILE_Building_PC_Off_Hoenn);
+}
+
 static bool32 IsPlayerHousePCTile(u32 tileId)
 {
     if (IS_FRLG)
@@ -1064,7 +1069,8 @@ static bool8 IsPlayerInFrontOfPC(void)
     return IsBuildingPCTile(tileInFront)
         || IsBuildingPCTileFrlg(tileInFront)
         || IsPlayerHousePCTile(tileInFront)
-        || IsPlayerHousePCTileFrlg(tileInFront);
+        || IsPlayerHousePCTileFrlg(tileInFront)
+        || IsBuildingPCTileHoenn(tileInFront);
 }
 
 // Task data for Task_PCTurnOnEffect and Task_LotteryCornerComputerEffect
@@ -1145,6 +1151,8 @@ static void PCTurnOnEffect_SetMetatile(s16 isScreenOn, s8 dx, s8 dy)
         // Screen is on, set it off
         if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
             metatileId = IS_FRLG ? METATILE_BuildingFrlg_PCOff : METATILE_Building_PC_Off;
+        else if (gSpecialVar_0x8004 == PC_LOCATION_HOENN)
+            metatileId = METATILE_Building_PC_Off_Hoenn;
         else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
             metatileId = METATILE_BrendansMaysHouse_BrendanPC_Off;
         else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)
@@ -1157,6 +1165,8 @@ static void PCTurnOnEffect_SetMetatile(s16 isScreenOn, s8 dx, s8 dy)
         // Screen is off, set it on
         if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
             metatileId = IS_FRLG ? METATILE_BuildingFrlg_PCOn : METATILE_Building_PC_On;
+        else if (gSpecialVar_0x8004 == PC_LOCATION_HOENN)
+            metatileId = METATILE_Building_PC_On_Hoenn;
         else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
             metatileId = METATILE_BrendansMaysHouse_BrendanPC_On;
         else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)
@@ -1203,14 +1213,22 @@ static void PCTurnOffEffect(void)
     }
 
     if (gSpecialVar_0x8004 == PC_LOCATION_OTHER)
-        metatileId = IS_FRLG ? METATILE_BuildingFrlg_PCOff : METATILE_Building_PC_Off;
+    {
+        if (gMapHeader.region == REGION_HOENN)
+            metatileId = METATILE_Building_PC_Off_Hoenn;
+        else
+            metatileId = IS_FRLG ? METATILE_BuildingFrlg_PCOn : METATILE_Building_PC_On;
+    }
     else if (gSpecialVar_0x8004 == PC_LOCATION_BRENDANS_HOUSE)
         metatileId = METATILE_BrendansMaysHouse_BrendanPC_Off;
     else if (gSpecialVar_0x8004 == PC_LOCATION_MAYS_HOUSE)
         metatileId = METATILE_BrendansMaysHouse_MayPC_Off;
     else if (gSpecialVar_0x8004 == PC_LOCATION_PLAYER_HOUSE_FRLG)
         metatileId = METATILE_GenericBuilding1_PlayersPCOff;
+    else if (gSpecialVar_0x8004 == PC_LOCATION_HOENN)
+        metatileId = METATILE_Building_PC_Off_Hoenn;
 
+    DebugPrintf("Metatile ID %d", metatileId);
     MapGridSetMetatileIdAt(gSaveBlock1Ptr->pos.x + dx + MAP_OFFSET, gSaveBlock1Ptr->pos.y + dy + MAP_OFFSET, metatileId | MAPGRID_IMPASSABLE);
     DrawWholeMapView();
 }

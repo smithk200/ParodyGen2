@@ -40,15 +40,15 @@ MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
 	.string "I doubt I'll forget about him!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "When I accessed the Record Corner,\n"
-	.string "the data for what's hot in Dewford\l"
-	.string "got updated.\p"
-	.string "Now that bit of data is the same\n"
-	.string "as my friend's!$"
+	.string "When I accessed the cocaine dealer\n"
+	.string "in Dewford, the price for what's “hot”\l"
+	.string "went up.\p"
+	.string "Now I can't buy any cocaine, and now I'm\n"
+	.string "very sad.$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "A Record Corner opened upstairs in\n"
-	.string "the Pokémon Center.\p"
+	.string "An illegal cocaine trade opened in\n"
+	.string "Dewford Town.\p"
 	.string "I don't know what it's about, but it\n"
 	.string "sounds fun. I'll go check it out!$"
 

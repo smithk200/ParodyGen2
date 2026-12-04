@@ -320,28 +320,29 @@ LakeOfRage_Text_CooltrainerF:
 
 
 LakeOfRage_Text_FisherAndreSeen:
-    .string "Let me battle with the Pokémon I\n"
-    .string "just caught!$"
+    .string "You know what I did last night?\n"
+	.string "Your mom.$"
 
 LakeOfRage_Text_FisherAndreBeaten:
-    .string "I might be an expert angler, but\n"
-    .string "I stink as a Pokémon trainer…$"
+    .string "Well, your mom didn't help me\n"
+	.string "with raising my Pokémon!$"
 
 LakeOfRage_Text_FisherAndreAfter:
-    .string "I won't lose as an angler! I catch\n"
-    .string "Pokémon all day.$"
-
+    .string "I won't lose as an trainer! I do\n"
+    .string "your mom all night.$"
 
 LakeOfRage_Text_FisherRaymondSeen:
     .string "No matter what I do, all I catch\n"
-    .string "are the same Pokémon…$"
+    .string "are the same damn Magikarp over and\l"
+	.string "over again…$"
 
 LakeOfRage_Text_FisherRaymondBeaten:
-    .string "My line's all tangled up…$"
+    .string "Why must I always pick Magikarp!\n"
+	.string "They suck!$"
 
 LakeOfRage_Text_FisherRaymondAfter:
-    .string "Why can't I catch any good\n"
-    .string "Pokémon?$"
+    .string "Maybe if I switched to some other\n"
+    .string "Pokémon, I would do a better job.$"
 
 LakeOfRage_Text_CooltrainermAaronSeen:
     .string "If a trainer spots another trainer,\n"
@@ -356,21 +357,21 @@ LakeOfRage_Text_CooltrainermAaronAfter:
     .string "powerful through constant battling.$"
 
 LakeOfRage_Text_CooltrainerfLoisSeen:
-    .string "What happened to the red\n"
-    .string "Gyarados?\p"
-    .string "It's gone?\p"
-    .string "Oh, darn. I came here for\n"
-    .string "nothing?\p"
-    .string "I know--let's battle!$"
+    .string "Have you seen my husband?\p"
+	.string "His name's Petah.\p"
+	.string "I've been looking for him.\p"
+	.string "Petah said to watch out for some\n"
+	.string "kid about your height.\p"
+	.string "They're supposed to be a\n"
+	.string "strong trainer!$"
 
 LakeOfRage_Text_CooltrainerfLoisBeaten:
-    .string "Good going!$"
+    .string "Ah, so you must be the kid Petah\n"
+	.string "was talking about…$"
 
 LakeOfRage_Text_CooltrainerfLoisAfter:
-    .string "Come to think of it, I've seen a\n"
-    .string "pink Butterfree.$"
-
-
+    .string "I can see why Petah likes this\n"
+	.string "place so much.$"
 
 LakeOfRage_EventScript_Wesley::
 	lock
@@ -451,4 +452,243 @@ LakeOfRage_Text_Sign:
     .string "also known as Gyarados Lake.$"
 
 LakeOfRage_Text_FishingGuruSign:
-    .string "Fishing Guru'sHouse$"
+    .string "Fishing Guru's House$"
+
+LakeOfRage_Trigger_TalkedToPeterOddSide::
+	goto_if_set FLAG_HIDE_PETER_AND_LOIS_LAKE_OF_RAGE, Common_EventScript_End
+	applymovement OBJ_EVENT_ID_PLAYER, LakeOfRage_Movement_AdjustPlayerMovementPeter
+	waitmovement 0
+	goto LakeOfRage_EventScript_PeterGriffin
+
+LakeOfRage_Trigger_TalkedToLoisOddSide::
+	goto_if_set FLAG_HIDE_PETER_AND_LOIS_LAKE_OF_RAGE, Common_EventScript_End
+	applymovement OBJ_EVENT_ID_PLAYER, LakeOfRage_Movement_AdjustPlayerMovementLois
+	waitmovement 0
+	goto LakeOfRage_EventScript_LoisGriffin
+
+LakeOfRage_EventScript_LoisGriffin::
+	setvar VAR_TEMP_1, 1
+	goto LakeOfRage_EventScript_PeterGriffinMulti
+
+LakeOfRage_EventScript_PeterGriffin::
+	setvar VAR_TEMP_1, 0
+	goto LakeOfRage_EventScript_PeterGriffinMulti
+
+LakeOfRage_EventScript_PeterGriffinMulti::
+	playse SE_PIN
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_FaceDown
+	applymovement LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE, Common_Movement_FaceDown
+	waitmovement 0
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_PeterGriffin_Text1, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_LoisGriffin_Text1, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_PeterGriffin_Text2, MSGBOX_AUTOCLOSE
+	clearflag FLAG_HIDE_FRY_LAKE_OF_RAGE
+	addobject LOCALID_FRY_LAKE_OF_RAGE
+	call_if_eq VAR_TEMP_1, 0, LakeOfRage_EventScript_FryJoinsTheBattle1
+	call_if_eq VAR_TEMP_1, 1, LakeOfRage_EventScript_FryJoinsTheBattle2
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	msgbox LakeOfRage_Fry_Text1, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, Common_Movement_FaceUp
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox LakeOfRage_Fry_Text2, MSGBOX_AUTOCLOSE
+	multi_fixed_2_vs_2 TRAINER_PETER_GRIFFIN_LAKE_OF_RAGE, LakeOfRage_MultiBattlePeterLoss, TRAINER_LOIS_GRIFFIN_LAKE_OF_RAGE, LakeOfRage_MultiBattleLoisLoss, PARTNER_FRY_LAKE_OF_RAGE
+	goto LakeOfRage_EventScript_MultiBattle_PostBattle
+
+LakeOfRage_MultiBattlePeterLoss:
+	.string "WHAT? How could you let us lose, Lois!$"
+	
+LakeOfRage_MultiBattleLoisLoss:
+	.string "Petah, I knew this was a bad idea…$"
+
+LakeOfRage_EventScript_MultiBattle_PostBattle::
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_Peter_Text3, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_Lois_Text2, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_Peter_Text4, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE, LakeOfRage_Movement_PeterLeaves
+	waitmovement 0
+	applymovement LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE, Common_Movement_WalkInPlaceDown
+	waitmovement 0
+	msgbox LakeOfRage_Lois_Text3, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE, LakeOfRage_Movement_LoisLeaves
+	waitmovement 0
+	removeobject LOCALID_PETER_GRIFFIN_LAKE_OF_RAGE
+	removeobject LOCALID_LOIS_GRIFFIN_LAKE_OF_RAGE
+	setflag FLAG_HIDE_PETER_AND_LOIS_LAKE_OF_RAGE
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, Common_Movement_FaceRight
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox LakeOfRage_Fry_Text3, MSGBOX_AUTOCLOSE
+	delay 20
+	msgbox LakeOfRage_Fry_Text4, MSGBOX_AUTOCLOSE
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, LakeOfRage_Movement_FryLeaves
+	waitmovement 0
+	removeobject LOCALID_FRY_LAKE_OF_RAGE
+	setflag FLAG_HIDE_FRY_LAKE_OF_RAGE
+	end
+
+LakeOfRage_EventScript_FryJoinsTheBattle1::
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, LakeOfRage_Movement_FryJoinsTheBattle
+	applymovement OBJ_EVENT_ID_PLAYER, LakeOfRage_Movement_PlayerWaitsForFryToJoinBattle
+	waitmovement 0
+	return
+
+LakeOfRage_EventScript_FryJoinsTheBattle2::
+	applymovement LOCALID_FRY_LAKE_OF_RAGE, LakeOfRage_Movement_FryJoinsTheBattle
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	return
+
+LakeOfRage_Movement_FryJoinsTheBattle:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	face_right
+	step_end
+
+LakeOfRage_Movement_PlayerWaitsForFryToJoinBattle:
+	delay_16
+	delay_16
+	delay_16
+	delay_16
+	delay_16
+	delay_16
+	walk_right
+	face_left
+	step_end
+
+LakeOfRage_Movement_PeterLeaves:
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+LakeOfRage_Movement_LoisLeaves:
+	walk_left
+	walk_left
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+LakeOfRage_Movement_FryLeaves:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+LakeOfRage_Movement_AdjustPlayerMovementPeter:
+	walk_down
+	walk_right
+	face_up
+	step_end
+
+LakeOfRage_Movement_AdjustPlayerMovementLois:
+	walk_down
+	walk_left
+	face_up
+	step_end
+
+LakeOfRage_PeterGriffin_Text1:
+	.string "Hey, Lois!\n"
+	.string "It's that annoying kid I told you about!\p" 
+	.string "Which reminds me of that one time when\n"
+	.string "Chris beat me at backgammon.$"
+
+LakeOfRage_LoisGriffin_Text1:
+	.string "Oh for God's sake, Petah!\n"
+	.string "Remember, I've told you to stop\l"
+	.string "telling those tall tales!$"
+
+LakeOfRage_PeterGriffin_Text2:
+	.string "Ya know what, kid?\n"
+	.string "I've had just about enough of you.\p"
+	.string "So ya know what?\p"
+	.string "Lois, you're gonna help me out.\n"
+	.string "Time to teach this kid a lesson.$"
+	
+LakeOfRage_Fry_Text1:
+	.string "Have no fear, Fry is here!\n"
+	.string "Again!\p"
+	.string "{PLAYER}, I won't let that fat guy\n"
+	.string "and his wife battle you alone!\p"
+	.string "You're gonna need backup!$"
+
+LakeOfRage_Fry_Text2:
+	.string "All right, you two!\n"
+	.string "J, Philip I. Fry…\p"
+	.string "No, I mean, I, Philip J. Fry,\n"
+	.string "and {PLAYER} here will take you on!\p"
+	.string "Let's GOOOOOOO!$"
+
+LakeOfRage_Peter_Text3:
+	.string "I shoulda brought Quagmire along instead.\n"
+	.string "At least he would have knocked some\l"
+	.string "sense into that kid…$"
+
+LakeOfRage_Lois_Text2:
+	.string "Petah, just give it a rest.\n"
+	.string "There'll be other chances.\p"
+	.string "I'd appreciate it if you didn't drag me\n"
+	.string "into your silly drama, though.$"
+
+LakeOfRage_Peter_Text4:
+	.string "Yeah, Lois, guess you're right.\n"
+	.string "Well, time to go back to Quahog.\p"
+	.string "I'll have to tell my friends about\n"
+	.string "this place.\p"
+	.string "I'm sure they'll love it!$"
+
+LakeOfRage_Lois_Text3:
+	.string "Excuse me, but I've just got to\n"
+	.string "catch up with Peter.\p"
+	.string "Who knows what he'll do, maybe\n"
+	.string "he could accidentally nuke Quahog.\p"
+	.string "Can't let that happen!$"
+
+LakeOfRage_Fry_Text3:
+	.string "Wow, that was some weird couple.\n"
+	.string "Who were they?\p"
+	.string ".....................\p"
+	.string "So they're Peter and Lois Griffin…$"
+
+LakeOfRage_Fry_Text4:
+	.string "Anyway, {PLAYER}, any time those\n"
+	.string "Griffins, or whoever else, battle you\l"
+	.string "two-on-one, remember, I'll have your\l"
+	.string "back!\p"
+	.string "See ya!$"

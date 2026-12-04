@@ -326,7 +326,7 @@ DragonsDen_Shrine_EventScript_ChoosePartyForMultiBattle::
 	goto DragonsDen_Shrine_EventScript_ReadyForBattlePrompt
 
 DragonsDen_Shrine_EventScript_DoFryMultiBattle::
-	multi_fixed_2_vs_1 TRAINER_CLAIR_DRAGONS_DEN, DragonsDen_Shrine_Text_ClairLoss, PARTNER_FRY
+	multi_fixed_2_vs_1 TRAINER_CLAIR_DRAGONS_DEN_FRY, DragonsDen_Shrine_Text_ClairLoss, PARTNER_FRY_DRAGONS_DEN
 	switch VAR_RESULT
 	case 1, DragonsDen_Clair_UponDefeat
 	fadescreen FADE_TO_BLACK

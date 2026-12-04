@@ -143,7 +143,7 @@ Route37_Text_Sunny_GaveGift:
 
 Route37_Text_Sunny_Sunday:
 	.string "Sunny: My sisters and brothers are\n"
-	.string "Monica, Tuscany, Wesley, Arthur,\l"
+	.string "Monica, Tuscany, Wesley, Thor,\l"
 	.string "Frieda and Santos.\p"
 	.string "They're all older than me!$"
 

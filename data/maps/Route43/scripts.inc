@@ -9,13 +9,18 @@ Route43_MapScript_OnTransition::
 	end
 
 Route43_EventScript_Ben::
-	trainerbattle_single TRAINER_BEN Route43_Text_PokemaniacBenSeen, Route43_Text_PokemaniacBenBeaten
-	msgbox Route43_Text_PokemaniacBenAfter, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BEN Route43_Text_SuperNerdBenSeen, Route43_Text_SuperNerdBenBeaten
+	msgbox Route43_Text_SuperNerdBenAfter, MSGBOX_AUTOCLOSE
 	end
 
 Route43_EventScript_Brent::
-	trainerbattle_single TRAINER_BRENT Route43_Text_PokemaniacBrentSeen, Route43_Text_PokemaniacBrentBeaten
-	msgbox Route43_Text_PokemaniacBrentAfter, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BRENT Route43_Text_SuperNerdBrentSeen, Route43_Text_SuperNerdBrentBeaten
+	msgbox Route43_Text_SuperNerdBrentAfter, MSGBOX_AUTOCLOSE
+	end
+
+Route43_EventScript_Branson::
+	trainerbattle_single TRAINER_BRANSON Route43_Text_SuperNerdBransonSeen, Route43_Text_SuperNerdBransonBeaten
+	msgbox Route43_Text_SuperNerdBransonAfter, MSGBOX_AUTOCLOSE
 	end
 
 Route43_EventScript_Ron::
@@ -50,45 +55,70 @@ Route43_EventScript_Item_Max_Ether::
 	finditem ITEM_MAX_ETHER
 	end
 
-Route43_Text_PokemaniacBenSeen:
+Route43_Text_SuperNerdBenSeen:
     .string "I love Pokémon!\p"
-    .string "That's why I started--and why I'll\n"
-    .string "keep on collecting Pokémon!$"
+    .string "Be prepared to take on my Water\n"
+    .string "type team!$"
 
-Route43_Text_PokemaniacBenBeaten:
+Route43_Text_SuperNerdBenBeaten:
     .string "How could you do this to me?$"
 
-Route43_Text_PokemaniacBenAfter:
-    .string "What else do I like besides\n"
-    .string "Pokémon?\p"
-    .string "Mary on the radio. I bet she's\n"
-    .string "cute!$"
+Route43_Text_SuperNerdBenAfter:
+    .string "Waah! Water type Pokémon might\n"
+    .string "not be the best for me.\p"
+    .string "Though my friends Brent and Branson\n"
+    .string "have things in store for you!$"
 
-Route43_Text_PokemaniacBrentSeen:
-    .string "Hey! Do you have any rare\n"
-    .string "Pokémon?$"
+Route43_Text_SuperNerdBrentSeen:
+    .string "What? You defeated Ben?\n"
+    .string "How dare you!\p"
+    .string "Be prepared to take on my Grass\n"
+    .string "type team!$"
 
-Route43_Text_PokemaniacBrentBeaten:
-    .string "Oh, my poor Pokémon! Darlings!$"
+Route43_Text_SuperNerdBrentBeaten:
+    .string "Why are you doing this to my\n"
+    .string "team!$"
 
-Route43_Text_PokemaniacBrentAfter:
-    .string "I'd be happy just to own a single\n"
-    .string "rare Pokémon.$"
+Route43_Text_SuperNerdBrentAfter:
+    .string "Waah! Grass type Pokémon might\n"
+    .string "not be the best for me.\p"
+    .string "Though my friend Branson\n"
+    .string "has things in store for you!$"
+
+Route43_Text_SuperNerdBransonSeen:
+    .string "Wubba wubba doo doo?\n"
+    .string "You defeated Ben and Brent?\p"
+    .string "How are you doing this?\p"
+    .string "Be prepared to take on my Fire\n"
+    .string "type team!$"
+
+Route43_Text_SuperNerdBransonBeaten:
+    .string "Hubba hubba woo woo!\p"
+    .string "You beat me fair and square!$"
+
+Route43_Text_SuperNerdBransonAfter:
+    .string "Waah! Fire type Pokémon might\n"
+    .string "not be the best for me.\p"
+    .string "Though my friends… wait…\p"
+    .string "Aw, dangit, I'm the last one in\n"
+    .string "line!$"
 
 Route43_Text_PokemaniacRonSeen:
-    .string "Would you get this?\p"
+    .string "Oh no!\p"
     .string "Some Silver guy made fun of my\n"
     .string "Pokémon!\p"
-    .string "Darn it! My Pokémon's great!$"
+    .string "And now I can't deliver the mail\n"
+    .string "on time!\p"
+    .string "My supervisor's gonna kill me!$"
 
 Route43_Text_PokemaniacRonBeaten:
-    .string "My Nidoking did pretty right on!$"
+    .string "My Dragonite did pretty right on!$"
 
 Route43_Text_PokemaniacRonAfter:
-    .string "It's okay for people to like\n"
-    .string "different types of Pokémon.\p"
-    .string "Pokémon isn't just about having the\n"
-    .string "most powerful one.$"
+    .string "Damn my supervisor!\n"
+    .string "He's a piece of shit.\p"
+    .string "Perhaps I can be a supervisor at the\n"
+    .string "Dragonite post office…$"
 
 Route43_Text_FisherMarvinSeen:
     .string "I'm in a slump.\p"
@@ -106,7 +136,9 @@ Route43_Text_FisherMarvinAfter:
 
 Route43_Text_CamperSpencerSeen:
     .string "I can do so much with my\n"
-    .string "Pokémon--it's super-fun!$"
+    .string "Pokémon. I can drive in my car,\l"
+    .string "file my taxes with them--\p"
+    .string "it's super-fun!$"
 
 Route43_Text_CamperSpencerBeaten:
     .string "Losing isn't fun at all…$"
@@ -117,14 +149,15 @@ Route43_Text_CamperSpencerAfter:
 
 Route43_Text_PicnickerTiffanySeen:
     .string "Are you going to Lake Of Rage too?\p"
-    .string "Let's play for a little while!$"
+    .string "It sure makes you angry, doesn't it?$"
 
 Route43_Text_PicnickerTiffanyBeaten:
-    .string "I played too much!$"
+    .string "GRAAAAAAAAAGH!$"
 
 Route43_Text_PicnickerTiffanyWantsPicnic:
-    .string "I'm having a picnic with Pokémon.\p"
-    .string "Won't you join us?$"
+    .string "Wow, I'm so angry just by being\n"
+    .string "near the Lake of Rage.\p"
+    .string "Perhaps I should stay away…$"
 
 Route43_Sign1:
     .string "Route 43\p"

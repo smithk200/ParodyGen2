@@ -81,7 +81,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 === TRAINER_JOY_1 ===
 Name: Joy
@@ -91,8 +91,8 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
-Mugshot: Green
+AI: Semi Smart Trainer
+Mugshot: Yellow
 
 Raichu @ Light Clay
 Level: 63
@@ -166,8 +166,8 @@ Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
-Mugshot: Green
+AI: Semi Smart Trainer
+Mugshot: Yellow
 
 Raichu @ Light Clay
 Level: 63
@@ -240,7 +240,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golem
 Level: 33
@@ -265,7 +265,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 25
@@ -278,8 +278,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Gyarados
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-/* Hi there! Random Hoenn trainers start here! */
 
 === TRAINER_BEN_1 ===
 Name: Ben
@@ -300,6 +298,8 @@ EVs: 252 Atk / 6 SpD / 252 Spe
 - Mach Punch
 - Fire Punch
 
+/* Hi there! Random Hoenn trainers start here! */
+
 === TRAINER_ISABEL ===
 Name: Isabel
 Class: Pokefan
@@ -307,7 +307,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Plusle @ Sitrus Berry
 Level: 100
@@ -324,7 +324,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Minun @ Sitrus Berry
 Level: 100
@@ -341,7 +341,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shiftry
 Level: 6
@@ -367,7 +367,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gholdengo @ Nugget
 Level: 7
@@ -402,7 +402,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rhyperior
 Level: 23
@@ -423,7 +423,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 22
@@ -440,7 +440,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnezone
 Level: 18
@@ -466,7 +466,7 @@ Gender: Male
 Music: Cool
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Luxray
 Level: 17
@@ -491,7 +491,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Camerupt
 Level: 18
@@ -512,7 +512,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sirfetchd
 Level: 67
@@ -533,7 +533,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staraptor
 Level: 25
@@ -554,7 +554,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Houndstone
 Level: 67
@@ -575,7 +575,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Toedscruel
 Level: 25
@@ -596,7 +596,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roserade
 Level: 14
@@ -621,7 +621,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Obstagoon
 Level: 67
@@ -650,7 +650,7 @@ Pic: Running Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dodrio
 Level: 17
@@ -671,7 +671,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Spearow
 Level: 17
@@ -692,7 +692,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rhyperior
 Level: 19
@@ -713,7 +713,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roserade
 Level: 18
@@ -738,7 +738,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azumarill
 Level: 67
@@ -763,7 +763,7 @@ Pic: Ruin Maniac
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Claydol
 Level: 23
@@ -788,7 +788,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Swellow
 Level: 22
@@ -809,7 +809,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sandslash
 Level: 22
@@ -834,7 +834,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Claydol
 Level: 21
@@ -860,7 +860,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Toxtricity
 Level: 17
@@ -881,7 +881,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode
 Level: 17
@@ -906,7 +906,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shiinotic
 Level: 17
@@ -931,7 +931,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Barbaracle
 Level: 18
@@ -948,7 +948,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ledian
 Level: 26
@@ -969,7 +969,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Swellow
 Level: 26
@@ -994,7 +994,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ninjask
 Level: 25
@@ -1028,7 +1028,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellibolt
 Level: 82
@@ -1045,7 +1045,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roserade
 Level: 82
@@ -1062,7 +1062,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dottler
 Level: 85
@@ -1080,7 +1080,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Breloom
 Level: 80
@@ -1101,7 +1101,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Semi Smart Trainer / Try To Faint
 
 Weezing
 Level: 25
@@ -1126,7 +1126,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ninjask
 Level: 82
@@ -1144,7 +1144,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Vileplume
 Level: 80
@@ -1165,7 +1165,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Obstagoon
 Level: 78
@@ -1186,7 +1186,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pawmo
 Level: 15
@@ -1199,7 +1199,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dachsbun
 Level: 24
@@ -1220,7 +1220,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Delibird
 Level: 56
@@ -1237,7 +1237,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tandemaus
 Level: 23
@@ -1258,7 +1258,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wishiwashi
 Level: 58
@@ -1283,7 +1283,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mudbray
 Level: 15
@@ -1300,7 +1300,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Raticate
 Level: 84
@@ -1325,7 +1325,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 13
@@ -1350,7 +1350,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dragonair
 Level: 41
@@ -1375,7 +1375,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Crobat
 Level: 58
@@ -1397,7 +1397,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Golem @ Quick Claw
 Level: 66
@@ -1454,7 +1454,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoran M
 Level: 9
@@ -1471,7 +1471,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 54
@@ -1496,7 +1496,7 @@ Pic: Kimono Girl
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Blue
 
 Vaporeon
@@ -1514,7 +1514,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mantyke
 Level: 27
@@ -1532,7 +1532,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Politoed
 Level: 33
@@ -1573,7 +1573,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wooloo
 Level: 19
@@ -1594,7 +1594,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Charjabug
 Level: 15
@@ -1607,7 +1607,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rolycoly
 Level: 33
@@ -1632,7 +1632,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Fletchling
 Level: 9
@@ -1649,7 +1649,7 @@ Pic: Expert F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golurk
 Level: 44
@@ -1670,7 +1670,7 @@ Pic: Kimono Girl
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Yellow
 
 Jolteon
@@ -1688,7 +1688,7 @@ Pic: Collector
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Porygon
 Level: 40
@@ -1721,7 +1721,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacool
 Level: 13
@@ -1747,7 +1747,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Rhyperior @ Sitrus Berry
 Level: 69
@@ -1804,7 +1804,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staraptor
 Level: 45
@@ -1829,7 +1829,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Flabebe
 Level: 12
@@ -1846,7 +1846,7 @@ Pic: Lass
 Gender: Female
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Munchlax
 Level: 16
@@ -1867,7 +1867,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Flareon
 Level: 59
@@ -1880,7 +1880,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carkol
 Level: 55
@@ -1906,7 +1906,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Muk
 Level: 36
@@ -1955,7 +1955,7 @@ Pic: Proton
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 14
@@ -1981,7 +1981,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Blue
 
 Umbreon @ Sitrus Berry
@@ -2040,7 +2040,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Kangaskhan
 Level: 60
@@ -2097,7 +2097,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Glimmora
 Level: 44
@@ -2145,7 +2145,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 20
@@ -2166,7 +2166,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Corvisquire
 Level: 22
@@ -2187,7 +2187,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Palafin
 Level: 62
@@ -2208,7 +2208,7 @@ Pic: Policeman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Litleo
 Level: 16
@@ -2229,7 +2229,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pangoro
 Level: 58
@@ -2250,7 +2250,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Marill
 Level: 30
@@ -2271,7 +2271,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Barbaracle
 Level: 38
@@ -2296,7 +2296,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Grimmsnarl
 Level: 55
@@ -2318,7 +2318,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Jumpluff @ Focus Band
 Level: 61
@@ -2375,7 +2375,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mareanie
 Level: 24
@@ -2400,7 +2400,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Veluza
 Level: 25
@@ -2413,7 +2413,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Veluza
 Level: 28
@@ -2430,7 +2430,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bidoof
 Level: 15
@@ -2443,7 +2443,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pawmot
 Level: 45
@@ -2464,7 +2464,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Quagsire
 Level: 24
@@ -2481,7 +2481,7 @@ Pic: Guitarist
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Toxtricity
 Level: 61
@@ -2498,7 +2498,7 @@ Pic: Juggler
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode
 Level: 58
@@ -2515,7 +2515,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hitmonlee
 Level: 40
@@ -2536,7 +2536,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rookidee
 Level: 16
@@ -2558,7 +2558,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Forretress
 Level: 38
@@ -2600,7 +2600,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pineco
 Level: 30
@@ -2641,7 +2641,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Jumpluff
 Level: 57
@@ -2667,7 +2667,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Feebas
 Level: 53
@@ -2688,7 +2688,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tangrowth
 Level: 60
@@ -2699,25 +2699,35 @@ Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_PETER ===
-Name: Peter
-Class: Bird Keeper
-Pic: Bird Keeper
+Name: Griffin
+Class: Peter
+Pic: Peter Griffin
 Gender: Male
-Music: Male
+Music: HG Boy 1
+Items: Potion
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
+Mugshot: Black
 
-Wattrel
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Brian (Riolu) (M)
+Level: 20
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Spe
 
-Natu
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Stewie (Tadbulb) (M)
+Level: 21
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Spe
 
-Starly
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lois (Nosepass) (F)
+Level: 22
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Spe
+
+Chris (Cetoddle) (M)
+Level: 23
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 Spe
 
 === TRAINER_C ===
 Name: C
@@ -2726,31 +2736,31 @@ Pic: Gentleman
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Crabrawler
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Crabominable
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Cutiefly
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Crocalor
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Cyclizar
 Level: 24
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LEONARD ===
 Name: Leonard
@@ -2759,7 +2769,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 23
@@ -2776,7 +2786,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bidoof
 Level: 15
@@ -2793,7 +2803,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carkol
 Level: 55
@@ -2814,7 +2824,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Noctowl
 Level: 40
@@ -2840,7 +2850,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Arbok
 Level: 39
@@ -2890,7 +2900,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Arbok
 Level: 41
@@ -2939,7 +2949,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Piloswine
 Level: 26
@@ -2957,7 +2967,7 @@ Gender: Male
 Music: Hg Champion
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Purple
 
 Salamence
@@ -3016,7 +3026,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Porygon Z
 Level: 39
@@ -3065,7 +3075,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 9
@@ -3082,7 +3092,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Lucario
 Level: 58
@@ -3107,7 +3117,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Clawitzer
 Level: 62
@@ -3124,7 +3134,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sinistea
 Level: 20
@@ -3141,7 +3151,7 @@ Pic: Parasol Lady
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sentret
 Level: 61
@@ -3170,7 +3180,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dunsparce
 Level: 26
@@ -3191,7 +3201,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hippopotas
 Level: 24
@@ -3208,7 +3218,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Copperajah
 Level: 45
@@ -3233,7 +3243,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ivysaur
 Level: 27
@@ -3254,7 +3264,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ariados
 Level: 62
@@ -3275,7 +3285,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Breloom
 Level: 16
@@ -3296,7 +3306,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 25
@@ -3317,7 +3327,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Vulpix
 Level: 18
@@ -3334,7 +3344,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 12
@@ -3472,7 +3482,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwhirl
 Level: 20
@@ -3493,7 +3503,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 42
@@ -3518,7 +3528,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pelipper @ Wacan Berry
 Level: 26
@@ -3551,7 +3561,7 @@ Pic: Parasol Lady
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Snubbull
 Level: 20
@@ -3576,7 +3586,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnezone
 Level: 43
@@ -3668,7 +3678,7 @@ Pic: Parasol Lady
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pikachu
 Level: 23
@@ -3689,7 +3699,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Cherubi
 Level: 11
@@ -3706,7 +3716,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellsprout
 Level: 10
@@ -3719,7 +3729,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sentret
 Level: 15
@@ -3804,7 +3814,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 60
@@ -3818,7 +3828,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Zubat
 Level: 22
@@ -3853,7 +3863,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hitmonlee
 Level: 34
@@ -3871,7 +3881,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Koffing
 Level: 30
@@ -3884,7 +3894,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Duosion
 Level: 21
@@ -3905,7 +3915,7 @@ Pic: Mr Fuji
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Oddish
 Level: 10
@@ -3926,7 +3936,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoking
 Level: 20
@@ -3943,7 +3953,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dewgong
 Level: 58
@@ -3964,7 +3974,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwhirl
 Level: 28
@@ -3977,7 +3987,7 @@ Pic: Kimono Girl
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Green
 
 Flareon
@@ -3995,7 +4005,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 42
@@ -4016,7 +4026,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wobbuffet
 Level: 55
@@ -4037,7 +4047,7 @@ Pic: Twins
 Gender: Male
 Music: Hg Girl 1
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Comfey
 Level: 18
@@ -4129,7 +4139,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Cherubi
 Level: 15
@@ -4146,7 +4156,7 @@ Pic: Collector
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 28
@@ -4163,7 +4173,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Granbull
 Level: 55
@@ -4176,7 +4186,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bulbasaur
 Level: 10
@@ -4197,7 +4207,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnemite
 Level: 28
@@ -4215,7 +4225,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zigzagoon @ Nugget
 Level: 7
@@ -4228,7 +4238,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacruel
 Level: 57
@@ -4245,7 +4255,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Clefable
 Level: 34
@@ -4262,7 +4272,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Corsola
 Level: 21
@@ -4275,7 +4285,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ursaring
 Level: 40
@@ -4287,20 +4297,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Nidoking
 Level: 40
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_RIVAL_TOTODILE_1 ===
-Name: ???
-Class: Rival
-Pic: Silver
-Gender: Male
-Music: Silver
-Double Battle: No
-AI: Basic Trainer
-Mugshot: Purple
-
-Totodile
-Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RIVAL_TOTODILE_2 ===
@@ -4616,7 +4612,7 @@ Pic: Expert M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Noctowl
 Level: 22
@@ -4629,7 +4625,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Haunter
 Level: 25
@@ -4642,7 +4638,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dewgong
 Level: 28
@@ -4655,7 +4651,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellsprout
 Level: 8
@@ -4676,7 +4672,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Milcery
 Level: 9
@@ -4697,7 +4693,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pikachu
 Level: 18
@@ -4719,7 +4715,7 @@ Pic: Expert F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Jigglypuff
 Level: 61
@@ -4794,7 +4790,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bibarel
 Level: 25
@@ -4808,6 +4804,14 @@ Roserade
 Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Staraptor
+Level: 25
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magmortar
+Level: 25
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 === TRAINER_GREGORY ===
 Name: Gregory
 Class: Gentleman
@@ -4815,7 +4819,7 @@ Pic: Gentleman
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pikachu
 Level: 57
@@ -4832,7 +4836,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacool
 Level: 25
@@ -4849,7 +4853,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pidgeotto
 Level: 24
@@ -4866,7 +4870,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machamp
 Level: 58
@@ -4879,7 +4883,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Qwilfish
 Level: 60
@@ -4896,7 +4900,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dragonair
 Level: 42
@@ -4921,7 +4925,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rhyhorn
 Level: 58
@@ -4946,7 +4950,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Buizel
 Level: 34
@@ -4971,7 +4975,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Primarina
 Level: 33
@@ -4992,7 +4996,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hoothoot
 Level: 2
@@ -5009,7 +5013,7 @@ Pic: Kimono Girl
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Purple
 
 Espeon
@@ -5086,7 +5090,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ariados
 Level: 60
@@ -5094,20 +5098,6 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Pinsir
 Level: 62
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_RIVAL_CHIKORITA_1 ===
-Name: ???
-Class: Rival
-Pic: Silver
-Gender: Male
-Music: Silver
-Double Battle: No
-AI: Basic Trainer
-Mugshot: Purple
-
-Chikorita
-Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RIVAL_CHIKORITA_3 ===
@@ -5196,7 +5186,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer
 
 Golduck
 Level: 62
@@ -5254,7 +5244,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Articuno @ Sitrus Berry
 Level: 69
@@ -5311,7 +5301,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machamp
 Level: 56
@@ -5332,7 +5322,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Umbreon
 Level: 20
@@ -5417,7 +5407,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ledian
 Level: 62
@@ -5434,7 +5424,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Graveler
 Level: 33
@@ -5459,7 +5449,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Stantler
 Level: 22
@@ -5473,7 +5463,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Blue
 
 Umbreon @ Black Glasses
@@ -5661,7 +5651,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shellder
 Level: 25
@@ -5678,7 +5668,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 20
@@ -5699,7 +5689,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Horsea
 Level: 15
@@ -5720,7 +5710,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shellder
 Level: 55
@@ -5745,7 +5735,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellossom
 Level: 55
@@ -5767,7 +5757,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Golbat
 Level: 36
@@ -5781,7 +5771,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Weezing @ Leftovers
 Level: 63
@@ -5841,7 +5831,7 @@ Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 Starting Status: Tailwind Opponent
 AI: Smart Trainer
-Mugshot: Purple
+Mugshot: Blue
 
 Xatu @ Twisted Spoon
 Level: 58
@@ -5987,8 +5977,8 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
-Mugshot: Purple
+AI: Semi Smart Trainer
+Mugshot: Blue
 Starting Status: Tailwind Opponent
 
 Xatu @ Twisted Spoon
@@ -6063,7 +6053,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 20
@@ -6076,7 +6066,7 @@ Pic: Gentleman
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Growlithe
 Level: 22
@@ -6093,7 +6083,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 57
@@ -6114,23 +6104,34 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
-Togetic
+Tyranitar
 Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder
+- Stone Edge
+- Hyper Beam
 
-Ampharos
+Alakazam
 Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Kinesis
+- Toxic
+- Focus Blast
+- Swagger
 
-Tangela
+Glalie
 Level: 37
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sheer Cold
+- Blizzard
 
-Blastoise
+Crawdaunt
 Level: 38
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Guillotine
+- Giga Impact
 
 === TRAINER_LIZ ===
 Name: Liz
@@ -6139,7 +6140,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoran F
 Level: 9
@@ -6153,7 +6154,7 @@ Pic: Cooltrainer F
 Gender: Female
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hitmonlee @ Focus Sash
 Level: 67
@@ -6228,7 +6229,7 @@ Pic: Psychic F
 Gender: Female
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 Starting Status: Tailwind Opponent
 
 Emolga @ Focus Sash
@@ -6304,7 +6305,7 @@ Pic: Collector
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Malamar @ Leftovers
 Ability: Contrary
@@ -6379,7 +6380,7 @@ Pic: Rich Boy
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skarmory @ Rocky Helmet
 Level: 67
@@ -6454,7 +6455,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Blissey @ Leftovers
 Level: 67
@@ -6529,7 +6530,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Honchkrow @ Scope Lens
 Level: 67
@@ -6604,7 +6605,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aegislash @ Scope Lens
 Level: 67
@@ -6679,7 +6680,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Remoraid
 Level: 58
@@ -6697,7 +6698,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Porygon Z
 Level: 39
@@ -6746,7 +6747,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Cloyster
 Level: 45
@@ -6776,7 +6777,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Rapidash @ Quick Claw
 Level: 66
@@ -6834,8 +6835,8 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
-Mugshot: Pink
+AI: Semi Smart Trainer
+Mugshot: Brown
 
 Tentacruel @ Chesto Berry
 Level: 67
@@ -6894,7 +6895,7 @@ Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Brown
 
 Corviknight @ Wacan Berry
 Level: 60
@@ -6962,7 +6963,7 @@ Pic: Expert F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ursaluna
 Level: 44
@@ -6983,7 +6984,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rhyperior
 Level: 11
@@ -7016,7 +7017,7 @@ Pic: Pokemon Breeder F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 11
@@ -7049,7 +7050,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dodrio
 Level: 17
@@ -7070,7 +7071,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Oranguru
 Level: 17
@@ -7091,7 +7092,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dustox
 Level: 16
@@ -7116,7 +7117,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Ho Oh @ Weakness Policy
 Level: 22
@@ -7137,7 +7138,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Lickitung
 Level: 14
@@ -7229,7 +7230,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacool
 Level: 7
@@ -7242,7 +7243,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Torracat
 Level: 35
@@ -7259,7 +7260,7 @@ Pic: Gentleman
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ponyta
 Level: 20
@@ -7280,7 +7281,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Slowpoke
 Level: 15
@@ -7313,7 +7314,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kangaskhan
 Level: 26
@@ -7330,7 +7331,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kingler
 Level: 64
@@ -7343,7 +7344,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dugtrio
 Level: 56
@@ -7364,7 +7365,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 39
@@ -7377,7 +7378,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Florges
 Level: 57
@@ -7402,7 +7403,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Charmeleon
 Level: 17
@@ -7415,7 +7416,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwhirl
 Level: 24
@@ -7428,7 +7429,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hoppip
 Level: 10
@@ -7445,7 +7446,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Porygon
 Level: 56
@@ -7466,7 +7467,7 @@ Pic: Burglar
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Cloyster
 Level: 43
@@ -7487,7 +7488,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pidgeot
 Level: 37
@@ -7508,7 +7509,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Paras
 Level: 15
@@ -7525,7 +7526,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Qwilfish
 Level: 45
@@ -7550,7 +7551,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seadra
 Level: 41
@@ -7571,7 +7572,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mantine
 Level: 60
@@ -7623,7 +7624,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Jumpluff
 Level: 56
@@ -7640,13 +7641,13 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Magnemite
+Heliolisk
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Magnemite
+Pangoro
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -7771,7 +7772,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Onix
 Level: 26
@@ -7788,7 +7789,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 60
@@ -7809,7 +7810,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ambipom
 Level: 62
@@ -7830,7 +7831,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pikachu
 Level: 60
@@ -7851,7 +7852,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 27
@@ -7872,7 +7873,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staravia
 Level: 40
@@ -7893,7 +7894,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Fearow
 Level: 59
@@ -7914,7 +7915,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Trevenant
 Level: 61
@@ -7931,7 +7932,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Raticate
 Level: 59
@@ -7952,7 +7953,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dugtrio
 Level: 38
@@ -7981,7 +7982,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode Hisui
 Level: 28
@@ -8014,7 +8015,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidorino
 Level: 15
@@ -8027,7 +8028,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwrath
 Level: 36
@@ -8056,7 +8057,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Unown
 Level: 58
@@ -8070,27 +8071,6 @@ Exeggutor Alola
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BRENT ===
-Name: Brent
-Class: Pokemaniac
-Pic: Pokemaniac
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move
-
-Grotle
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Ivysaur
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Floragato
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
 === TRAINER_PING ===
 Name: Ping
 Class: Sage
@@ -8098,7 +8078,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Misdreavus
 Level: 22
@@ -8115,7 +8095,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Heracross
 Level: 56
@@ -8136,7 +8116,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Phantump
 Level: 61
@@ -8157,7 +8137,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gogoat
 Level: 44
@@ -8182,7 +8162,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mr Mime
 Level: 22
@@ -8203,7 +8183,7 @@ Pic: Collector
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Omastar
 Level: 37
@@ -8228,7 +8208,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Diglett Alola
 Level: 67
@@ -8249,7 +8229,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 22
@@ -8266,7 +8246,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Noctowl
 Level: 40
@@ -8287,7 +8267,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Vaporeon
 Level: 58
@@ -8308,7 +8288,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Abra
 Level: 15
@@ -8329,7 +8309,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Lycanroc
 Level: 31
@@ -8358,7 +8338,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 24
@@ -8375,7 +8355,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zubat
 Level: 9
@@ -8392,7 +8372,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Crobat
 Level: 58
@@ -8421,7 +8401,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Vileplume
 Level: 35
@@ -8446,7 +8426,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Arbok
 Level: 35
@@ -8463,7 +8443,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rattata
 Level: 13
@@ -8480,7 +8460,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 36
@@ -8497,7 +8477,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 39
@@ -8526,7 +8506,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rattata
 Level: 13
@@ -8543,7 +8523,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sentret
 Level: 15
@@ -8556,7 +8536,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Arbok
 Level: 28
@@ -8573,7 +8553,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Arbok
 Level: 36
@@ -8598,7 +8578,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Blastoise
 Level: 44
@@ -8627,7 +8607,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tauros
 Level: 35
@@ -8644,7 +8624,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Exeggutor
 Level: 35
@@ -8665,7 +8645,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Raticate
 Level: 33
@@ -8686,7 +8666,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 33
@@ -8703,7 +8683,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aipom
 Level: 34
@@ -8724,7 +8704,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Muk
 Level: 34
@@ -8741,7 +8721,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aipom
 Level: 34
@@ -8762,7 +8742,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gligar
 Level: 34
@@ -8779,7 +8759,7 @@ Pic: Expert M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Piloswine
 Level: 44
@@ -8796,7 +8776,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magikarp
 Level: 75
@@ -8821,7 +8801,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Venusaur
 Level: 58
@@ -8842,7 +8822,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magmar
 Level: 15
@@ -8867,7 +8847,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 13
@@ -8896,7 +8876,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 13
@@ -8929,7 +8909,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tsareena
 Level: 57
@@ -8950,7 +8930,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 20
@@ -8967,7 +8947,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Lanturn
 Level: 61
@@ -8988,7 +8968,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machop
 Level: 22
@@ -9009,7 +8989,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Flareon
 Level: 60
@@ -9030,7 +9010,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Xatu
 Level: 42
@@ -9051,7 +9031,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Farfetchd
 Level: 61
@@ -9076,13 +9056,17 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Snubbull
 Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Snom
+Level: 15
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Shuckle
 Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -9097,7 +9081,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Grimer
 Level: 20
@@ -9118,7 +9102,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Elekid
 Level: 15
@@ -9139,7 +9123,7 @@ Pic: Twins
 Gender: Male
 Music: Hg Girl 1
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dragonair
 Level: 41
@@ -9164,7 +9148,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carnivine
 Level: 56
@@ -9186,7 +9170,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Sableye
 Level: 64
@@ -9243,7 +9227,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Eevee
 Level: 26
@@ -9268,7 +9252,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magmar
 Level: 58
@@ -9289,7 +9273,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Onix
 Level: 11
@@ -9306,7 +9290,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golisopod
 Level: 58
@@ -9323,7 +9307,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwrath
 Level: 56
@@ -9344,7 +9328,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Vileplume
 Level: 56
@@ -9361,7 +9345,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bisharp
 Level: 58
@@ -9394,7 +9378,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Porygon
 Level: 30
@@ -9407,7 +9391,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dewpider
 Level: 59
@@ -9432,7 +9416,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golduck
 Level: 57
@@ -9453,7 +9437,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goodra
 Level: 60
@@ -9478,7 +9462,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Crocalor
 Level: 20
@@ -9553,7 +9537,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sandslash
 Level: 55
@@ -9570,7 +9554,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoking
 Level: 57
@@ -9583,7 +9567,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Horsea
 Level: 25
@@ -9600,7 +9584,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Alakazam
 Level: 60
@@ -9613,7 +9597,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Medicham
 Level: 40
@@ -9634,7 +9618,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Slowpoke
 Level: 22
@@ -9869,7 +9853,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bulbasaur
 Level: 14
@@ -9890,7 +9874,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Greavard
 Level: 25
@@ -9903,7 +9887,7 @@ Pic: Twins
 Gender: Male
 Music: Hg Girl 1
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ladybug (Ledyba) (F)
 Level: 12
@@ -9928,7 +9912,7 @@ Pic: Twins
 Gender: Male
 Music: Hg Girl 1
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Phanpy
 Level: 54
@@ -9953,7 +9937,7 @@ Pic: Leader Larry
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Items: Hyper Potion / Hyper Potion
 
 Komala
@@ -10011,7 +9995,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hitmonchan
 Level: 54
@@ -10032,7 +10016,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Teddiursa
 Level: 12
@@ -10053,7 +10037,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Palpitoad
 Level: 40
@@ -10078,7 +10062,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wooper
 Level: 10
@@ -10091,7 +10075,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellsprout
 Level: 10
@@ -10112,7 +10096,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Charmeleon
 Level: 21
@@ -10129,7 +10113,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Metang
 Level: 36
@@ -10150,7 +10134,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Whimsicott
 Level: 50
@@ -10183,7 +10167,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Erika (Bruxish) (F)
 Level: 58
@@ -10205,7 +10189,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bulbasaur
 Level: 10
@@ -10226,7 +10210,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 27
@@ -10247,7 +10231,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 37
@@ -10260,7 +10244,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Chikorita
 Level: 65
@@ -10281,7 +10265,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Yanma
 Level: 18
@@ -10302,7 +10286,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Raticate
 Level: 26
@@ -10323,7 +10307,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Venomoth
 Level: 31
@@ -10336,7 +10320,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Drowzee
 Level: 26
@@ -10353,7 +10337,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dugtrio
 Level: 56
@@ -10370,7 +10354,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 36
@@ -10387,7 +10371,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 35
@@ -10408,7 +10392,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kangaskhan
 Level: 28
@@ -10421,7 +10405,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 58
@@ -10442,7 +10426,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 8
@@ -10455,7 +10439,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kangaskhan
 Level: 60
@@ -10464,11 +10448,11 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_LOIS ===
 Name: Lois
 Class: Cooltrainer
-Pic: Cooltrainer F
+Pic: Lois
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skiploom
 Level: 28
@@ -10485,7 +10469,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode
 Level: 60
@@ -10577,7 +10561,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Girafarig
 Level: 26
@@ -10648,7 +10632,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Chansey
 Level: 18
@@ -10669,13 +10653,22 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skiploom
 Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Miltank
+Level: 21
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Sylveon
+Level: 21
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Paul (Milotic) @ Flame Orb
+Ability: Marvel Scale
 Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -10686,7 +10679,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode
 Level: 59
@@ -10703,7 +10696,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Electrode
 Level: 14
@@ -10733,7 +10726,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tranquill
 Level: 59
@@ -10750,7 +10743,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magneton
 Level: 57
@@ -10775,7 +10768,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Stunfisk
 Level: 33
@@ -10800,7 +10793,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Empoleon
 Level: 27
@@ -10817,7 +10810,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ursaring
 Level: 15
@@ -10838,7 +10831,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rufflet
 Level: 23
@@ -10863,7 +10856,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sentret
 Level: 15
@@ -10876,7 +10869,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Qwilfish
 Level: 38
@@ -10897,7 +10890,7 @@ Pic: Juggler
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Scizor
 Level: 60
@@ -10910,7 +10903,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machoke
 Level: 40
@@ -10927,7 +10920,7 @@ Pic: Burglar
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 57
@@ -10948,7 +10941,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Onix
 Level: 33
@@ -10973,7 +10966,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dugtrio
 Level: 60
@@ -10994,7 +10987,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dewgong
 Level: 33
@@ -11007,7 +11000,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ledyba
 Level: 3
@@ -11024,7 +11017,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electabuzz
 Level: 26
@@ -11041,7 +11034,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Murkrow
 Level: 23
@@ -11054,7 +11047,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ponyta
 Level: 21
@@ -11071,7 +11064,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Beedrill
 Level: 60
@@ -11092,7 +11085,7 @@ Pic: Gentleman
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Persian
 Level: 63
@@ -11105,13 +11098,21 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Goldeen
+Veluza
 Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Seaking
+Barraskewda
+Level: 24
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Veluza
+Level: 22
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Barraskewda
 Level: 24
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11122,7 +11123,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seymour (Persian)
 Level: 18
@@ -11139,7 +11140,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meowth
 Level: 58
@@ -11160,13 +11161,21 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoking
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Charmeleon
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Hawlucha
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+The Mail (Dragonite)
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11177,13 +11186,29 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Beedrill
+Rabsca
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Butterfree
+Level: 62
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Charjabug
+Level: 62
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Lokix
+Level: 62
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Golisopod
+Level: 62
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Escavalier @ Occa Berry
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11194,7 +11219,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magneton
 Level: 20
@@ -11215,7 +11240,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Applin
 Level: 9
@@ -11232,9 +11257,17 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Growlithe
+Growlithe @ Cocaine
+Level: 11
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Blacephalon @ Steroids
+Level: 11
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Crocalor @ Marijuana
 Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11245,9 +11278,29 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Vaporeon
+Magikarp
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magikarp
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magikarp
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magikarp
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magikarp
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Magikarp
 Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11258,17 +11311,21 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Espeon
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Mr Mime
+Wyrdeer
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Slowking
+Level: 45
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Reuniclus
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11279,13 +11336,21 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tangela
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Vaporeon
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Aromatisse
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Stakataka
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11296,17 +11361,17 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Arcanine
+Tyrantrum
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Muk
+Trumbeak
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Magneton
+Heliolisk
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11317,7 +11382,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Jynx
 Level: 28
@@ -11342,7 +11407,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skiploom
 Level: 17
@@ -11359,7 +11424,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Octillery
 Level: 38
@@ -11381,7 +11446,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mr Mime @ Quick Claw
 Level: 65
@@ -11497,7 +11562,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Qwilfish
 Level: 24
@@ -11510,7 +11575,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ditto
 Level: 24
@@ -11523,7 +11588,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golem
 Level: 40
@@ -11552,7 +11617,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Raticate
 Level: 58
@@ -11569,7 +11634,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bulbasaur
 Level: 10
@@ -11590,7 +11655,7 @@ Pic: Bug Catcher
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weedle
 Level: 4
@@ -11607,7 +11672,7 @@ Pic: Biker FRLG
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 57
@@ -11632,7 +11697,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Charmander
 Level: 26
@@ -11653,7 +11718,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoqueen
 Level: 56
@@ -11670,7 +11735,7 @@ Pic: Burglar
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Arcanine
 Level: 35
@@ -11687,7 +11752,7 @@ Pic: Expert F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Clefairy
 Level: 60
@@ -11700,7 +11765,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shellder
 Level: 24
@@ -11721,7 +11786,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Xatu
 Level: 60
@@ -11731,20 +11796,28 @@ Alakazam
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_KATE ===
-Name: Kate
+=== TRAINER_WENDY_2 ===
+Name: Wendy
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
 Shellder
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Cloyster
+Level: 28
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Binacle
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Golisopod
 Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11806,7 +11879,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Noctowl
 Level: 61
@@ -11819,7 +11892,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Marill
 Level: 7
@@ -11836,7 +11909,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pidgeot
 Level: 36
@@ -11861,14 +11934,10 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Mankey
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Diglett
-Level: 14
+Magikarp
+Level: 1
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CAMERON ===
@@ -11878,7 +11947,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azumarill
 Level: 64
@@ -11891,7 +11960,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Vileplume
 Level: 58
@@ -11912,7 +11981,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skiploom
 Level: 26
@@ -11929,7 +11998,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Eevee
 Level: 9
@@ -11946,7 +12015,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sandslash
 Level: 56
@@ -11971,7 +12040,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Furret
 Level: 16
@@ -11984,7 +12053,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Octillery
 Level: 55
@@ -11996,14 +12065,14 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TODD ===
 Name: Todd
-Class: Camper
-Pic: Camper
+Class: Fisherman
+Pic: Fisherman
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Azumarill
+Wiener (Barraskewda)
 Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12014,7 +12083,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tauros
 Level: 59
@@ -12031,7 +12100,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellsprout
 Level: 9
@@ -12044,7 +12113,7 @@ Pic: Lass
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wigglytuff
 Level: 55
@@ -12061,7 +12130,7 @@ Pic: Psychic M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Drowzee
 Level: 59
@@ -12078,7 +12147,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 58
@@ -12099,7 +12168,7 @@ Pic: Burglar
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 20
@@ -12116,7 +12185,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Haunter
 Level: 25
@@ -12129,7 +12198,7 @@ Pic: School Kid M
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tangela
 Level: 20
@@ -12146,7 +12215,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poliwhirl
 Level: 20
@@ -12163,7 +12232,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnemite
 Level: 27
@@ -12184,9 +12253,21 @@ Pic: Policeman
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Growlithe
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Furfrou
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Houndour
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Arcanine
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12197,9 +12278,17 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidorino
+Level: 15
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Nidorina
+Level: 15
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Clauncher
 Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12210,13 +12299,21 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Sentret
+Cutie Pie (Sentret)
 Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Zubat
+Adorable (Jigglypuff)
+Level: 7
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Share Bear (Teddiursa)
+Level: 7
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Noodles (Eevee)
 Level: 7
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12227,7 +12324,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Qwilfish
 Level: 27
@@ -12240,7 +12337,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dratini
 Level: 34
@@ -12265,17 +12362,29 @@ Pic: Juggler
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
-Electrode
+Gulpin
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Forretress
+Gulpin
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Electrode
+Gulpin
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Gulpin
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Gulpin
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Gulpin
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12286,7 +12395,7 @@ Pic: Kimono Girl
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Pink
 
 Umbreon
@@ -12305,7 +12414,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Weezing
 Level: 39
@@ -12338,7 +12447,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seel
 Level: 24
@@ -12359,7 +12468,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rockruff
 Level: 16
@@ -12380,7 +12489,7 @@ Pic: Burglar
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Delibird
 Level: 35
@@ -12397,7 +12506,7 @@ Pic: Juggler
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrode
 Level: 56
@@ -12423,7 +12532,7 @@ Gender: Male
 Music: Silver
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Pink
 
 Pupitar
@@ -12473,7 +12582,7 @@ Pic: Twins
 Gender: Male
 Music: Hg Girl 1
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Victreebel
 Level: 58
@@ -12494,6 +12603,34 @@ AI: Basic Trainer
 Mugshot: Purple
 
 Cyndaquil
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_RIVAL_TOTODILE_1 ===
+Name: ???
+Class: Rival
+Pic: Silver
+Gender: Male
+Music: Silver
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Purple
+
+Totodile
+Level: 5
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_RIVAL_CHIKORITA_1 ===
+Name: ???
+Class: Rival
+Pic: Silver
+Gender: Male
+Music: Silver
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Purple
+
+Chikorita
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -12760,7 +12897,7 @@ Gender: Male
 Music: Silver
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Pink
 
 Ursaluna Bloodmoon @ Chesto Berry
@@ -12819,7 +12956,7 @@ Gender: Male
 Music: Silver
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Green
 
 Ursaluna Bloodmoon @ Chesto Berry
@@ -12877,7 +13014,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rhydon
 Level: 40
@@ -12898,7 +13035,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ampharos
 Level: 61
@@ -12911,7 +13048,7 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacruel
 Level: 57
@@ -12928,7 +13065,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Stantler
 Level: 55
@@ -12941,7 +13078,7 @@ Pic: Cooltrainer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Rapidash
 Level: 45
@@ -12970,7 +13107,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Arcanine
 Level: 55
@@ -12983,7 +13120,7 @@ Pic: Swimmer F
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Horsea
 Level: 26
@@ -13000,7 +13137,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Koffing
 Level: 15
@@ -13021,7 +13158,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacool
 Level: 26
@@ -13042,24 +13179,40 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Skiploom
+Wooper Paldea
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Bulbasaur
+Spewpa
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Vivillon
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Togepi
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Toedscool
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Smoliv
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_IVAN ===
 Name: Ivan
-Class: Camper
-Pic: Camper
+Class: Gentleman
+Pic: Gentleman
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Eevee
 Level: 16
@@ -13084,7 +13237,7 @@ Pic: Firebreather
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Weezing
 Level: 60
@@ -13101,21 +13254,25 @@ Pic: Camper
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Fearow
+Silicobra
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Primeape
+Lycanroc
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Tauros
+Bouffalant
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Raichu
+Bellibolt
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Coalossal
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -13126,7 +13283,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 11
@@ -13143,17 +13300,25 @@ Pic: Psychic F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Noctowl
+Malamar
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Slowbro
+Indeedee
 Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Xatu
+Espathra
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Cleveland (Slowbro)
+Level: 59
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Beheeyem
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -13164,7 +13329,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Slowpoke
 Level: 19
@@ -13177,7 +13342,7 @@ Pic: Battle Girl
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nidoking
 Level: 56
@@ -13198,7 +13363,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Krabby
 Level: 26
@@ -13215,7 +13380,7 @@ Pic: Hex Maniac
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Noctowl
 Level: 40
@@ -13480,7 +13645,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 29
@@ -13493,7 +13658,7 @@ Pic: Juggler
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mr Mime
 Level: 54
@@ -13514,7 +13679,7 @@ Pic: Black Belt
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hitmonlee
 Level: 40
@@ -13531,7 +13696,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golbat
 Level: 36
@@ -13548,7 +13713,7 @@ Pic: Sage
 Gender: Male
 Music: Hg Sage
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Bellsprout
 Level: 10
@@ -13569,7 +13734,7 @@ Pic: Expert M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Drilbur
 Level: 43
@@ -13590,26 +13755,72 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Porygon2
 Level: 62
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BEN ===
-Name: Ben
-Class: Pokemaniac
-Pic: Pokemaniac
+=== TRAINER_BRENT ===
+Name: Brent
+Class: Super Nerd
+Pic: Super Nerd
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
-Slowbro
+Grotle
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Ivysaur
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Floragato
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_BEN ===
+Name: Ben
+Class: Super Nerd
+Pic: Super Nerd
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Semi Smart Trainer
+
+Prinplup
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Wartortle
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Quaxwell
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_BRANSON ===
+Name: Ben
+Class: Super Nerd
+Pic: Super Nerd
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Semi Smart Trainer
+
+Monferno
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Charmeleon
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Crocalor
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -13620,7 +13831,7 @@ Pic: Sailor
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shellder
 Level: 23
@@ -13638,7 +13849,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Weavile
 Level: 64
@@ -13695,7 +13906,7 @@ Pic: Expert F
 Gender: Female
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aipom
 Level: 61
@@ -13713,7 +13924,7 @@ Gender: Male
 Music: Hg Champion
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pikachu @ Light Ball
 Level: 93
@@ -13770,7 +13981,7 @@ Pic: Picnicker
 Gender: Male
 Music: Hg Girl 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Thievul
 Level: 40
@@ -13796,7 +14007,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Porygon Z
 Level: 39
@@ -13845,7 +14056,7 @@ Pic: Expert M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mudsdale
 Level: 44
@@ -13866,7 +14077,7 @@ Pic: Youngster
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Fearow
 Level: 60
@@ -13879,7 +14090,7 @@ Pic: Hiker
 Gender: Male
 Music: Hg Boy 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machoke
 Level: 37
@@ -13900,7 +14111,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Parasect
 Level: 58
@@ -13921,7 +14132,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sentret
 Level: 15
@@ -13934,7 +14145,7 @@ Pic: Super Nerd
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Grimer
 Level: 15
@@ -13964,7 +14175,7 @@ AI: Smart Trainer
 Mugshot: Pink
 
 Seymour (Zigzagoon) (M)
-Level: 6
+Level: 7
 Ability: Quick Feet
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
@@ -14798,7 +15009,7 @@ Music: Hg Boy 1
 Items: Full Restore / Full Restore /  Full Restore /  Full Restore 
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Pink
+Mugshot: Red
 
 Seymour (Obstagoon) (M) @ Chople Berry
 Level: 100
@@ -14860,7 +15071,7 @@ Tera Type: Steel
 - Moonblast
 - Close Combat
 
-=== TRAINER_CLAIR_DRAGONS_DEN ===
+=== TRAINER_CLAIR_DRAGONS_DEN_FRY ===
 Name: Clair
 Class: Leader
 Pic: Leader Clair
@@ -15213,7 +15424,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Clawitzer
 Level: 39
@@ -15234,7 +15445,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Nihilego
 Level: 39
@@ -15255,7 +15466,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Semi Smart Trainer / Try To Faint
 
 Roserade @ Miracle Seed
 Level: 17
@@ -15268,7 +15479,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnemite
 Level: 16
@@ -15281,7 +15492,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Ralts
 Level: 17
@@ -15294,7 +15505,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -15319,7 +15530,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -15344,7 +15555,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -15381,7 +15592,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mudkip
 Level: 5
@@ -15394,7 +15605,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Torchic
 Level: 5
@@ -15407,7 +15618,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lombre
 Level: 18
@@ -15428,7 +15639,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Wingull
 Level: 18
@@ -15442,27 +15653,6 @@ Combusken
 Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-=== TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-
-Slugma
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Grovyle
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
 Name: Brendan
 Class: Rival
@@ -15470,7 +15660,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lombre
 Level: 29
@@ -15491,7 +15681,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 29
@@ -15512,7 +15702,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wingull
 Level: 13
@@ -15529,7 +15719,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Slugma
 Level: 13
@@ -15546,7 +15736,7 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Lotad
 Level: 13
@@ -15563,7 +15753,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wailmer
 Level: 67
@@ -15584,7 +15774,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 81
@@ -15601,7 +15791,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 80
@@ -15618,7 +15808,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacruel
 Level: 84
@@ -15631,7 +15821,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Golduck
 Level: 67
@@ -15648,7 +15838,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 8
@@ -15661,7 +15851,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magikarp
 Level: 16
@@ -15682,7 +15872,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Girafarig
 Level: 36
@@ -15695,7 +15885,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Numel
 Level: 23
@@ -15708,7 +15898,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Slugma
 Level: 25
@@ -15725,7 +15915,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Delcatty
 Level: 31
@@ -15743,7 +15933,7 @@ Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Blue
 
 Shelgon
@@ -15856,7 +16046,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Numel
 Level: 23
@@ -15870,7 +16060,7 @@ Gender: Male
 Music: Rich
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azumarill @ Nugget
 Level: 45
@@ -15885,7 +16075,7 @@ Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Blue
+Mugshot: Yellow
 
 Ninetales Alola @ Light Clay
 Level: 100
@@ -15956,7 +16146,7 @@ Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Blue
 
 Palafin @ Leftovers
 Level: 100
@@ -16031,7 +16221,7 @@ Music: Elite Four
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Green
+Mugshot: Purple
 
 Glimmora @ Air Balloon
 Level: 100
@@ -16160,7 +16350,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zubat
 Level: 29
@@ -16173,7 +16363,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 29
@@ -16186,7 +16376,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Baltoy
 Level: 29
@@ -16199,7 +16389,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Numel
 Level: 29
@@ -16212,7 +16402,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zubat
 Level: 29
@@ -16225,7 +16415,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 29
@@ -16238,7 +16428,7 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Numel
 Level: 29
@@ -16251,69 +16441,9 @@ Pic: Magma Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
-Name: Grunt
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
-Double Battle: No
-AI: Check Bad Move
-
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Zubat
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
-Name: Grunt
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
-Double Battle: No
-AI: Check Bad Move
-
-Baltoy
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Numel
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
-Name: Grunt
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
-Double Battle: No
-AI: Check Bad Move
-
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
-Name: Grunt
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
-Double Battle: No
-AI: Check Bad Move
-
-Zubat
 Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -16324,7 +16454,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Poochyena
 Level: 29
@@ -16337,7 +16467,7 @@ Pic: Magma Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zubat
 Level: 29
@@ -16350,7 +16480,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 26
@@ -16368,7 +16498,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Monferno
 Level: 42
@@ -16417,7 +16547,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Araquanid
 Level: 80
@@ -16462,7 +16592,7 @@ Pic: Cycling Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnezone
 Level: 80
@@ -16487,7 +16617,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 13
@@ -16500,7 +16630,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 13
@@ -16513,7 +16643,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shroomish
 Level: 8
@@ -16530,7 +16660,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Medicham
 Level: 39
@@ -16555,7 +16685,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Medicham
 Level: 49
@@ -16580,7 +16710,7 @@ Pic: Old Couple
 Gender: Male
 Music: Intense
 Double Battle: Yes
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Medicham
 Level: 52
@@ -16605,7 +16735,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Koffing
 Level: 31
@@ -16623,7 +16753,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Kecleon
 Level: 33
@@ -16640,7 +16770,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Electrike
 Level: 14
@@ -16657,7 +16787,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Staraptor
 Level: 25
@@ -16750,13 +16880,13 @@ Dynamax Level: 10
 === TRAINER_PETER_GRIFFIN_1 ===
 Name: Griffin
 Class: Peter
-Pic:  Peter Griffin
+Pic: Peter Griffin
 Gender: Male
 Music: HG Boy 1
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Black
 
 Brian (Lucario) (M) @ Wise Glasses
 Level: 34
@@ -16809,13 +16939,13 @@ EVs: 4 HP / 252 Atk / 252 Spe
 === TRAINER_PETER_GRIFFIN_INDIGO_PLATEAU ===
 Name: Griffin
 Class: Peter
-Pic:  Peter Griffin
+Pic: Peter Griffin
 Gender: Male
 Music: HG Boy 1
 Items: Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Black
 
 Brian (Lucario) (M) @ Wise Glasses
 Level: 53
@@ -16942,7 +17072,7 @@ Music: HG Boy 1
 Items: Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Black
 Is Dynamic: Yes
 
 Brian (Lucario) (M) @ Focus Sash
@@ -17012,7 +17142,7 @@ Music: HG Boy 1
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer
-Mugshot: Yellow
+Mugshot: Black
 Is Dynamic: Yes
 
 Brian (Lucario) (M) @ Focus Sash
@@ -17079,7 +17209,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magnemite
 Level: 21
@@ -17092,7 +17222,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Barboach
 Level: 19
@@ -17106,7 +17236,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Gardevoir
 Level: 43
@@ -17131,7 +17261,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 35
@@ -17144,7 +17274,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 39
@@ -17157,7 +17287,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aurora (Aurorus)
 Level: 42
@@ -17174,7 +17304,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pheromosa
 Level: 67
@@ -17207,7 +17337,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Ursaluna
 Level: 67
@@ -17228,7 +17358,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Staraptor
 Level: 67
@@ -17307,7 +17437,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Xatu
 Level: 36
@@ -17333,7 +17463,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Stoutland
 Level: 42
@@ -17367,7 +17497,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Toucannon
 Level: 67
@@ -17393,7 +17523,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Claydol
 Level: 67
@@ -17431,7 +17561,7 @@ Pic: Tuber M
 Gender: Male
 Music: HG Boy 1
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gogoat
 Level: 67
@@ -17452,7 +17582,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kadabra
 Level: 36
@@ -17465,7 +17595,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wobbuffet
 Level: 26
@@ -17486,7 +17616,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Castform
 Level: 31
@@ -17503,7 +17633,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -17516,7 +17646,7 @@ Pic: Kindler
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Slugma
 Level: 23
@@ -17529,7 +17659,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Semi Smart Trainer / Try To Faint
 
 Koffing
 Level: 28
@@ -17555,7 +17685,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Lairon
 Level: 45
@@ -17572,7 +17702,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machoke
 Level: 33
@@ -17589,7 +17719,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Swablu
 Level: 32
@@ -17614,7 +17744,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Duskull
 Level: 30
@@ -17631,7 +17761,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -17644,7 +17774,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -17657,7 +17787,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Volbeat
 Level: 25
@@ -17674,7 +17804,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machop
 Level: 24
@@ -17691,7 +17821,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machoke
 Level: 34
@@ -17704,7 +17834,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Starmie
 Level: 82
@@ -17721,7 +17851,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wailmer
 Level: 81
@@ -17742,7 +17872,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carvanha
 Level: 81
@@ -17763,7 +17893,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 82
@@ -17784,7 +17914,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Seaking
 Level: 81
@@ -17801,7 +17931,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 84
@@ -17814,7 +17944,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wailmer
 Level: 26
@@ -17827,7 +17957,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Doduo
 Level: 26
@@ -17876,7 +18006,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Luvdisc
 Level: 33
@@ -17893,7 +18023,7 @@ Pic: Camper
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Klinklang
 Level: 18
@@ -17926,7 +18056,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shuppet
 Level: 31
@@ -17947,7 +18077,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Croagunk
 Level: 45
@@ -17972,7 +18102,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 18
@@ -17989,7 +18119,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carvanha
 Level: 34
@@ -18003,7 +18133,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Manectric
 Level: 30
@@ -18019,7 +18149,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Chinchou
 Level: 34
@@ -18036,7 +18166,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 13
@@ -18049,7 +18179,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 27
@@ -18066,7 +18196,7 @@ Pic: Tuber F
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azurill
 Level: 12
@@ -18084,7 +18214,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Seedot
 Level: 28
@@ -18105,7 +18235,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 18
@@ -18122,7 +18252,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wailmer
 Level: 9
@@ -18137,7 +18267,7 @@ Pic: Pike Queen Lucy
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Beldum
 Level: 5
@@ -18150,7 +18280,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Veluza
 Level: 26
@@ -18171,7 +18301,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Xatu
 Level: 36
@@ -18192,7 +18322,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roserade
 Level: 37
@@ -18223,7 +18353,7 @@ Gender: Female
 Music: Intense
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Roselia
 Level: 33
@@ -18241,7 +18371,7 @@ Gender: Male
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Manectric
 Level: 29
@@ -18258,7 +18388,7 @@ Pic: Guitarist
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Voltorb
 Level: 15
@@ -18283,7 +18413,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 18
@@ -18301,7 +18431,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Manectric
 Level: 34
@@ -18319,7 +18449,7 @@ Gender: Male
 Music: Aqua
 Items: Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 34
@@ -18336,7 +18466,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carvanha
 Level: 26
@@ -18349,7 +18479,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Kadabra
 Level: 36
@@ -18363,7 +18493,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 37
@@ -18384,7 +18514,7 @@ Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 42
@@ -18406,7 +18536,7 @@ Gender: Male
 Music: Magma
 Items: Super Potion / Super Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mightyena
 Level: 24
@@ -18427,7 +18557,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -18452,7 +18582,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -18477,7 +18607,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Tropius
 Level: 31
@@ -18514,7 +18644,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Treecko
 Level: 5
@@ -18527,7 +18657,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mudkip
 Level: 5
@@ -18540,7 +18670,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Torchic
 Level: 5
@@ -18553,7 +18683,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Wingull
 Level: 18
@@ -18574,7 +18704,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lombre
 Level: 18
@@ -18595,7 +18725,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Wingull
 Level: 18
@@ -18616,7 +18746,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Slugma
 Level: 29
@@ -18637,7 +18767,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lombre
 Level: 29
@@ -18658,7 +18788,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 29
@@ -18679,7 +18809,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Semi Smart Trainer / Try To Faint / Force Setup First Turn
 
 Wingull
 Level: 13
@@ -18696,7 +18826,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Torkoal
 Level: 13
@@ -18713,7 +18843,7 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lotad
 Level: 13
@@ -18730,7 +18860,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Marill
 Level: 21
@@ -18743,7 +18873,7 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dustox
 Level: 27
@@ -18768,7 +18898,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Manectric
 Level: 44
@@ -18850,7 +18980,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 10
@@ -18871,7 +19001,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 16
@@ -18892,7 +19022,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 26
@@ -18905,7 +19035,7 @@ Pic: Cooltrainer M
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Lunatone
 Level: 43
@@ -18930,7 +19060,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Beautifly
 Level: 26
@@ -18947,7 +19077,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Whiscash
 Level: 33
@@ -18964,7 +19094,7 @@ Pic: Pokemon Breeder M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Makuhita
 Level: 25
@@ -18997,7 +19127,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Breloom
 Level: 18
@@ -19019,7 +19149,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roserade @ Nugget
 Level: 45
@@ -19032,7 +19162,7 @@ Pic: Psychic M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wobbuffet
 Level: 36
@@ -19045,7 +19175,7 @@ Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Dragonite
 Level: 49
@@ -19066,7 +19196,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machop
 Level: 33
@@ -19092,7 +19222,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Barboach
 Level: 19
@@ -19105,7 +19235,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacruel
 Level: 34
@@ -19118,7 +19248,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Starmie
 Level: 83
@@ -19135,7 +19265,7 @@ Pic: Swimming Triathlete M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 82
@@ -19152,7 +19282,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azumarill
 Level: 82
@@ -19169,7 +19299,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Gyarados
 Level: 84
@@ -19186,7 +19316,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wailord
 Level: 82
@@ -19209,7 +19339,7 @@ Gender: Female
 Music: Cool
 Items: Hyper Potion
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Pelipper
 Level: 83
@@ -19226,7 +19356,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Malamar
 Level: 41
@@ -19243,7 +19373,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Swellow
 Level: 33
@@ -19264,7 +19394,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tentacool
 Level: 15
@@ -19277,7 +19407,7 @@ Pic: Psychic M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Gardevoir
 Level: 95
@@ -19310,7 +19440,7 @@ Pic: Cycling Triathlete M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Dodrio
 Level: 95
@@ -19343,7 +19473,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tropius
 Level: 33
@@ -19361,7 +19491,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Slaking
 Level: 43
@@ -19386,7 +19516,7 @@ Pic: Parasol Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Goldeen
 Level: 26
@@ -19411,7 +19541,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -19424,7 +19554,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Spheal
 Level: 33
@@ -19441,7 +19571,7 @@ Pic: Sis And Bro
 Gender: Male
 Music: Swimmer
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Azumarill
 Level: 35
@@ -19458,7 +19588,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 33
@@ -19475,7 +19605,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Makuhita
 Level: 15
@@ -19488,7 +19618,7 @@ Pic: Tuber M
 Gender: Male
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Obstagoon
 Level: 36
@@ -19505,7 +19635,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Swablu
 Level: 29
@@ -19518,7 +19648,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Skitty
 Level: 14
@@ -19539,7 +19669,7 @@ Pic: Fisherman
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Magikarp
 Level: 15
@@ -19560,7 +19690,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Breloom
 Level: 34
@@ -19575,7 +19705,7 @@ Level: 34
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 
-=== TRAINER_RUBEN ===
+=== TRAINER_ROXANNE_2 ===
 Name: Roxanne
 Class: Hoenn Leader
 Pic: Leader Roxanne
@@ -19728,7 +19858,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Oddish
 Level: 16
@@ -19741,7 +19871,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -19754,7 +19884,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -19767,7 +19897,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Wailord
 Level: 67
@@ -19801,7 +19931,7 @@ Gender: Female
 Music: Female
 Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Cetoddle
 Level: 67
@@ -19835,7 +19965,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Cacturne
 Level: 39
@@ -19848,7 +19978,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shroomish
 Level: 18
@@ -19865,7 +19995,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shroomish
 Level: 21
@@ -19878,7 +20008,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Meditite
 Level: 21
@@ -19899,7 +20029,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -19912,7 +20042,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -19925,7 +20055,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Luvdisc
 Level: 33
@@ -19943,7 +20073,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Swablu
 Level: 38
@@ -19960,7 +20090,7 @@ Pic: Picnicker
 Gender: Female
 Music: Girl
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Marill
 Level: 17
@@ -19977,7 +20107,7 @@ Pic: Palace Maven Spenser
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Beldum
 Level: 5
@@ -19991,7 +20121,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Skarmory
 Level: 77
@@ -20048,7 +20178,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -20061,7 +20191,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Charcadet
 Level: 19
@@ -20074,7 +20204,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 36
@@ -20087,7 +20217,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Numel
 Level: 26
@@ -20112,7 +20242,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Camerupt
 Level: 36
@@ -20133,7 +20263,7 @@ Pic: Magma Admin
 Gender: Male
 Music: Magma
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Numel
 Level: 18
@@ -20158,7 +20288,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Machop
 Level: 13
@@ -20171,7 +20301,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move / Try To Faint
+AI: Semi Smart Trainer / Try To Faint
 
 Ninjask
 Level: 25
@@ -20188,7 +20318,7 @@ Pic: Swimming Triathlete F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Staryu
 Level: 34
@@ -20201,7 +20331,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Duskull
 Level: 29
@@ -20218,7 +20348,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Shuppet
 Level: 32
@@ -20231,7 +20361,7 @@ Pic: Sailor
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sawk
 Level: 67
@@ -20248,7 +20378,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Mienfoo
 Level: 67
@@ -20278,7 +20408,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Torterra
 Level: 67
@@ -20311,7 +20441,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Boldore
 Level: 67
@@ -20336,7 +20466,7 @@ Pic: School Kid M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Boldore
 Level: 67
@@ -20362,7 +20492,7 @@ Gender: Female
 Music: Cool
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Absol
 Level: 67
@@ -20388,7 +20518,7 @@ Pic: Bird Keeper
 Gender: Male
 Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Tropius
 Level: 67
@@ -20422,7 +20552,7 @@ Gender: Male
 Music: Female
 Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Claydol
 Level: 41
@@ -20464,7 +20594,7 @@ Gender: Male
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Slowpoke
 Level: 48
@@ -20513,7 +20643,7 @@ Pic: Bug Maniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Wurmple
 Level: 27
@@ -20534,7 +20664,7 @@ Pic: Psychic F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Girafarig
 Level: 37
@@ -20547,7 +20677,7 @@ Pic: Beauty
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Luvdisc
 Level: 40
@@ -20569,7 +20699,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Zigzagoon
 Level: 4
@@ -20586,7 +20716,7 @@ Pic: Youngster
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aron
 Level: 15
@@ -20603,7 +20733,7 @@ Pic: Expert M
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Hariyama
 Level: 42
@@ -20621,7 +20751,7 @@ Pic: Swimmer F
 Gender: Female
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Chinchou
 Level: 34
@@ -20646,7 +20776,7 @@ Pic: Swimmer M
 Gender: Male
 Music: Swimmer
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Carvanha
 Level: 37
@@ -20668,7 +20798,7 @@ Pic: Twins
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Spinda
 Level: 19
@@ -20685,7 +20815,7 @@ Pic: Hiker
 Gender: Male
 Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Geodude
 Level: 16
@@ -20707,7 +20837,7 @@ Pic: Sr And Jr
 Gender: Male
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roselia
 Level: 18
@@ -20732,7 +20862,7 @@ Pic: Hex Maniac
 Gender: Female
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Sableye
 Level: 32
@@ -20745,7 +20875,7 @@ Pic: Pokefan F
 Gender: Female
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Pikachu @ Oran Berry
 Level: 30
@@ -20758,7 +20888,7 @@ Pic: Expert F
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Meditite
 Level: 18
@@ -20775,7 +20905,7 @@ Pic: Pokefan M
 Gender: Male
 Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Taillow @ Oran Berry
 Level: 16
@@ -20792,7 +20922,7 @@ Pic: Aroma Lady
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Roselia
 Level: 26
@@ -20810,7 +20940,7 @@ Gender: Male
 Music: Cool
 Items: Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Dodrio
 Level: 42
@@ -20835,7 +20965,7 @@ Pic: Lass
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Marill
 Level: 15
@@ -20856,7 +20986,7 @@ Pic: Battle Girl
 Gender: Female
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Meditite
 Level: 17
@@ -20882,7 +21012,7 @@ Gender: Male
 Music: Male
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Yellow
 
 Wailord
@@ -20940,7 +21070,7 @@ Pic: Hiker
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Steve (Rattata)
 Level: 50
@@ -20948,12 +21078,12 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLY_MAUVILLE ===
 Name: Wally
-Class: Rival
+Class: Pkmn Trainer 1
 Pic: Wally
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Ralts
 Level: 16
@@ -20961,13 +21091,13 @@ IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_WALLY_VR_1 ===
 Name: Wally
-Class: Rival
+Class: Pkmn Trainer 1
 Pic: Wally
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Altaria
 Level: 44
@@ -21011,13 +21141,13 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WALLY_VR_2 ===
 Name: Wally
-Class: Rival
+Class: Pkmn Trainer 1
 Pic: Wally
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Altaria
 Level: 47
@@ -21061,13 +21191,13 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WALLY_VR_3 ===
 Name: Wally
-Class: Rival
+Class: Pkmn Trainer 1
 Pic: Wally
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Altaria
 Level: 50
@@ -21111,13 +21241,13 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WALLY_VR_4 ===
 Name: Wally
-Class: Rival
+Class: Pkmn Trainer 1
 Pic: Wally
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Altaria
 Level: 53
@@ -21166,7 +21296,7 @@ Pic: Ninja Boy
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Shedinja
 Level: 67
@@ -21187,7 +21317,7 @@ Pic: Gentleman
 Gender: Male
 Music: Rich
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Manectric
 Level: 29
@@ -21352,7 +21482,7 @@ Pic: Arena Tycoon Greta
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Beldum
 Level: 5
@@ -21366,7 +21496,7 @@ Gender: Female
 Music: Female
 Items: Full Restore / Full Restore / Full Restore
 Double Battle: Yes
-AI: Basic Trainer / Risky
+AI: Semi Smart Trainer / Risky
 
 Dratini @ Sitrus Berry
 Level: 40
@@ -21408,112 +21538,225 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
 - Earthquake
 
-=== TRAINER_WINONA_3 ===
-Name: Winona
-Class: Leader
-Pic: Leader Winona
+=== TRAINER_PRISCILLA ===
+Name: Priscilla
+Class: Picnicker
+Pic: Picnicker
 Gender: Female
 Music: Female
-Items: Full Restore / Full Restore / Full Restore
-Double Battle: Yes
-AI: Basic Trainer / Risky
+Double Battle: No
+AI: Semi Smart Trainer
 
-Hoothoot
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Psychic
-- Reflect
-- Dream Eater
+Ninetales
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Tropius
-Level: 43
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sunny Day
-- Aerial Ace
-- Solar Beam
-- Earthquake
+Armarouge
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Dragonair @ Sitrus Berry
-Level: 45
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Wave
-- Thunderbolt
-- Protect
-- Ice Beam
+Darumaka
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Pelipper
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Supersonic
-- Protect
-- Aerial Ace
+Flareon
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Skarmory
-Level: 48
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Whirlwind
-- Spikes
-- Steel Wing
-- Aerial Ace
+=== TRAINER_TRACY ===
+Name: Tracy
+Class: Pokefan
+Pic: Pokefan F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Semi Smart Trainer
 
-Altaria @ Chesto Berry
-Level: 50
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rest
-- Dragon Dance
-- Earthquake
+Arcanine
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Blacephalon
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Ceruledge
+Level: 23
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+
+Houndour
+Level: 23
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SILVER_TOTODILE_HOENN_LEAGUE ===
 Name: {RIVAL}
 Class: Rival
 Pic: Silver
 Gender: Male
-Music: Rich
-Items: Full Restore
+Music: Silver
+Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Pink
 
-Linoone @ Nugget
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ursaluna Bloodmoon @ Chesto Berry
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Tears
+- Moonblast
+- Ancient Power
+- Rest
+
+Crobat @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Double Team
+- Confuse Ray
+- Wing Attack
+
+Camerupt
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+Tyranitar @ Quick Claw
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Earthquake
+- Rock Slide
+- Fire Blast
+
+Slaking @ Silk Scarf
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Hammer Arm
+- Body Slam
+- Aerial Ace
+
+Feraligatr @ Mystic Water
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Waterfall
+- Dragon Claw
+- Screech
 
 === TRAINER_SILVER_CYNDAQUIL_HOENN_LEAGUE ===
 Name: {RIVAL}
 Class: Rival
 Pic: Silver
 Gender: Male
-Music: Rich
-Items: Full Restore
+Music: Silver
+Items: Full Restore / Full Restore
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 Mugshot: Pink
 
-Linoone @ Nugget
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ursaluna Bloodmoon @ Chesto Berry
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Tears
+- Moonblast
+- Ancient Power
+- Rest
+
+Crobat @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Double Team
+- Confuse Ray
+- Wing Attack
+
+Breloom
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+Tyranitar @ Quick Claw
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Earthquake
+- Rock Slide
+- Fire Blast
+
+Slaking @ Silk Scarf
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Hammer Arm
+- Body Slam
+- Aerial Ace
+
+Typhlosion @ Charcoal
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Eruption
+- Earthquake
+- Rock Tomb
+- Swift
 
 === TRAINER_SILVER_CHIKORITA_HOENN_LEAGUE ===
 Name: {RIVAL}
 Class: Rival
 Pic: Silver
 Gender: Male
-Music: Rich
-Items: Full Restore
+Music: Silver
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Pink
 
-Linoone @ Nugget
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Fury Swipes
-- Mud Sport
-- Odor Sleuth
-- Sand Attack
+Ursaluna Bloodmoon @ Chesto Berry
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Tears
+- Moonblast
+- Ancient Power
+- Rest
+
+Crobat @ Leftovers
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Toxic
+- Double Team
+- Confuse Ray
+- Wing Attack
+
+Pelipper @ Wacan Berry
+Ability: Drizzle
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Soak
+- Hurricane
+- Ice Beam
+
+Tyranitar @ Quick Claw
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Crunch
+- Earthquake
+- Rock Slide
+- Fire Blast
+
+Slaking @ Silk Scarf
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Slide
+- Hammer Arm
+- Body Slam
+- Aerial Ace
+
+Meganium @ Miracle Seed
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Petal Dance
+- Toxic
+- Bulldoze
+- Body Slam
 
 === TRAINER_WYATT ===
 Name: Wyatt
@@ -21522,7 +21765,7 @@ Pic: Pokemaniac
 Gender: Male
 Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Aron
 Level: 18
@@ -21539,7 +21782,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Makuhita
 Level: 26
@@ -21556,7 +21799,7 @@ Pic: Black Belt
 Gender: Male
 Music: Intense
 Double Battle: No
-AI: Check Bad Move
+AI: Semi Smart Trainer
 
 Hariyama
 Level: 31
@@ -21569,7 +21812,7 @@ Pic: Salon Maiden Anabel
 Gender: Female
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Semi Smart Trainer
 
 Beldum
 Level: 5
@@ -21715,3 +21958,191 @@ EVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thrash
 - Superpower
 - Dual Wingbeat
+
+
+=== TRAINER_LANCE_DRAGONS_DEN_SILVER ===
+Name: Lance
+Class: Champion
+Pic: Champion Lance
+Gender: Male
+Music: HG Boy 1
+Double Battle: No
+AI: Semi Smart Trainer
+
+Gyarados (M)
+Level: 68
+Ability: Intimidate
+- Thunder Wave
+- Ice Fang
+- Waterfall
+- Dragon Dance
+
+Charizard (M)
+Level: 68
+Ability: Blaze
+- Flamethrower
+- Air Slash
+- Dragon Claw
+- Hyper Beam
+
+Dragonite (M)
+Level: 75
+Ability: Inner Focus
+- Fire Punch
+- Safeguard
+- Draco Meteor
+- Hyper Beam
+
+=== TRAINER_CLAIR_DRAGONS_DEN_SILVER ===
+Name: Clair
+Class: Leader
+Pic: Leader Clair
+Gender: Female
+Music: HG Boy 1
+Double Battle: No
+AI: Semi Smart Trainer
+
+Dragonair (F)
+Level: 52
+Ability: Shed Skin
+- Thunder Wave
+- Dragon Rush
+- Thunderbolt
+- Flamethrower
+
+Kingdra (F)
+Level: 56
+Ability: Swift Swim
+- Yawn
+- Hydro Pump
+- Ice Beam
+- Dragonbreath
+
+Dragonite (F)
+Level: 60
+Ability: Inner Focus
+- Thunder
+- Protect
+- Dragonbreath
+- Hyper Beam
+
+=== TRAINER_PETER_GRIFFIN_LAKE_OF_RAGE ===
+Name: Griffin
+Class: Peter
+Pic: Peter Griffin
+Gender: Male
+Music: HG Boy 1
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Black
+
+Joe (Magikarp) (M)
+Level: 100
+Ability: Swift Swim
+- Splash
+
+Cleveland (Slowbro) (M)
+Level: 66
+Ability: Own Tempo
+- Psychic
+- Scald
+- Slack Off
+- Ice Beam
+
+Chris (Cetitan) (M) @ Never Melt Ice
+Level: 67
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+- Avalanche
+- Flail
+- Take Down
+- Ice Shard
+
+Stewie (Bellibolt) (M) @ Magnet
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+- Thunderbolt
+- Water Pulse
+- Slack Off
+- Thunder Wave
+
+Quagmire (Quagsire) (M) @ Rindo Berry
+Level: 69
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+- Waterfall
+- Bulldoze
+- Zen Headbutt
+- Toxic
+
+Brian (Lucario) (M) @ Wise Glasses
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+- Aura Sphere
+- Flash Cannon
+- Nasty Plot
+- Shadow Ball
+
+=== TRAINER_LOIS_GRIFFIN_LAKE_OF_RAGE ===
+Name: Griffin
+Class: Lois
+Pic: Lois
+Gender: Male
+Music: HG Boy 1
+Double Battle: No
+AI: Smart Trainer
+Mugshot: Black
+
+Meg (Sunkern) (F)
+Ability: Early Bird
+Level: 100
+- Tackle
+
+Carter P. (Braviary) (M) @ Sharp Beak
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Defiant
+- Brave Bird
+- Tailwind
+- Superpower
+- Rock Tomb
+
+Lois (Nosepass) (F) @ Muscle Band
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+Ability: Sturdy
+- Lock On
+- Stone Edge
+- Discharge
+- Toxic
+
+Darkrai @ Dread Plate
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+- Dark Pulse
+- Thunderbolt
+- Psychic
+- Nasty Plot
+
+Cresselia (F) @ Wise Glasses
+Level: 68
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpD / 252 Spe
+- Calm Mind
+- Toxic
+- Psychic
+- Energy Ball
+
+Barbara P. (Luxray) (F) @ Zap Plate
+Level: 70
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 252 Spe
+- Spark
+- Crunch
+- Ice Fang
+- Scary Face

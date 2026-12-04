@@ -56,37 +56,40 @@ Route34_EventScript_Jenn::
 	msgbox Route34_Text_CooltrainerJenn_After2, MSGBOX_AUTOCLOSE
 	end
 
-Route34_EventScript_Kate::
-	trainerbattle_single TRAINER_KATE Route34_Text_CooltrainerKate_Seen, Route34_Text_CooltrainerKate_Beaten
-	msgbox Route34_Text_CooltrainerKate_After, MSGBOX_AUTOCLOSE
+Route34_EventScript_Wendy::
+	trainerbattle_single TRAINER_WENDY_2 Route34_Text_CooltrainerWendy_Seen, Route34_Text_CooltrainerWendy_Beaten
+	msgbox Route34_Text_CooltrainerWendy_After, MSGBOX_AUTOCLOSE
 	end
 
 Route34_EventScript_Fry::
-	goto_if_eq VAR_STARTER_MON, 0, Route34_Fry_Battle_Cyndaquil
-	goto_if_eq VAR_STARTER_MON, 1, Route34_Fry_Battle_Totodile
-	goto_if_eq VAR_STARTER_MON, 2, Route34_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 2, Route34_Fry_Battle_Cyndaquil
+	goto_if_eq VAR_STARTER_MON, 0, Route34_Fry_Battle_Totodile
+	goto_if_eq VAR_STARTER_MON, 1, Route34_Fry_Battle_Chikorita
 	end
 
 Route34_Fry_Battle_Cyndaquil::
 	trainerbattle_single TRAINER_FRY_CYNDAQUIL_ROUTE_34, Route34_Text_PhilipJFryIntro, Route34_Text_PhilipJFryDefeat, Route34_PhilipJFryGiveTM
-	goto_if_set FLAG_FRY_GIVE_TM_ROUTE_34, Route34_PhilipJFry_EndingSpeech
+	checkitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, TRUE, Route34_PhilipJFry_EndingSpeech
 	goto Route34_PhilipJFryGiveTM
 
 Route34_Fry_Battle_Totodile::
 	trainerbattle_single TRAINER_FRY_TOTODILE_ROUTE_34, Route34_Text_PhilipJFryIntro, Route34_Text_PhilipJFryDefeat, Route34_PhilipJFryGiveTM
-	goto_if_set FLAG_FRY_GIVE_TM_ROUTE_34, Route34_PhilipJFry_EndingSpeech
+	checkitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, TRUE, Route34_PhilipJFry_EndingSpeech
 	goto Route34_PhilipJFryGiveTM
 
 Route34_Fry_Battle_Chikorita::
 	trainerbattle_single TRAINER_FRY_CHIKORITA_ROUTE_34, Route34_Text_PhilipJFryIntro, Route34_Text_PhilipJFryDefeat, Route34_PhilipJFryGiveTM
-	goto_if_set FLAG_FRY_GIVE_TM_ROUTE_34, Route34_PhilipJFry_EndingSpeech
+	checkitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, TRUE, Route34_PhilipJFry_EndingSpeech
 	goto Route34_PhilipJFryGiveTM
 
 Route34_PhilipJFryGiveTM::
-	goto_if_set FLAG_FRY_GIVE_TM_ROUTE_34, Route34_PhilipJFry_EndingSpeech
-	giveitem ITEM_TM_ICE_BEAM
-	setflag FLAG_FRY_GIVE_TM_ROUTE_34
-	msgbox Route34_Text_PhilipJFry_ExplainIceBeam, MSGBOX_DEFAULT
+	checkitem ITEM_HM_FLY
+	goto_if_eq VAR_RESULT, TRUE, Route34_PhilipJFry_EndingSpeech
+	giveitem ITEM_HM_FLY
+	msgbox Route34_Text_PhilipJFry_ExplainFly, MSGBOX_DEFAULT
 	closemessage
 	goto Route34_PhilipJFry_EndingSpeech
 
@@ -149,16 +152,18 @@ Route34_Text_YoungsterSamuel_Seen:
 	.string "Hey! I'm looking for Mankey!$"
 
 Route34_Text_YoungsterSamuel_Beaten:
-	.string "Beaten by a passing stranger!$"
+	.string "What?\n"
+	.string "Now I KNOW I need a Mankey.$"
 
 Route34_Text_YoungsterSamuel_After:
 	.string "I'm going to train even harder.\p"
 	.string "After all, I'm trying to become\n"
-	.string "a Gym Leader.$"
+	.string "a Gym Leader.\p"
+	.string "Though I'll need a Mankey, because I\n"
+	.string "love it so much.$"
 
 Route34_Text_YoungsterIan_Seen:
-	.string "I'm the best in my class at\n"
-	.string "Pokémon.$"
+	.string "I'm the best in my class at Pokémon.$"
 
 Route34_Text_YoungsterIan_Beaten:
 	.string "No! There are better trainers…$"
@@ -168,54 +173,62 @@ Route34_Text_YoungsterIan_After:
 	.string "star in my class.$"
 
 Route34_Text_CamperTodd_Seen:
-	.string "I'm confident in my ability to\n"
-	.string "raise Pokémon.\p"
-	.string "Want to see?$"
+	.string "Want to see my Wiener?$"
 
 Route34_Text_CamperTodd_Beaten:
-	.string "Did I screw up my training?$"
+	.string "There!\p"
+	.string "You saw my Wiener, didn't you?$"
 
 Route34_Text_CamperTodd_After:
-	.string "Maybe I should take one to Day-Care,\n"
-	.string "or maybe use some items…$"
+	.string "I need more Pokémon than my\n"
+	.string "Wiener here.\p"
+	.string "Perhaps I should use my Rod to\n"
+	.string "catch more fish.$"
 
 Route34_Text_PicnickerGina_Seen:
 	.string "Are you a trainer?\p"
-	.string "Let's have a practice battle.$"
+	.string "Did you know I am one too?$"
 
 Route34_Text_PicnickerGina_Beaten:
-	.string "Oh, no! I just can't win…$"
+	.string "Wow, I suck at this!\n"
+	.string "Perhaps I should get a job\l"
+	.string "smelling daisies.$"
 
 Route34_Text_PicnickerGina_After:
-	.string "You're too strong to be a\n"
-	.string "practice partner.$"
+	.string "You're too strong for me.\n"
+	.string "I probably won't win in the\l"
+	.string "Pokémon League!\p"
+	.string "Because I am too weak!$"
 
 Route34_Text_OfficerKeith_Seen:
 	.string "Who goes there?\n"
 	.string "What are you up to?$"
 
 Route34_Text_OfficerKeith_Win:
-	.string "You're a tough little kid.$"
+	.string "Grr, beaten again!\p"
+	.string "I'll be watching you to make\n"
+	.string "sure you follow the law.$"
 
 Route34_Text_OfficerKeith_After:
-	.string "Yep, nothing wrong today.\p"
-	.string "Be good and stay out of trouble.$"
+	.string "I'm keeping my eye on you, kid.\p"
+	.string "You better not speed, or I will\n"
+	.string "ticket you!$"
 
 Route34_Text_OfficerKeith_Daytime:
 	.string "I'm on patrol for suspicious\n"
-	.string "individuals.$"
+	.string "individuals such as yourself.$"
 
 Route34_Text_PokefanBrandon_Seen:
-	.string "I just got my Pokémon back from\n"
-	.string "Day-Care.\p"
-	.string "Let's see how much stronger it got!$"
+	.string "See how superb my Pokémon are?\n"
+	.string "Seriously, they're super strong!\p"
+	.string "I promise you won't regret it!$"
 
 Route34_Text_PokefanBrandon_Beaten:
-	.string "Why does it end this way?$"
+	.string "Shit! This sucks to the stars!$"
 
 Route34_Text_PokefanBrandon_After:
-	.string "My Pokémon came back with new moves.\p"
-	.string "That confounded me to no end!$"
+	.string "I just love the letter “S”!\p"
+	.string "It pleases me to no end!$"
 
 Route34_Text_Sign_IlexForest:
 	.string "Ilex Forest\n"
@@ -238,13 +251,15 @@ Route34_Text_TrainerTips:
 	.string "in trouble.$"
 
 Route34_Text_CooltrainerIrene_Seen:
-	.string "Irene: Kyaaah! Someone found us!$"
+	.string "Irene: Wagu wagu wagu!\n"
+	.string "Someone found us!$"
 
 Route34_Text_CooltrainerIrene_Beaten:
-	.string "Irene: Ohhh! You're too strong!$"
+	.string "Irene: Wabba wabba woo!\n"
+	.string "You're too strong!$"
 
 Route34_Text_CooltrainerIrene_After1:
-	.string "Irene: My sister Kate will get you\n"
+	.string "Irene: My sister Wendy will get you\n"
 	.string "for this!$"
 
 Route34_Text_CooltrainerIrene_After2:
@@ -260,28 +275,29 @@ Route34_Text_CooltrainerJenn_Beaten:
 
 Route34_Text_CooltrainerJenn_After1:
 	.string "Jenn: Don't get cocky! My sister\n"
-	.string "Kate is tough!$"
+	.string "Wendy is tough!$"
 
 Route34_Text_CooltrainerJenn_After2:
 	.string "Jenn: Sunlight makes your body\n"
 	.string "stronger.$"
 
-Route34_Text_CooltrainerKate_Seen:
-	.string "Kate: You sure were mean to my\n"
-	.string "little sisters!$"
+Route34_Text_CooltrainerWendy_Seen:
+	.string "Wendy: You sure were mean to my\n"
+	.string "little sisters!\p"
+	.string "God, what an asshole!$"
 
-Route34_Text_CooltrainerKate_Beaten:
-	.string "Kate: No! I can't believe I lost.$"
+Route34_Text_CooltrainerWendy_Beaten:
+	.string "Wendy: Oh, fuck you!$"
 
-Route34_Text_CooltrainerKate_GiveSoftSand:
-	.string "Kate: You're too strong. I didn't\n"
-	.string "stand a chance. Here, you deserve\n"
-	.string "this.$"
+Route34_Text_CooltrainerWendy_GiveSoftSand:
+	.string "Wendy: You should be ashamed of\n"
+	.string "yourself, you piece of shit.\p"
+	.string "You are SUCH a lowlife.$"
 
-Route34_Text_CooltrainerKate_After:
-	.string "Kate: I'm sorry we jumped you.\p"
-	.string "We never expected anyone to find\n"
-	.string "us here. You sure startled us.$"
+Route34_Text_CooltrainerWendy_After:
+	.string "Wendy: You should be ashamed of\n"
+	.string "yourself, you piece of shit.\p"
+	.string "You are SUCH a lowlife.$"
 
 
 Route34_Text_Sign_DayCare:
@@ -305,19 +321,20 @@ Route34_Text_PhilipJFryDefeat:
 	.string "I need to train my Pokémon\n"
 	.string "up some more!$"
 	
-Route34_Text_PhilipJFry_ExplainIceBeam:
-	.string "This TM is Ice Beam.\p"
-	.string "It will shoot a ray of ice at\n"
-	.string "your foes.\p"
-	.string "There's also a chance it\n"
-	.string "can freeze them solid!$"
+Route34_Text_PhilipJFry_ExplainFly:
+	.string "This HM is Fly.\p"
+	.string "It will take you to any\n"
+	.string "town you already visited!\p"
+	.string "Hope it comes in handy!$"
 	
 Route34_Text_PhilipJFry_EndingSpeech:
 	.string "Well, I'm going to train here\n"
 	.string "on Route 34 some more before\l"
 	.string "fighting Norman.\p"
-	.string "If he's anything like he was back\n"
-	.string "in New Hoenn, he's going to be\l"
-	.string "one tough cookie!\p"
-	.string "Good luck!$"
+	.string "Good luck fighting him!\n"
+	.string "He's supposed to be one tough\n"
+	.string "cookie.\p"
+	.string "Also, in this grass, there might be\n"
+	.string "a Pokémon for my love, Leela, too!!\p"
+	.string "See ya!$"
 	

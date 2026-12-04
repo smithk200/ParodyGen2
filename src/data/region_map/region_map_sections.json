@@ -1587,6 +1587,18 @@
       "height": 2
     },
     {
+      "id": "MAPSEC_PAXTON_CAVE",
+      "name": "Paxton Cave",
+      "height": 1,
+      "width": 1
+    },
+    {
+      "id": "MAPSEC_MT_UNION",
+      "name": "Mt. Union",
+      "height": 1,
+      "width": 1
+    },
+    {
       "id": "MAPSEC_ILEX_FOREST",
       "name": "Ilex Forest",
       "x": 4,

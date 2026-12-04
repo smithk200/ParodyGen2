@@ -87,6 +87,11 @@ MahoganyTown_EventScript_TownTrigger::
 	clearflag FLAG_GOT_DRATINI
 	setvar VAR_BLACKTHORN_GYM_STATE, 0
 	setvar VAR_DRAGONS_DEN_QUIZ, 0
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_SILVER
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_LANCE
+	setflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR_MULTI
 	end
 
 MahoganyTown_EventScript_MerchantTrigger::
@@ -277,13 +282,17 @@ MahoganyTown_Text_GrampsClearedRocketHideout:
     .string "Magikarp have returned to Lake\n"
     .string "of Rage.\p"
     .string "That should be good news for the\n"
-    .string "anglers there.$"
+    .string "“anglers” there.\p"
+	.string "Of course, the “anglers” just wave\n"
+	.string "and stroke their “fishing rods” before\l"
+	.string "they “catch the fish”…$"
 
 MahoganyTown_Text_Fisher:
     .string "Since you came this far, take the\n"
     .string "time to do some sightseeing.\p"
-    .string "You should head north and check\n"
-    .string "out Lake of Rage right now.$"
+    .string "Check out the Gym!\p"
+	.string "Don't go to the Lake of Rage, though,\n"
+	.string "those fush are incredibly cursed.$"
 
 MahoganyTown_Text_Lass:
     .string "Visit Grandma's shop. She sells\n"

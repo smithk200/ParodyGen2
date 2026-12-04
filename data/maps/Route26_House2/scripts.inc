@@ -43,7 +43,7 @@ DayOfWeekSiblingsHouse_Text_Pokedex3:
     .string "Route 29\p"
     .string "Wednesday, Wesley\n"
     .string "Lake Of Rage\p"
-    .string "Thursday, Arthur\n"
+    .string "Thursday, Thor\n"
     .string "Route 36\p"
     .string "Friday, Frieda\n"
     .string "Route 32\p"

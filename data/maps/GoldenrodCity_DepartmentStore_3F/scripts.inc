@@ -26,6 +26,22 @@ GoldenrodDeptStore3_EventScript_Rocker::
 	release
 	end
 
+GoldenrodDeptStore3_EventScript_Man::
+	lock
+	faceplayer
+	goto_if_unset FLAG_BADGE04_GET, Goldenrod_DepartmentStore_3F_EventScript_ManTalkAboutStones
+	msgbox GoldenrodDeptStore_Text_3FMan, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+Goldenrod_DepartmentStore_3F_EventScript_ManTalkAboutStones::
+	msgbox GoldenrodDeptStore_Text_3FManTalksAboutStones, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+
 Goldenrod_DepartmentStore_3F_EventScript_ClerkLeft::
 	lock
 	faceplayer
@@ -42,7 +58,14 @@ Goldenrod_DepartmentStore_3F_EventScript_ClerkRight::
 	faceplayer
 	message gText_HowMayIServeYou
 	waitmessage
-	pokemart Goldenrod_DepartmentStore_3F_Pokemart_StatBoosters
+	goto_if_unset FLAG_BADGE04_GET, Goldenrod_DepartmentStore_3F_EventScript_SellOldStones
+	pokemart Goldenrod_DepartmentStore_3F_Pokemart_Evolution_Stones
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+Goldenrod_DepartmentStore_3F_EventScript_SellOldStones::
+	pokemart Goldenrod_DepartmentStore_3F_Pokemart_Evolution_StonesBefore
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -59,6 +82,13 @@ Goldenrod_DepartmentStore_3F_Pokemart_StatBoosters:
 	pokemartlistend
 
 	.align 2
+
+Goldenrod_DepartmentStore_3F_Pokemart_Evolution_StonesBefore:
+	.2byte ITEM_FIRE_STONE
+    .2byte ITEM_WATER_STONE
+    .2byte ITEM_THUNDER_STONE
+	pokemartlistend
+
 Goldenrod_DepartmentStore_3F_Pokemart_Evolution_Stones:
 	.2byte ITEM_FIRE_STONE
     .2byte ITEM_WATER_STONE
@@ -100,3 +130,14 @@ gText_Goldenrod_DepartmentStore_3F_ClerkDidntObtain3rdBadge:
 	.string "Goldenrod City's badge\p"
 	.string "Come back later once you've gotten\n"
 	.string "the Genericbadge.$"
+
+GoldenrodDeptStore_Text_3FManTalksAboutStones:
+	.string "You know that guy?\n"
+	.string "They guy who sells stones?\p"
+	.string "He'll sell more stones if you\n"
+	.string "defeat more Gym Leaders.$"
+
+GoldenrodDeptStore_Text_3FMan:
+	.string "You managed to beat Rick and\n"
+	.string "Morty?\p"
+	.string "Damn, I'm impressed!$"

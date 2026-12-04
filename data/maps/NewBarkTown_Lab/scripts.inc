@@ -211,6 +211,7 @@ NewBarkTown_Lab_EventScript_TotodileBall_Choice::
 	showmonpic PLAYER_STARTER_SPECIES, 10, 3
 	playmoncry PLAYER_STARTER_SPECIES, CRY_MODE_NORMAL
 	msgbox NewBarkTown_Lab_Text_ChooseTotodile, MSGBOX_YESNO
+	setvar VAR_STARTER_MON, 2
 	goto_if_eq VAR_RESULT, YES, NewBarkTown_Lab_EventScript_ChoseStarter
 	goto_if_eq VAR_RESULT, NO, NewBarkTown_Lab_EventScript_DeclinedStarter
 	end
@@ -763,7 +764,7 @@ NewBarkTown_Lab_Text_ElmAfterTheft4:
 	.string "If it is, it is a great\n"
 	.string "discovery!\p"
 	.string "Elm: What?!?\p"
-	.string "Prof.Oak gave you a Pokédex?\p"
+	.string "Prof. Oak gave you a Pokédex?\p"
 	.string "{PLAYER}, is that true?\n"
 	.string "Th-that's incredible!\p"
 	.string "He is superb at seeing the\n"
@@ -910,7 +911,7 @@ NewBarkTown_Lab_Text_ElmGiveTicket2:
 	.string "{PLAYER}.\p"
 	.string "After all, you've traveled all\n"
 	.string "over with your Pokémon.\p"
-	.string "Give my regards to Prof.Oak in\n"
+	.string "Give my regards to Prof. Oak in\n"
 	.string "Kanto!$"
 
 NewBarkTown_Lab_Text_LabMonEgg:

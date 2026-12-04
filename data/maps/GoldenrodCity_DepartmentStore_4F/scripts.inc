@@ -37,7 +37,9 @@ GoldenrodDeptStore4_EventScript_Sign::
 GoldenrodDeptStore_Text_4FCooltrainerM:
     .string "Hey. I love strong Pokémon.\p"
     .string "I feed them Protein to crank up\n"
-    .string "their Attack.$"
+    .string "their Attack.\p"
+	.string "But it's probably better to\n"
+	.string "sell it for cold, hard cash.$"
 
 GoldenrodDeptStore_Text_4FBugCatcher:
     .string "Iron adds to your Pokémon's\n"

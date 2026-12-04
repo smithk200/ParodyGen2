@@ -1,6 +1,11 @@
 UnionCave_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, UnionCave_1F_OnTransition
 	.byte 0
 
+UnionCave_1F_OnTransition::
+	setflag FLAG_HIDE_PETER_ROUTE_32
+	clearflag FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE
+	end
 
 UnionCave_1F_Trigger_Monview::
 	special SpawnCameraObject
@@ -27,7 +32,6 @@ UnionCave_1F_Trigger_Monview::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkLeft1
 	waitmovement 0
 	end
-
 
 UnionCave_1F_EventScript_HikerRussell::
 	trainerbattle_single TRAINER_RUSSELL, UnionCave_1F_Text_HikerRussellSeen, UnionCave_1F_Text_HikerRussellBeaten
@@ -72,15 +76,18 @@ UnionCave_1F_EventScript_Item_Awakening::
 UnionCave_1F_Text_HikerRussellSeen:
 	.string "You're headed to Azalea, are you?\p"
 	.string "Let my Pokémon see if you are good\n"
-	.string "enough to battle.$"
+	.string "enough to battle.\p"
+	.string "Or else I'm a tub of lard!$"
 
 UnionCave_1F_Text_HikerRussellBeaten:
-	.string "Oh, oh, oh!$"
+	.string "I AM a tub of lard!\n"
+	.string "You little bastard!$"
 
 UnionCave_1F_Text_HikerRussellAfter:
 	.string "All right, then! I've decided.\p"
-	.string "I'm not leaving until my Pokémon\n"
-	.string "get tougher!$"
+	.string "I'm going to go back home and\n"
+	.string "eat chips like the fat sack\l"
+	.string "of crap I am!$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen:
 	.string "I roam far and wide in search of\n"
@@ -101,27 +108,31 @@ UnionCave_1F_Text_PokemaniacLarryAfter:
 
 UnionCave_1F_Text_HikerDanielSeen:
 	.string "Whoa! What a surprise!\p"
-	.string "I didn't expect to see anyone here!$"
+	.string "I didn't expect to see anyone here!\p"
+	.string "Except for one (1) Firebreather.$"
 
 UnionCave_1F_Text_HikerDanielBeaten:
-	.string "Whoa! I'm beaten big time!$"
+	.string "Whoa! I'm beaten big time!\n"
+	.string "By one (1) kid!$"
 
 UnionCave_1F_Text_HikerDanielAfter:
-	.string "I was conned into buying a\n"
-	.string "Slowpoketail.\p"
-	.string "I feel sorry for the poor Pokémon.$"
+	.string "You know how much Weed I need\n"
+	.string "to roll?\p"
+	.string "Fifty (50) blunts!$"
 
 UnionCave_1F_Text_FirebreatherBillSeen:
-	.string "Zubat's Supersonic keeps confusing\n"
+	.string "These drugs keep confusing\n"
 	.string "my Pokémon.\p"
 	.string "I'm seriously upset about that!$"
 
 UnionCave_1F_Text_FirebreatherBillBeaten:
-	.string "I flamed out!$"
+	.string "Gosh!\n"
+	.string "Smoked out!$"
 
 UnionCave_1F_Text_FirebreatherBillAfter:
-	.string "On weekends, you can hear strange\n"
-	.string "roars from deep in the cave.$"
+	.string "Maybe I should stop giving my\n"
+	.string "Pokémon drugs.\p"
+	.string "They aren't very good for them.$"
 
 UnionCave_1F_Text_FirebreatherRaySeen:
 	.string "If it's light, a cave isn't scary.\p"

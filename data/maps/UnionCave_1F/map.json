@@ -100,7 +100,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
       "movement_range_x": 5,
       "movement_range_y": 5,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "4",
       "script": "UnionCave_1F_EventScript_PokemaniacLarry",
       "flag": "0"
@@ -117,19 +117,6 @@
       "trainer_sight_or_berry_tree_id": "4",
       "script": "UnionCave_1F_EventScript_FirebreatherRay",
       "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_POKE_BALL",
-      "x": 22,
-      "y": 55,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_NONE",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "UnionCave_1F_EventScript_Item_Xattack",
-      "flag": "FLAG_ITEM_UNION_CAVE_X_ATTACK"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(SANDSHREW)",
@@ -368,6 +355,20 @@
       "elevation": 0,
       "dest_map": "MAP_UNION_CAVE_B1F",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 22,
+      "y": 55,
+      "elevation": 0,
+      "dest_map": "MAP_UNION_CAVE_FIRE_PATH",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 12,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_MT_UNION",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [
