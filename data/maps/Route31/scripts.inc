@@ -88,9 +88,9 @@ Route31_EventScript_ItemAntidote::
 	end
 
 Route31_Text_CooltrainerM:
-	.string "Dark Cave…\p"
-	.string "If Pokémon could light it up,\n"
-	.string "I'd explore it.$"
+	.string "Dark Gold Cave…\p"
+	.string "If Dark Gold were a game,\n"
+	.string "I'd play it.$"
 
 Route31_Text_BugCatcherWade1_Seen:
 	.string "I caught a bunch of Pokémon.\n"
@@ -105,7 +105,7 @@ Route31_Text_BugCatcherWade1_After:
 	.string "If you catch one, it'll go to\n"
 	.string "your Box automatically.\p"
 	.string "But how would I know?\n"
-	.string "I onlt have two Pokémon!$"
+	.string "I only have two Pokémon!$"
 
 Route31_Text_SleepyMan:
 	.string "… Hnuurg… Huh?\p"
@@ -175,4 +175,4 @@ Route31_Text_Sign:
 	.string "Violet City - Cherrygrove City$"
 
 Route31_Text_DarkCaveSign:
-	.string "Dark Cave$"
+	.string "Dark Gold Cave$"

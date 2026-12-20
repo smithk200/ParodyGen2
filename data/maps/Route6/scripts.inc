@@ -35,28 +35,30 @@ Route6_Text_UndergroundPathSign:
 	.string "Cerulean City - Vermilion City$"
 
 PokefanM_Text_RexSeen:
-	.string "My Stantler is the cutest in the\n"
-	.string "world.$"
+	.string "My girlfriend's hotter than Allan's!\n"
+	.string "It's true!$"
 
 PokefanM_Text_RexBeaten:
-	.string "My Stantler!$"
+	.string "Oh, fuck you, Allan!$"
 
 PokefanM_Text_RexAfter:
-	.string "Look how adorable my Stantler\n"
+	.string "Look how adorable my girlfriend\n"
 	.string "acts!\p"
-	.string "Isn't it cute enough to make\n"
-	.string "your heart melt?$"
+	.string "Look, I even have a picture of her…\p"
+	.string "(You'd rather not know.)$"
 
 PokefanM_Text_AllanSeen:
-	.string "My Granbull is the cutest in the\n"
-	.string "world.$"
+	.string "My hot girlfriend is the cutest in\n"
+	.string "the world.$"
 
 PokefanM_Text_AllanBeaten:
-	.string "My Granbull!$"
+	.string "My girlfriend's gonna be\n"
+	.string "so embarrassed that I lost!$"
 
 PokefanM_Text_AllanAfter:
-	.string "Look how adorable my Granbull\n"
-	.string "acts!\p"
-	.string "Isn't it cute enough to make\n"
-	.string "your heart melt?$"
+	.string "Look how adorable my girlfriend\n"
+	.string "is!\p"
+	.string "Isn't she cute enough to make\n"
+	.string "your heart melt?\p"
+	.string "(You stare at him suspiciously.)$"
 

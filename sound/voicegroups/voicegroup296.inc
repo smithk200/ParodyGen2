@@ -35,8 +35,8 @@ voicegroup296:: @universal drums
 	voice_directsound_no_resample 64, 104, DirectSoundWaveData_ethnic_flavours_atarigane, 255, 0, 255, 0
 	voice_directsound 63, 64, DirectSoundWaveData_sc88pro_taiko, 255, 0, 255, 0
 	voice_directsound_no_resample 64, 64, DirectSoundWaveData_sd90_solo_snare, 255, 180, 175, 228
-	voice_directsound 62, 64, DirectSoundWaveData_drum_and_percussion_kick, 255, 0, 255, 0
-	voice_directsound 62, 64, DirectSoundWaveData_drum_and_percussion_kick, 255, 255, 255, 0
+	voice_directsound 62, 64, DirectSoundWaveData_drum_and_percussion_kick, 255, 255, 0, 99
+	voice_directsound 62, 64, DirectSoundWaveData_drum_and_percussion_kick, 255, 255, 0, 99
 	voice_directsound_no_resample 64, 64, DirectSoundWaveData_dp_sne2_loop, 255, 180, 175, 228
 	voice_directsound_no_resample 64, 64, DirectSoundWaveData_sc88pro_rnd_kick, 255, 0, 255, 242
 	voice_directsound_no_resample 64, 54, DirectSoundWaveData_sc88pro_tr909_hand_clap, 255, 255, 255, 127

@@ -173,6 +173,7 @@ Route29_EventScript_Item_A_TM::
 	setflag FLAG_FRY_GIVE_TM_ROUTE_29
 	msgbox Route29_Text_FryExplainTrailblaze, MSGBOX_AUTOCLOSE
 	msgbox Route29_Text_FryPostBattle2, MSGBOX_AUTOCLOSE
+	setvar VAR_NEWBARKTOWN_LABSTATE, 7
 	goto_if_eq VAR_TEMP_1, 1, Route29_EventScript_FryPostBattle_Exit_TempVarSet
 	applymovement LOCALID_FRY_ROUTE_29, Route29_Movement_FryExit
 	waitmovement 0

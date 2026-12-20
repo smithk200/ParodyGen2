@@ -5916,12 +5916,16 @@ u16 GetBattleBGM(void)
             return MUS_VS_RIVAL;
         case TRAINER_CLASS_PKMN_TRAINER_1:
             if ((TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_1) || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_MAUVILLE) \
-                    || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_2) || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_3) || \
-                      (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_4) \
+                    || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_2) || (TRAINER_BATTLE_PARAM.opponentA == TRAINER_WALLY_VR_3)
                     )
                         return MUS_VS_TRAINER;
             else
-                return MUS_VS_TRAINER;
+            {
+                if (gMapHeader.region == REGION_HOENN)
+                    return MUS_VS_TRAINER;
+                else
+                    return MUS_HG_VS_TRAINER;
+            }
         case TRAINER_CLASS_ELITE_FOUR:
             if (gMapHeader.region == REGION_HOENN)
             {

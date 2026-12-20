@@ -169,6 +169,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "EcruteakCity_Theater_EventScript_Rocket",
       "flag": "FLAG_HIDE_ECRUTEAK_ROCKET"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PETER_GRIFFIN",
+      "x": 5,
+      "y": 13,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EcruteakCity_Theater_EventScript_PeterGriffin",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -243,6 +256,42 @@
       "var": "VAR_ECRUTEAK_CITY_THEATER",
       "var_value": "5",
       "script": "EcruteakCity_Theater_Trigger_PreBattleCutsceneLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 13,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "EcruteakCity_Theater_Trigger_SetCutawayPosition_4"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 14,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "EcruteakCity_Theater_Trigger_SetCutawayPosition_3"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 13,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "EcruteakCity_Theater_Trigger_SetCutawayPosition_2"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 12,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "EcruteakCity_Theater_Trigger_SetCutawayPosition_1"
     }
   ],
   "bg_events": [

@@ -329,7 +329,10 @@ OlivineCity_Gym_EventScript_Statue2::
 	end
 
 OlivineCity_Gym_Text_GymStatue:
-	.string "Olivine City Pokémon Gym$"
+	.string "Olivine City Pokémon Gym\p"
+	.string "Matt's Certified Trainers:\n"
+	.string "{RIVAL}, Fry$"
+
 
 OlivineCity_Gym_Text_GymStatueCertified:
 	.string "Olivine City Pokémon Gym\p"

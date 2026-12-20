@@ -620,6 +620,13 @@ const u32 gTrainerFrontPic_PeterGriffin[] = INCGFX_U32("graphics/trainers/front_
 const u16 gTrainerPalette_PeterGriffin[] = INCGFX_U16("graphics/trainers/front_pics/peter_griffin.pal",  ".gbapal");
 const u32 gTrainerFrontPic_Lois[] = INCGFX_U32("graphics/trainers/front_pics/lois.png", ".4bpp.smol");
 const u16 gTrainerPalette_Lois[] = INCGFX_U16("graphics/trainers/front_pics/lois.pal",  ".gbapal");
+const u32 gTrainerFrontPic_EricCartman[] = INCGFX_U32("graphics/trainers/front_pics/eric_cartman.png", ".4bpp.smol");
+const u16 gTrainerPalette_EricCartman[] = INCGFX_U16("graphics/trainers/front_pics/eric_cartman.pal",  ".gbapal");
+
+const u32 gTrainerFrontPic_AceTrainerSnowFDP[] = INCGFX_U32("graphics/trainers/front_pics/ace_trainer_snow_f_dp.png", ".4bpp.lz");
+const u16 gTrainerPalette_AceTrainerSnowFDP[] = INCGFX_U16("graphics/trainers/front_pics/ace_trainer_snow_f_dp.png", ".gbapal");
+const u32 gTrainerFrontPic_AceTrainerSnowMDP[] = INCGFX_U32("graphics/trainers/front_pics/ace_trainer_snow_m_dp.png", ".4bpp.lz");
+const u16 gTrainerPalette_AceTrainerSnowMDP[] = INCGFX_U16("graphics/trainers/front_pics/ace_trainer_snow_m_dp.png", ".gbapal");
 
 const u32 gTrainerFrontPic_Nate[] = INCGFX_U32("graphics/trainers/front_pics/nate.png", ".4bpp.smol");
 const u16 gTrainerPalette_Nate[] = INCGFX_U16("graphics/trainers/front_pics/nate.pal",  ".gbapal");
@@ -1631,4 +1638,24 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
         {
             .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Lois, gTrainerPalette_Lois),
 	    },
+    [TRAINER_PIC_ERIC_CARTMAN] =
+        {
+            .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_EricCartman, gTrainerPalette_EricCartman),
+	    },
+    [TRAINER_PIC_BOB_BELCHER] =
+        {
+            .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_EricCartman, gTrainerPalette_EricCartman),
+        },
+    [TRAINER_PIC_HANK_HILL] =
+        {
+            .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_EricCartman, gTrainerPalette_EricCartman),
+        },
+    [TRAINER_PIC_ACE_TRAINER_SNOW_F] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_AceTrainerSnowFDP, gTrainerPalette_AceTrainerSnowFDP),
+    },
+    [TRAINER_PIC_ACE_TRAINER_SNOW_M] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_AceTrainerSnowMDP, gTrainerPalette_AceTrainerSnowMDP),
+    },
 };

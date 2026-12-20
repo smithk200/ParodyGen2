@@ -76,12 +76,14 @@ EcruteakCity_Gym_EventScript_Statue2::
 	end
 
 EcruteakCity_Gym_Text_GymStatue:
-	.string "Ecruteak City Pokémon Gym$"
+	.string "Ecruteak City Pokémon Gym\p"
+	.string "Rick and Morty's Certified Trainers:\n"
+	.string "{RIVAL}, Fry$"
 
 EcruteakCity_Gym_Text_GymStatueCertified:
 	.string "Ecruteak City Pokémon Gym\p"
 	.string "Rick and Morty's Certified Trainers:\n"
-	.string "Fry, {PLAYER}$"
+	.string "{RIVAL}, Fry, {PLAYER}$"
 
 MortyWinLossText:
 	.string "We're not good enough yet…\p"

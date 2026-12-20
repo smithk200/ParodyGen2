@@ -103,7 +103,7 @@ Route32_EventScript_SlowpokeTail_TriggerRight::
 
 Route32_EventScript_SlowpokeTail_Trigger::
 	showmoneybox 0, 0
-	msgbox Route32_Text_SlowpokeTailOffer, MSGBOX_YESNO
+	msgbox Route32_Text_MagicMushroomsOffer, MSGBOX_YESNO
 	checkmoney 1000
 	goto_if_eq VAR_RESULT, FALSE, Route32_EventScript_SlowpokeTail_Trigger2
 	removemoney 1000
@@ -141,9 +141,10 @@ Route32_EventScript_MagicMushrooms::
 	lock
 	faceplayer
 	showmoneybox 0, 0
-	msgbox Route32_Text_SlowpokeTailOffer, MSGBOX_YESNO
+	msgbox Route32_Text_MagicMushroomsOffer, MSGBOX_YESNO
 	checkmoney 1000
 	goto_if_eq VAR_RESULT, FALSE, Route32_EventScript_MagicMushroomsGuy_Broke
+	giveitem ITEM_MUSHROOMS
 	removemoney 1000
 	msgbox Route32_Text_AcceptedMagicMushrooms, MSGBOX_DEFAULT
 	hidemoneybox
@@ -413,7 +414,7 @@ Route32_Text_CooltrainerM_Experiences:
 	.string "Your experiences in Violet City\n"
 	.string "should be useful for your journey.$"
 
-Route32_Text_SlowpokeTailOffer:
+Route32_Text_MagicMushroomsOffer:
 	.string "How would you like to have these\n"
 	.string "tasty, nutritious magic mushrooms?\p"
 	.string "For you right now, just\n"

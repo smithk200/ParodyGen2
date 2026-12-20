@@ -115,13 +115,10 @@ GoldenrodCity_DepartmentStore_5F_TMs:
 GoldenrodCity_DepartmentStore_5F_TMs_AfterNorman:
 	.2byte ITEM_TM_FLAMETHROWER
 	.2byte ITEM_TM_THUNDERBOLT
+	.2byte ITEM_TM_ICE_BEAM
 	.2byte ITEM_TM_DAZZLING_GLEAM
 	.2byte ITEM_TM_BULLDOZE
 	.2byte ITEM_TM_GRASS_KNOT
-	.2byte ITEM_TM_PROTECT
-	.2byte ITEM_TM_SAFEGUARD
-	.2byte ITEM_TM_REFLECT
-	.2byte ITEM_TM_LIGHT_SCREEN
 	pokemartlistend
 
 Text_PleaseComeAgain_BeforeNorman:
@@ -137,10 +134,9 @@ GoldenrodDeptStore_Text_5FReceptionistWait:
 
 GoldenrodDeptStore_Text_5FReceptionistPutInSomeMoreEffort:
 	.string "Hmm…\n"
-	.string "It's not bad, but it's also not good.\p"
-	.string "You, as the Trainer, need to put in\n"
-	.string "some more effort.$"
-
+	.string "Your Pokémon…\p"
+	.string "It sucks.\n"
+	.string "All I'll say.$"
 
 GoldenrodDeptStore_Text_5FReceptionistThisMoveShouldBePerfect:
     .string "It's very attached to you.\p"
@@ -156,15 +152,16 @@ GoldenrodDeptStore_Text_5FReceptionistThereAreTMsPerfectForMon:
     .string "just perfect for your Pokémon.$"
 
 GoldenrodDeptStore_Text_5FLass:
-    .string "During the day, a lady comes to check\n"
-    .string "out Pokémon.\p"
-    .string "She even gives away TMs!$"
+    .string "Whitney: Waah! Waah!\p"
+	.string "Why did the League make me leave my\n"
+	.string "Gym!$"
 
 GoldenrodDeptStore_Text_5FPokefanM:
     .string "You can't rename a Pokémon you get\n"
     .string "in a trade.\p"
     .string "The name is a reflection of the\n"
-    .string "original trainer's feelings for it.$"
+    .string "original trainer's love for it.\p"
+	.string "Even if it's a name like “Dickbutt”.$"
 
 GoldenrodDeptStore_Text_Girl:
 	.string "The lady gave me Return!\n"
@@ -172,4 +169,4 @@ GoldenrodDeptStore_Text_Girl:
 
 GoldenrodDeptStore_Text_5FDirectory:
     .string "Customize Your Pokémon\p"
-    .string "5f TM Corner$"
+    .string "5F TM Corner$"

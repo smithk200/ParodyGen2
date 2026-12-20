@@ -300,8 +300,8 @@ GoldenrodCity_GameCorner_Text_Woman:
 
 GoldenrodCity_GameCorner_Text_PokefanM1:
     .string "I just love this new slot machine.\p"
-    .string "It's more of a challenge than the\n"
-    .string "ones in Celadon.$"
+    .string "In Celadon City, Eric Cartman shakes\n"
+    .string "all the machines and hogs all the coins.$"
 
 GoldenrodCity_GameCorner_Text_CooltrainerM:
     .string "Life is a gamble. I'm going to pull\n"

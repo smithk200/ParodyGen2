@@ -171,6 +171,7 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_WATTSON_MAUVILLE
 	setflag FLAG_FRY_ROUTE_29
 	setflag FLAG_SYS_NATIONAL_DEX
+	setflag FLAG_HIDE_FRY_ECRUTEAK
 	special EnableNationalPokedex
 	
 	clearflag FLAG_COMPLETED_AERODACTYL_PUZZLE

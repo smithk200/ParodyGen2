@@ -321,7 +321,7 @@ GoldenrodCity_Text_HikerNight:
 	.string "in there?!$"
 
 GoldenrodCity_Text_Snubbull:
-	.string "Snubbull: Snuuubuuuull!$"
+	.string "Snubbull: Grrrrrr!$"
 
 GoldenrodCity_Text_MrMime:
 	.string "............................$"
@@ -335,7 +335,9 @@ GoldenrodCity_Text_ElmCall:
 
 GoldenrodCity_Text_PokefanM:
 	.string "They built the new Radio Tower\n"
-	.string "to replace the old creaky one.$"
+	.string "after someone crashed a plane into\l"
+	.string "the last one.\p"
+	.string "Those poor souls…$"
 
 GoldenrodCity_Text_Youngster1:
 	.string "I know there's a new Bike Shop,\n"
@@ -367,8 +369,11 @@ GoldenrodCity_Text_CooltrainerF2_GotCard:
 
 GoldenrodCity_Text_Youngster2:
 	.string "E-he-he-he…\p"
-	.string "I got in trouble for playing in\n"
-	.string "the Dept. Store basement.$"
+	.string "I got in trouble for living in\n"
+	.string "the Dept. Store basement for\l"
+	.string "six months!\p"
+	.string "I don't know how security didn't catch\n"
+	.string "me!$"
 
 GoldenrodCity_Text_Lass:
 	.string "That man inside rates your\n"

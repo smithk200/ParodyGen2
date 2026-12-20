@@ -820,7 +820,7 @@ EcruteakCity_Theater_EventScript_Lugia::
 	setflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
 	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
 	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
-	setvar VAR_NEWBARKTOWN_LABSTATE, 9
+	setvar VAR_NEWBARKTOWN_LABSTATE, 10
 	setvar VAR_ECRUTEAK_CITY_THEATER, 7
 	release
 	end
@@ -865,9 +865,42 @@ EcruteakCity_Theater_EventScript_Hooh::
 	setvar VAR_COMPLETED_LUGIA, 3
 	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
 	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
-	setvar VAR_NEWBARKTOWN_LABSTATE, 9
+	setvar VAR_NEWBARKTOWN_LABSTATE, 10
 	setvar VAR_ECRUTEAK_CITY_THEATER, 7
 	release
+	end
+
+EcruteakCity_Theater_EventScript_PeterGriffin::
+	lock
+	faceplayer
+	goto_if_eq VAR_ECRUTEAK_CITY_THEATER, 1, EcruteakCity_Theater_EventScript_PeterGriffin2
+	goto_if_set FLAG_PETER_GRIFFIN_CUTAWAY_GAG, CommonEventScript_End
+	msgbox EcruteakCity_Theater_Text_PeterGriffin, MSGBOX_AUTOCLOSE
+	setflag FLAG_SPAWN_INVISIBLE
+	setflag FLAG_PETER_GRIFFIN_CUTAWAY_GAG
+	setvar VAR_GARBAGEVAR, 1
+	warp MAP_THEATER_PETER_GRIFFIN_CUTAWAY_GAG_SCENE, 10, 4
+	release
+	end
+
+EcruteakCity_Theater_EventScript_PeterGriffin2::
+	msgbox EcruteakCity_Theater_Text_PeterGriffin2, MSGBOX_AUTOCLOSE
+	end
+
+EcruteakCity_Theater_Trigger_SetCutawayPosition_1::
+	setvar VAR_CUTAWAY_POSITION, 1
+	end
+
+EcruteakCity_Theater_Trigger_SetCutawayPosition_2::
+	setvar VAR_CUTAWAY_POSITION, 2
+	end
+
+EcruteakCity_Theater_Trigger_SetCutawayPosition_3::
+	setvar VAR_CUTAWAY_POSITION, 3
+	end
+
+EcruteakCity_Theater_Trigger_SetCutawayPosition_4::
+	setvar VAR_CUTAWAY_POSITION, 4
 	end
 
 EcruteakCity_Theater_Movement_Sister:
@@ -1077,3 +1110,13 @@ EcruteakCity_Theater_Text_KimonoGirlsBeforeBattle:
 	.string "Talk to Zuki in the middle\n"
 	.string "when you are ready.$"
 
+EcruteakCity_Theater_Text_PeterGriffin:
+	.string "Oh my God, we're in a theater!\p"
+	.string "The Kimono Girls are boring as hell.\n"
+	.string "They've gotta be singing, ya know?\p"
+	.string "Like that one time when I performed in\n"
+	.string "that opera.$"
+
+EcruteakCity_Theater_Text_PeterGriffin2:
+	.string "Oh my God, the Kimono Girls\n"
+	.string "are boring as hell!$"

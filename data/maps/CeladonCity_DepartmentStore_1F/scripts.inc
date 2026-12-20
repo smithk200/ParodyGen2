@@ -35,9 +35,9 @@ CeladonDeptStore_Text_1FTeacher:
     .string "I'm afraid I'll get lost.$"
 
 CeladonDeptStore_Text_1FDirectory:
-    .string "1f: Service Counter\p"
-    .string "2f: Trainer'sMarket\p"
-    .string "3f: TM Shop\p"
-    .string "4f: Wiseman Gifts\p"
-    .string "5f: Drug Store\p"
-    .string "6f: Rooftop Square$"
+    .string "1F: Service Counter\p"
+    .string "2F: Trainer'sMarket\p"
+    .string "3F: TM Shop\p"
+    .string "4F: Wiseman Gifts\p"
+    .string "5F: Drug Store\p"
+    .string "6F: Rooftop Square$"

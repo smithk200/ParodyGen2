@@ -27,10 +27,13 @@ CeladonCity_EventScript_Erika::
     end
 
 CeladonCity_Text_Erika:
-    .string "Oh, {PLAYER}.\n"
-	.string "Isn't the fountain lovely today?\p"
-	.string "If you wish for another battle,\n"
-	.string "I'll be at the Fighting Dojo.$"
+    .string "Oh, it's that cheating bastard,\n"
+	.string "huh?\p"
+	.string "Well, I'm gonna head my way to\n"
+	.string "the Saffron Dojo, you fuckhead.\p"
+	.string "It's where all those other “good”\n"
+	.string "trainers are.\p"
+	.string "Hmph.$"
 
 CeladonCity_EventScript_Fatman::
 	msgbox CeladonCity_Text_Fisher, MSGBOX_NPC
@@ -75,16 +78,15 @@ CeladonCity_EventScript_Lass::
 
 CeladonCity_Text_Fisher:
 	.string "This Poliwrath is my partner.\p"
-	.string "I wonder if it'll ever evolve\n"
-	.string "into a frog Pokémon.$"
+	.string "I wonder if it'll ever learn\n"
+	.string "how to fly.$"
 
 CeladonCity_Text_Poliwrath:
 	.string "Poliwrath: Croak!$"
 
 CeladonCity_Text_Teacher1:
 	.string "I lost at the slot machines again…\p"
-	.string "We girls also play the slots now.\p"
-	.string "You should check them out too.$"
+	.string "That means I probably shouldn't gamble.$"
 
 CeladonCity_Text_Gramps1:
 	.string "Grimer have been appearing lately.\p"
@@ -95,12 +97,12 @@ CeladonCity_Text_Gramps1:
 
 CeladonCity_Text_Gramps2:
 	.string "Nihihi! This Gym is great! Only\n"
-	.string "girls are allowed here!$"
+	.string "girls are allowed here!\p"
+	.string "And that weird whatshisname boy, Eric!$"
 
 CeladonCity_Text_Youngster1:
 	.string "Want to know a secret?\p"
-	.string "Celadon Mansion has a hidden back\n"
-	.string "door.$"
+	.string "I have three Staryu and two Ponyta.$"
 
 CeladonCity_Text_Youngster2:
 	.string "They're holding an eating contest\n"
@@ -109,7 +111,7 @@ CeladonCity_Text_Youngster2:
 	.string "me feel bloated…$"
 
 CeladonCity_Text_Teacher2:
-	.string "Celadon Dept.Store has the biggest\n"
+	.string "Celadon Dept. Store has the biggest\n"
 	.string "and best selection of merchandise.\p"
 	.string "If you can't get it there, you\n"
 	.string "can't get it anywhere.\p"
@@ -150,8 +152,8 @@ CeladonCity_Text_Sign:
 
 CeladonGym_Text_Sign:
 	.string "Celadon City Pokémon Gym\n"
-	.string "Leader: Erika\p"
-	.string "The Nature-Loving Princess$"
+	.string "Leader: Eric\p"
+	.string "The Fat Bastard!$"
 
 CeladonCity_Text_DeptStoreSign:
 	.string "Find What You Need at Celadon\n"

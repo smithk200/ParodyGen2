@@ -1,6 +1,10 @@
 EeveeFarm_MapScripts::
 	.byte 0
 
+EeveeFarm_EventScript_FindGigaDrain::
+    finditem ITEM_TM_GIGA_DRAIN
+    end
+
 EeveeFarm_EventScript_Woman1::
 	lock
 	faceplayer

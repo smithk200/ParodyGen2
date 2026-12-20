@@ -320,7 +320,7 @@ Debug_EventScript_Script_3::
 	end
 
 Debug_EventScript_Script_4::
-	cleartrainerflag TRAINER_BILL
+	giveitem ITEM_HM_FLY 
 	release
 	end
 
@@ -878,6 +878,10 @@ Debug_EventScript_FontTest_Text_9::                 @ Special thanks to Nintendo
 	.string "state…?$"
 
 Debug_PrintFontTest::
+	msgbox Debug_EventScript_FontTest_Text_1, MSGBOX_DEFAULT
+	end
+
+Debug_PrintFontTest2::
 	msgbox Debug_EventScript_FontTest_Text_1, MSGBOX_DEFAULT
 	msgbox Debug_EventScript_FontTest_Text_2, MSGBOX_DEFAULT
 	msgbox Debug_EventScript_FontTest_Text_3, MSGBOX_DEFAULT

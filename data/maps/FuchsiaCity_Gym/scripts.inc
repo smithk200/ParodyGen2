@@ -287,13 +287,14 @@ FuchsiaCity_Gym_Text_GymStatue::
     .string "Fuchsia Pokémon Gym\n"
     .string "Leader: Janine\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 FuchsiaCity_Gym_Text_GymStatuePlayerWon::
     .string "Fuchsia Pokémon Gym\n"
     .string "Leader: Janine\p"
     .string "Winning Trainers:\n"
-    .string "Blue, Red, {PLAYER}$"
+    .string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"
 
 FuchsiaCity_Gym_Text_Guide:
 	.string "Yo, Champ in making!\p"

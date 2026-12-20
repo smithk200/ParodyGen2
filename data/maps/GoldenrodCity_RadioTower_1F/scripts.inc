@@ -167,6 +167,8 @@ RadioTower1F_EventScript_ReceptionQuiz9::
 	msgbox RadioTower1F_Text_QuizQuestion9, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, RadioTower1F_EventScript_ReceptionQuiz10
 	msgbox RadioTower1F_Text_HitYouWithARuler, MSGBOX_DEFAULT
+	warp MAP_GOLDENROD_CITY_POKEMON_CENTER, 7, 4
+	waitstate
 	closemessage
 	release
 	end
@@ -351,13 +353,14 @@ RadioTower1F_Text_DeclineQuiz:
     .string "change your mind.$"
 
 RadioTower1F_Text_Lass:
-    .string "Ben is a fabulous Dj.\p"
-    .string "His sweet voice makes me melt!$"
+    .string "Did you know?\p"
+    .string "“DJ” was the prototype name of\n"
+	.string "this game.\p"
+	.string "It stood for “Difficult Johto”!$"
 
 RadioTower1F_Text_Youngster:
-    .string "I love Mary, from Pokémon Talk.\p"
-    .string "I only know what she sounds like,\n"
-    .string "though.$"
+    .string "I hate Mary from Pokémon Talk.\n"
+    .string "She's uper fucking ugly!$"
 
 RadioTower1F_Text_GruntM3Seen:
     .string "We've finally taken over the\n"
@@ -375,11 +378,11 @@ RadioTower1F_Text_GruntM3After:
     .string "warn the others…$"
 
 RadioTower1F_Text_Directory:
-    .string "1f Reception\n"
-    .string "2f Sales\p"
-    .string "3f Personnel\n"
-    .string "4f Production\p"
-    .string "5f Director's Office$"
+    .string "1F Reception\n"
+    .string "2F Sales\p"
+    .string "3F Personnel\n"
+    .string "4F Production\p"
+    .string "5F Director's Office$"
 
 
 GoldenrodCity_RadioTower_1F_EventScript_LotteryClerk::

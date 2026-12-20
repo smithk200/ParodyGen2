@@ -479,6 +479,7 @@ enum
     OBJ_EVENT_GFX_LEADER_ELLA,
     OBJ_EVENT_GFX_MARNIE,
     OBJ_EVENT_GFX_SLOWPOKE_CORRUPT,
+    OBJ_EVENT_GFX_ERIC_CARTMAN,
     NUM_OBJ_EVENT_GFX,
 };
 
@@ -725,6 +726,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_LEADER_ELLA              0x1184
 #define OBJ_EVENT_PAL_TAG_MARNIE                   0x1185
 #define OBJ_EVENT_PAL_TAG_ARCHER                   0x1186
+#define OBJ_EVENT_PAL_TAG_ERIC_CARTMAN             0x1187
 
 // Used as a placeholder follower graphic
 #define OBJ_EVENT_PAL_TAG_SUBSTITUTE              0x7611

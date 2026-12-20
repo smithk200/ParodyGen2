@@ -41,7 +41,7 @@ BlackthornCity_EventScript_Call::
 	waitmessage
 	delay 30
 	setvar VAR_BLACKTHORN_CITY_STATE, 5
-	setvar VAR_NEWBARKTOWN_LABSTATE, 7
+	setvar VAR_NEWBARKTOWN_LABSTATE, 8
 	release
 	end
 
@@ -185,9 +185,9 @@ BlackthornCity_EventScript_SantosCompleted::
 	end
 
 Blackthorn_City_EventScript_Fry::
-	goto_if_eq VAR_STARTER_MON, 0, Blackthorn_City_Fry_Battle_Cyndaquil
-	goto_if_eq VAR_STARTER_MON, 1, Blackthorn_City_Fry_Battle_Totodile
-	goto_if_eq VAR_STARTER_MON, 2, Blackthorn_City_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 0, Blackthorn_City_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 1, Blackthorn_City_Fry_Battle_Cyndaquil
+	goto_if_eq VAR_STARTER_MON, 2, Blackthorn_City_Fry_Battle_Totodile
 	end
 
 Blackthorn_City_Fry_Battle_Cyndaquil::
@@ -387,7 +387,8 @@ Blackthorn_City_Text_PhilipJFry_EndingSpeech:
 	.string "called the Dragon's Den.\p"
 	.string "It's got lots of Dragon-types\n"
 	.string "which are the type of Pokémon\l"
-	.string "that Clair would use.\l"
-	.string "Let me know how that battle goes, okay?\p"
-	.string "Good luck!$"
+	.string "that Clair uses.\p"
+	.string "Maybe I could find a Dragon-type\n"
+	.string "Pokémon for Leela, who knows?\p"
+	.string "The search must go on!$"
 	

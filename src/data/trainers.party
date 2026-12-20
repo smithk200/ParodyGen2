@@ -671,7 +671,7 @@ Pic: Running Triathlete F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Check Bad Move
 
 Spearow
 Level: 17
@@ -1955,7 +1955,7 @@ Pic: Proton
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Koffing
 Level: 14
@@ -2222,6 +2222,10 @@ Bunnelby
 Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Hippopotas
+Level: 16
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 === TRAINER_JOEL ===
 Name: Joel
 Class: Biker
@@ -2252,16 +2256,28 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Semi Smart Trainer
 
-Marill
+Bruxish
 Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Seel
+Barraskewda
 Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Marill
+Veluza
 Level: 30
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Primarina
+Level: 30
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Vanillish
+Level: 30
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Annihilape
+Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MICHAEL ===
@@ -2310,63 +2326,53 @@ Mr Rime
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_ERIKA ===
-Name: Erika
+=== TRAINER_ERIC_CARTMAN ===
+Name: Eric
 Class: Leader
-Pic: Leader Erika
+Pic: Eric Cartman
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Smart Trainer
+Mugshot: Green
 
-Jumpluff @ Focus Band
-Level: 61
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Giga Drain
-- Sleep Powder
-- Encore
-- Leech Seed
+Ferrothorn
+Level: 75
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Roserade
-Level: 60
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Synthesis
-- Grass Whistle
-- Toxic
-- Petal Dance
+Rillaboom
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
-Tangrowth
-Level: 60
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Mega Drain
-- Bind
-- Tickle
-- Block
+Amoonguss
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Venusaur @ Leftovers
-Level: 61
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sunny Day
 - Solar Beam
 - Sludge Bomb
 - Sleep Powder
 
 Victreebel @ Poison Barb
-Level: 62
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Sludge Bomb
-- Giga Drain
-- Swords Dance
-- Sleep Powder
+Level: 78
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poison Jab
+- Leaf Blade
+- Toxic
+- Thief
 
-Bellossom @ Miracle Seed
-Level: 62
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Sunny Day
-- Synthesis
-- Sleep Powder
-- Solar Beam
+Hydrapple @ Miracle Seed
+Level: 79
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 SpA / 252 Spe
+- Giga Drain
+- Fickle Beam
+- Recover
+- Earth Power
 
 === TRAINER_KAYLEE ===
 Name: Kaylee
@@ -2643,19 +2649,27 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Semi Smart Trainer
 
-Jumpluff
+Pansage
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Jumpluff
+Pansage
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Jumpluff
+Pansage
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Jumpluff
+Pansage
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Pansage
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Pansage
 Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -3344,7 +3358,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Koffing
 Level: 12
@@ -3881,7 +3895,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Check Bad Move
 
 Koffing
 Level: 30
@@ -4158,13 +4172,29 @@ Music: Male
 Double Battle: No
 AI: Semi Smart Trainer
 
-Koffing
+Weezing
 Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Raichu
 Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Magnezone
+Level: 28
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Blacephalon
+Level: 28
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Aurorus
+Level: 28
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Tyrantrum
+Level: 28
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ALLAN ===
 Name: Allan
@@ -4176,6 +4206,14 @@ Double Battle: No
 AI: Semi Smart Trainer
 
 Granbull
+Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+Klinklang
+Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+Armarouge
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
@@ -5536,7 +5574,7 @@ AI: Smart Trainer
 Mugshot: Yellow
 
 Linoone @ Silk Scarf
-Level: 21
+Level: 23
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Ability: Quick Feet
@@ -5546,7 +5584,7 @@ Ability: Quick Feet
 - Sand Attack
 
 Vigoroth @ Eviolite
-Level: 23
+Level: 25
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Ability: Vital Spirit
@@ -5556,7 +5594,7 @@ Ability: Vital Spirit
 - Low Kick
 
 Lopunny @ Lopunnite
-Level: 24
+Level: 26
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Ability: Limber
@@ -5566,7 +5604,7 @@ Ability: Limber
 - Draining Kiss
 
 Dubwool @ Leftovers
-Level: 26
+Level: 27
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Ability: Fluffy
@@ -5576,7 +5614,7 @@ Ability: Fluffy
 - Thunder Wave
 
 Slaking @ Flame Orb
-Level: 27
+Level: 29
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 6 HP / 252 Atk / 252 Spe
 Ability: Truant
@@ -5757,7 +5795,7 @@ Gender: Male
 Music: Rocket
 Items: Full Restore / Full Restore
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Check Bad Move
 
 Golbat
 Level: 36
@@ -7152,7 +7190,15 @@ Lucario
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Gardevoir
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 Vaporeon
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Snorlax
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -8028,7 +8074,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Poliwrath
 Level: 36
@@ -8355,7 +8401,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Zubat
 Level: 9
@@ -8372,7 +8418,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Crobat
 Level: 58
@@ -8401,7 +8447,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Vileplume
 Level: 35
@@ -8426,7 +8472,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Arbok
 Level: 35
@@ -8443,7 +8489,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Rattata
 Level: 13
@@ -8460,7 +8506,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 36
@@ -8477,7 +8523,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 39
@@ -8506,7 +8552,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Rattata
 Level: 13
@@ -8536,7 +8582,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Arbok
 Level: 28
@@ -8553,7 +8599,7 @@ Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Arbok
 Level: 36
@@ -8607,7 +8653,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Tauros
 Level: 35
@@ -8624,7 +8670,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Exeggutor
 Level: 35
@@ -8645,7 +8691,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Raticate
 Level: 33
@@ -8666,7 +8712,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Weezing
 Level: 33
@@ -8683,7 +8729,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Aipom
 Level: 34
@@ -8704,7 +8750,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Muk
 Level: 34
@@ -8721,7 +8767,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Aipom
 Level: 34
@@ -8742,7 +8788,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Gligar
 Level: 34
@@ -9102,7 +9148,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Elekid
 Level: 15
@@ -10210,7 +10256,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 27
@@ -10231,7 +10277,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Weezing
 Level: 37
@@ -10271,6 +10317,14 @@ Yanma
 Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Kricketune
+Level: 18
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Blacephalon
+Level: 18
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 Venonat
 Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -10286,7 +10340,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Raticate
 Level: 26
@@ -10307,7 +10361,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Venomoth
 Level: 31
@@ -10320,7 +10374,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Drowzee
 Level: 26
@@ -10354,7 +10408,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 36
@@ -10371,7 +10425,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Weezing
 Level: 35
@@ -10392,7 +10446,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Kangaskhan
 Level: 28
@@ -10703,6 +10757,10 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Magneton
+Level: 14
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Flaaffy
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -11382,7 +11440,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Jynx
 Level: 28
@@ -12584,11 +12642,27 @@ Music: Hg Girl 1
 Double Battle: Yes
 AI: Semi Smart Trainer
 
-Victreebel
+Lilligant
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Vileplume
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Shiinotic
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Arboliva
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Brambleghast
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Leafeon
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -13071,6 +13145,14 @@ Stantler
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Corviknight
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Stakataka
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 === TRAINER_BETH ===
 Name: Beth
 Class: Cooltrainer
@@ -13405,26 +13487,28 @@ Items: Potion / Potion
 AI: Smart Trainer
 Mugshot: Blue
 
-Applin @ Sitrus Berry
-Level: 10
+Vanillite @ Never Melt Ice
+Level: 11
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Astonish
-- Withdraw
-- Pounce
-- None
-
-Vanillite @ Choice Scarf
-Level: 12
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Icy Wind
+- Frost Breath
 - Tackle
 - Harden
 - Endure
 
+Dipplin @ Eviolite
+Level: 12
+Ability: Ripen
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 252 SpA / 6 Def
+- Grass Knot
+- Withdraw
+- Pounce
+- Dragon Breath
+
 Munchlax @ Eviolite
 Level: 13
+Ability: Thick Fat
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 252 Atk / 6 Def
 Dynamax Level: 5
@@ -13645,7 +13729,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 29
@@ -13696,7 +13780,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Basic Trainer
 
 Golbat
 Level: 36
@@ -13778,6 +13862,14 @@ Ivysaur
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Grovyle
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Thwackey
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 Floragato
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
@@ -13795,7 +13887,15 @@ Prinplup
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Marshtomp
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 Wartortle
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Drizzile
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -13804,7 +13904,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRANSON ===
-Name: Ben
+Name: Branson
 Class: Super Nerd
 Pic: Super Nerd
 Gender: Male
@@ -13816,7 +13916,15 @@ Monferno
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
+Combusken
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 Charmeleon
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Raboot
 Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -14113,15 +14221,23 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Semi Smart Trainer
 
-Parasect
+Kenny (Parasect) (M)
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Exeggutor
+Kenny (Gogoat) (M)
 Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Sunflora
+Kenny (Whimsicott) (M)
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Kenny (Tsareena) (M)
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Kenny (Amoonguss) (M)
 Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
@@ -14132,7 +14248,7 @@ Pic: Beauty
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
-AI: Semi Smart Trainer
+AI: Check Bad Move
 
 Sentret
 Level: 15
@@ -14147,13 +14263,30 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Semi Smart Trainer
 
-Grimer
-Level: 15
+Ivysaur
+Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Cubone
-Level: 15
+Charmeleon
+Level: 10
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Wartortle
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Thwackey
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Drizzile
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Raboot
+Level: 10
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
 
 /*
 With Philip J. Fry, he uses the starter that is weak to the player's starter.
@@ -15498,80 +15631,88 @@ Ralts
 Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BRENDAN_LILYCOVE_MUDKIP ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
+=== TRAINER_EVAN ===
+Name: Evan
+Class: Firebreather
+Pic: Firebreather
 Gender: Male
-Music: Male
+Music: Hg Boy 2
 Double Battle: No
 AI: Semi Smart Trainer
 
-Tropius
+Magmortar @ Sitrus Berry
 Level: 31
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Slugma
+Torkoal
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Pelipper
+Ceruledge @ Charcoal
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Grovyle
+Carkol
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-=== TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
+=== TRAINER_HARLAN ===
+Name: Harlan
+Class: School Kid
+Pic: School Kid M
 Gender: Male
-Music: Male
+Music: Hg Boy 2
 Double Battle: No
 AI: Semi Smart Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Geodude
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Riolu @ Expert Belt
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Starly
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Marshtomp
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Tadbulb
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_BRENDAN_LILYCOVE_TREECKO ===
-Name: Brendan
-Class: Rival
-Pic: Brendan
-Gender: Male
-Music: Male
+Taillow
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_SALLY_2 ===
+Name: Sally
+Class: Lass
+Pic: Lass FRLG
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Semi Smart Trainer
 
-Tropius
+Mr Mime @ Twisted Spoon
 Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 Combusken
 Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Pelipper
+Level: 32
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Ludicolo
+Level: 32
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Combusken
+Level: 34
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_BRENDAN_PLACEHOLDER ===
 Name: Brendan
@@ -16889,7 +17030,7 @@ AI: Smart Trainer
 Mugshot: Black
 
 Brian (Lucario) (M) @ Wise Glasses
-Level: 34
+Level: 29
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
 - Aura Sphere
@@ -16902,7 +17043,7 @@ Level: 1
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 Lois (Whiscash) (F) @ Rindo Berry
-Level: 30
+Level: 26
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
 - Aqua Tail
@@ -16911,7 +17052,7 @@ EVs: 4 HP / 252 Atk / 252 Spe
 - Icy Wind
 
 Chris (Cetitan) (M) @ Never Melt Ice
-Level: 31
+Level: 27
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Avalanche
 - Flail
@@ -16919,7 +17060,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Shard
 
 Stewie (Bellibolt) (M) @ Magnet
-Level: 32
+Level: 28
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 SpA / 252 Spe
 - Discharge
@@ -16928,7 +17069,7 @@ EVs: 4 HP / 252 SpA / 252 Spe
 - Thunder Wave
 
 Peter 2 (Snorlax) (M) @ Muscle Band
-Level: 34
+Level: 30
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 252 Spe
 - Body Slam
@@ -17263,22 +17404,51 @@ Music: Swimmer
 Double Battle: No
 AI: Semi Smart Trainer
 
-Staryu
-Level: 35
+f (Starmie) @ Mystic Water
+Level: 67
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_KATELYN_2 ===
-Name: Katelyn
-Class: Triathlete
-Pic: Swimming Triathlete F
+sushi (Tatsugiri)
+Level: 67
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+starfish (Starmie) @ Life Orb
+Level: 67
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+bow (Milotic)
+Level: 67
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_JANEY ===
+Name: Janey
+Class: Cooltrainer
+Pic: Ace Trainer Snow F
 Gender: Female
-Music: Swimmer
+Music: Female
 Double Battle: No
 AI: Semi Smart Trainer
 
-Staryu
-Level: 39
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Jynx
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Seel
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Snover
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Spheal
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
+Crabrawler
+Level: 21
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+
 
 === TRAINER_JOSH_2 ===
 Name: Josh
@@ -17473,11 +17643,11 @@ Gigalith @ Muscle Band
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Excadrill
+Steve (Excadrill)
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Darmanitan
+Darmanitan @ Charcoal
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -18550,30 +18720,34 @@ Camerupt
 Level: 25
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-=== TRAINER_MAY_LILYCOVE_MUDKIP ===
-Name: May
-Class: Rival
-Pic: May
+=== TRAINER_DEXTER ===
+Name: Dexter
+Class: Scientist
+Pic: Super Nerd
 Gender: Female
 Music: Female
 Double Battle: No
 AI: Semi Smart Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Magnemite
+Level: 20
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxio @ Zap Plate
+Level: 20
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Togedemaru @ Air Balloon
+Level: 20
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
-Grovyle
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Pawmo
+Level: 20
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+
+Heliolisk
+Level: 20
+IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
 
 === TRAINER_MAY_LILYCOVE_TORCHIC ===
 Name: May
@@ -18600,30 +18774,38 @@ Marshtomp
 Level: 34
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
-=== TRAINER_MAY_LILYCOVE_TREECKO ===
-Name: May
-Class: Rival
-Pic: May
-Gender: Female
-Music: Female
+=== TRAINER_PERCIVAL ===
+Name: Percival
+Class: Super Nerd
+Pic: Super Nerd
+Gender: Male
+Music: Male
 Double Battle: No
 AI: Semi Smart Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Wattrel
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Voltorb
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Magnemite
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Combusken
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Boltund
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Pachirisu
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Pawmot
+Level: 26
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_PLACEHOLDER ===
 Name: May
@@ -19860,8 +20042,16 @@ Music: Female
 Double Battle: No
 AI: Semi Smart Trainer
 
-Oddish
-Level: 16
+Vileplume
+Level: 80
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Bellossom
+Level: 80
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Gogoat
+Level: 80
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SANS_4 ===
@@ -20942,19 +21132,27 @@ Items: Full Restore
 Double Battle: No
 AI: Semi Smart Trainer
 
-Dodrio
+Veluza
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Kadabra
+Vanilluxe
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Electrode
+Victreebel
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Shiftry
+Vaporeon
+Level: 42
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Venusaur
+Level: 42
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Victini
 Level: 42
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
@@ -21239,55 +21437,34 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Psychic
 - Future Sight
 
-=== TRAINER_WALLY_VR_4 ===
-Name: Wally
-Class: Pkmn Trainer 1
-Pic: Wally
-Gender: Male
-Music: Male
-Items: Full Restore / Full Restore
+=== TRAINER_CARMILLA ===
+Name: Carmilla
+Class: Expert
+Pic: Expert F
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Semi Smart Trainer
 
-Altaria
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
-- Dragon Dance
+Jigglypuff
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Delcatty
-Level: 52
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+Wigglytuff
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Roselia
-Level: 53
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+Jynx
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Magneton
-Level: 50
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
-- Thunderbolt
-- Tri Attack
-- Screech
+Tinkatuff
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-Gardevoir
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+Slurpuff
+Level: 20
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUNG_2 ===
 Name: Lung

@@ -62,9 +62,9 @@ Route34_EventScript_Wendy::
 	end
 
 Route34_EventScript_Fry::
-	goto_if_eq VAR_STARTER_MON, 2, Route34_Fry_Battle_Cyndaquil
-	goto_if_eq VAR_STARTER_MON, 0, Route34_Fry_Battle_Totodile
-	goto_if_eq VAR_STARTER_MON, 1, Route34_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 0, Route34_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 1, Route34_Fry_Battle_Cyndaquil
+	goto_if_eq VAR_STARTER_MON, 2, Route34_Fry_Battle_Totodile
 	end
 
 Route34_Fry_Battle_Cyndaquil::
@@ -86,10 +86,10 @@ Route34_Fry_Battle_Chikorita::
 	goto Route34_PhilipJFryGiveTM
 
 Route34_PhilipJFryGiveTM::
-	checkitem ITEM_HM_FLY
+	checkitem ITEM_TM62
 	goto_if_eq VAR_RESULT, TRUE, Route34_PhilipJFry_EndingSpeech
-	giveitem ITEM_HM_FLY
-	msgbox Route34_Text_PhilipJFry_ExplainFly, MSGBOX_DEFAULT
+	giveitem ITEM_TM62
+	msgbox Route34_Text_PhilipJFry_ExplainThunderPunch, MSGBOX_DEFAULT
 	closemessage
 	goto Route34_PhilipJFry_EndingSpeech
 
@@ -321,10 +321,10 @@ Route34_Text_PhilipJFryDefeat:
 	.string "I need to train my Pokémon\n"
 	.string "up some more!$"
 	
-Route34_Text_PhilipJFry_ExplainFly:
-	.string "This HM is Fly.\p"
-	.string "It will take you to any\n"
-	.string "town you already visited!\p"
+Route34_Text_PhilipJFry_ExplainThunderPunch:
+	.string "This TM is Thunder Punch.\p"
+	.string "It punches the opponent\n"
+	.string "shockingly hard!\p"
 	.string "Hope it comes in handy!$"
 	
 Route34_Text_PhilipJFry_EndingSpeech:

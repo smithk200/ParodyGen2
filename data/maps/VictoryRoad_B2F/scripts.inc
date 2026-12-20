@@ -76,8 +76,9 @@ VictoryRoad_B2F_Text_JulieDefeat:
 	.string "You're better than me!$"
 
 VictoryRoad_B2F_Text_JuliePostBattle:
-	.string "Gaze on your collected Badges and\n"
-	.string "remember the Trainers you've faced.$"
+	.string "Well, maybe it is I who\n"
+	.string "need to train harder.\p"
+	.string "My Sentret sucks.$"
 
 VictoryRoad_B2F_Text_FelixIntro:
 	.string "I've come this far, but the tension's\n"

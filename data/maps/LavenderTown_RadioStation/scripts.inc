@@ -115,9 +115,9 @@ LavenderTown_RadioStation_Text_SuperNerd2_GotExpnCard:
 	.string "off the air!$"
 
 LavenderTown_RadioStation_Text_Directory:
-	.string "1f Reception 2f Sales\p"
-	.string "3f Personnel 4f Production\p"
-	.string "5f Director'sOffice$"
+	.string "1F Reception 2f Sales\p"
+	.string "3F Personnel 4f Production\p"
+	.string "5F Director'sOffice$"
 
 LavenderTown_RadioStation_Text_PokeFluteSign:
 	.string "Perk Up Pokémon with Mellow\n"

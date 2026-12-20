@@ -58,13 +58,14 @@ SeafoamIslands_Gym_Text_GymStatue::
     .string "Cinnabar Pokémon Gym\n"
     .string "Leader: Blaine\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 SeafoamIslands_Gym_Text_GymStatuePlayerWon::
     .string "Cinnabar Pokémon Gym\n"
     .string "Leader: Blaine\p"
     .string "Winning Trainers:\n"
-	.string "Blue, Red, {PLAYER}$"
+	.string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"
 
 SeafoamIslands_Gym_Text_TM:
 	.string "Take this too. This TM contains\n"

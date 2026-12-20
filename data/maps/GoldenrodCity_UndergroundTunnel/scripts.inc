@@ -345,8 +345,6 @@ GoldenrodUnderground_Text_YoungerBrotherOnePerDay:
     .string "I can do only one haircut a day.\p"
     .string "Sorry, but I'm all done for today.$"
 
-
-
 GoldenrodUnderground_Text_OlderBrotherOffer:
     .string "Welcome!\p"
     .string "I run the Pokémon Salon!\p"
@@ -419,12 +417,13 @@ GoldenrodUnderground_Text_PokemaniacDonaldSeen:
     .string "Let me see them!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldBeaten:
-    .string "Gaah! I lost! That makes me mad!$"
+    .string "Gaah! You must be nuts!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle:
 	.string "When I was walking near the Bike\n"
-	.string "Shop last night, I felt like I was\l"
-	.string "being watched from the rooftops...$"
+	.string "Shop last night, I got mugged by some\l"
+	.string "dude…\p"
+	.string "And he took almost everything!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattleOld:
     .string "Are you making a Pokédex? Here's a\n"

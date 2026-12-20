@@ -73,14 +73,17 @@ Mart_PeterGriffin_CutawayGagScene_EventScript_CutawayGagScene::
 
 Mart_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToAzalea1::
 	warp MAP_AZALEA_TOWN_MART, 9, 5
+	waitstate
 	end
 
 Mart_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToAzalea2::
 	warp MAP_AZALEA_TOWN_MART, 11, 5
+	waitstate
 	end
 	
 Mart_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToAzalea3::
 	warp MAP_AZALEA_TOWN_MART, 10, 6
+	waitstate
 	end
 
 Mart_PeterGriffin_CutawayGagScene_Movement_Peter_1:

@@ -59,7 +59,11 @@
     F(CRUNCH) \
     F(BULLDOZE) \
     F(GRASS_KNOT) \
-    F(AVALANCHE)
+    F(AVALANCHE) \
+    F(DRAINING_KISS) \
+    F(ICE_PUNCH) \
+    F(FIRE_PUNCH) \
+    F(THUNDER_PUNCH) \
 
 #define FOREACH_HM(F) \
     F(CUT) \

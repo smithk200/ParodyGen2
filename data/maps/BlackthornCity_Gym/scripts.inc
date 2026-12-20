@@ -442,7 +442,7 @@ BlackthornGym_EventScript_Statue2::
 BlackthornGym_Text_GymStatue:
 	.string "Blackthorn City Pokémon Gym\p"
 	.string "Clair's Certified Trainers:\n"
-	.string "{RIVAL}$"
+	.string "{RIVAL}, Fry$"
 
 BlackthornGym_Text_GymStatueCertified:
 	.string "Blackthorn City Pokémon Gym\p"

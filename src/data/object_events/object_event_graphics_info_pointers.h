@@ -451,6 +451,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Nate;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LeaderElla;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Marnie;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SlowpokeCorrupt;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_EricCartman;
 
 // Begin Pokémon event objects
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PokeBall;
@@ -921,6 +922,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LEADER_ELLA]=                  &gObjectEventGraphicsInfo_LeaderElla,
     [OBJ_EVENT_GFX_MARNIE]=                  &gObjectEventGraphicsInfo_Marnie,
     [OBJ_EVENT_GFX_SLOWPOKE_CORRUPT]=                  &gObjectEventGraphicsInfo_SlowpokeCorrupt,
+    [OBJ_EVENT_GFX_ERIC_CARTMAN]=                  &gObjectEventGraphicsInfo_EricCartman,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

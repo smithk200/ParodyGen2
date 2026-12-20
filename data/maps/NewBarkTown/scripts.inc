@@ -22,7 +22,7 @@ NewBarkTown_EventScript_ElmCallAfterLeague::
 	waitmessage
 	delay 30
 	setvar VAR_NEWBARK_TOWN_STATE, 7
-	setvar VAR_NEWBARKTOWN_LABSTATE, 10
+	setvar VAR_NEWBARKTOWN_LABSTATE, 11
 	release
 	end
 
@@ -401,8 +401,7 @@ NewBarkTown_Text_VsSeekerMan:
 	.string "Before you go, take this!$"
 
 NewBarkTown_Text_VsSeekerMan2:
-	.string "The Vs. Seeker allows you to\n"
-	.string "battle trainers you have already\l"
-	.string "battled before.\p"
-	.string "You can use it to help train your\n"
-	.string "Pokémon to the elite level!$"
+	.string "Here's a free VS. Seeker!\n"
+	.string "For absolutely free!\p"
+	.string "Now I can leave! I'M FREE!\n"
+	.string "Du-du-du-du-du!$"

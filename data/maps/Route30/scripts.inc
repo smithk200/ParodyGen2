@@ -9,7 +9,6 @@ Route30_MapScripts::
 
 Route30_OnTransition: 
 	callnative SetTimeBasedEncounters
-	@clearflag FLAG_FRY_ROUTE_29
 	end
 
 Route30_OnFrame::

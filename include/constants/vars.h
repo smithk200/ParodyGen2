@@ -52,7 +52,7 @@
 #define VAR_RECYCLE_GOODS                                0x4020
 #define VAR_REPEL_STEP_COUNT                             0x4021
 #define VAR_ICE_STEP_COUNT                               0x4022
-#define VAR_STARTER_MON                                  0x4023 // 0=Treecko, 1=Torchic, 2=Mudkip
+#define VAR_STARTER_MON                                  0x4023 // 0=Chikorita, 1=Cyndaquil, 2=Totodile
 #define VAR_MIRAGE_RND_H                                 0x4024
 #define VAR_MIRAGE_RND_L                                 0x4025
 #define VAR_SECRET_BASE_MAP                              0x4026
@@ -101,7 +101,7 @@
 #define VAR_LOTAD_SIZE_RECORD                            0x404F
 #define VAR_NEWBARK_TOWN_STATE                           0x4050 //Hns Vars start here. 0 = havent set clock, 1 = convo with mom, 2 = talk to elm, 3 = go to mr pokemon, 4 = go to mom again, 5 = done. 6 = First time beating league, 7 = done.
 #define VAR_STARTER_SPECIES                              0x4051 //152 = CHIKO, 155 = CYNDA, 158 = TOTOD
-#define VAR_NEWBARKTOWN_LABSTATE                         0x4052 // 0 = talk to elm first time, 1 = choose starter, 2 = chosen starter, 3=received potion 4 = police! 5 = receive balls, 6 = get masterball, 7 = gotokimono, 8 = goto league, 9 = get SS ticket, 10 = done
+#define VAR_NEWBARKTOWN_LABSTATE                         0x4052 // 0 = talk to elm first time, 1 = choose starter, 2 = chosen starter, 3=received potion 4 = police! 5 = receive balls, 7 = hide last starter mon for Fy, 8 = get masterball, 9 = gotokimono, 10 = goto league, 12 = get SS ticket, 12 = done
 #define VAR_CHERRYGROVE_CITY_STATE                       0x4053 //0 = guidegent, 1= goto mrpokemon, 2= phonecall, 3=silver, 4=done
 #define VAR_PALLETTOWN_LABSTATE                          0x4054 // 0 = goto lab, 1 = been to lab
 #define VAR_COMPLETED_LUGIA                              0x4055 // 0, 1 = Not Primed.  2 = fight lugia, 3 = done. 4 = non-story lugia encounter active.

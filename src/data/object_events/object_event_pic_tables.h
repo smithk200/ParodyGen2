@@ -3781,3 +3781,15 @@ static const struct SpriteFrameImage sPicTable_SlowpokeCorrupt[] = {
     overworld_frame(gObjectEventPic_SlowpokeCorrupt, 4, 4, 4),
     overworld_frame(gObjectEventPic_SlowpokeCorrupt, 4, 4, 5),
 };
+
+static const struct SpriteFrameImage sPicTable_EricCartman[] = {
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 0),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 1),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 2),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 3),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 4),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 5),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 6),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 7),
+    overworld_frame(gObjectEventPic_EricCartman, 2, 4, 8),
+};

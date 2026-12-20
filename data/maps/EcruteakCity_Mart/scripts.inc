@@ -27,4 +27,5 @@ EcruteakMart_Text_SuperNerd:
 EcruteakMart_Text_Granny:
 	.string "If you use Revive, a Pokémon that's\n"
 	.string "fainted will come back from\l"
-	.string "the dead.$"
+	.string "the dead.\p"
+	.string "You can't use it in battle, though.$"

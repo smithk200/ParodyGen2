@@ -75,7 +75,9 @@ GoldenrodDeptStore7_EventScript_Bugcatcher::
 GoldenrodDeptStore_Text_RoofPokefanF:
     .string "Whew, I'm tired.\p"
     .string "I sometimes come up to the rooftop\n"
-    .string "to take a break from shopping.$"
+    .string "to take a break from shopping.\p"
+	.string "A nice, ice-cold can of Coca-Cola\n"
+	.string "really hits the spot.$"
 
 GoldenrodDeptStore_Text_RoofFisher:
     .string "Pardon? Who says an adult can't get\n"
@@ -88,23 +90,25 @@ GoldenrodDeptStore_Text_RoofTwin:
     .string "so often.$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdOhWow:
-    .string "Oh, wow!$"
+    .string "Oh, wow!\n"
+	.string "A blade of grass!$"
 
 GoldenrodDeptStore_Text_RoofSuperNerdQuitBotheringMe:
-    .string "Will you quit bothering me?$"
+    .string "Will you quit bothering me, moron?$"
 
 GoldenrodDeptStore_Text_RoofPokefanM:
     .string "There's something I really want,\n"
     .string "but I don't have the necessary cash…\p"
-    .string "Maybe I'll sell off the Berries I've\n"
+    .string "Maybe I'll sell off the cocaine I've\n"
     .string "collected…$"
 
 GoldenrodDeptStore_Text_RoofTeacher:
-    .string "Oh, everything is so cheap!\p"
-    .string "I bought so much, my Pack's crammed!$"
+    .string "Oh, everything is so expensive!\p"
+    .string "They don't pay me enough as a teacher!$"
 
 GoldenrodDeptStore_Text_RoofBugCatcher:
     .string "My Pokémon always get paralyzed or\n"
     .string "poisoned when the chips are down…\p"
-    .string "So I came to buy some Full Heal.\p"
-    .string "I wonder if there's any left?$"
+    .string "So I came to buy chips.\p"
+    .string "Lay's Potato Chips, to be exact.\p"
+	.string "Man, my Pokémon love those.$"

@@ -11,7 +11,7 @@ u32 GetCurrentLevelCap(void)
     {
         {FLAG_BADGE01_GET, 13},
         {FLAG_BADGE02_GET, 22},
-        {FLAG_BADGE03_GET, 27},
+        {FLAG_BADGE03_GET, 29},
         {FLAG_BADGE04_GET, 38},
         {FLAG_RECEIVED_BADGE_5, 44},
         {FLAG_RECEIVED_BADGE_6, 48},
@@ -23,7 +23,7 @@ u32 GetCurrentLevelCap(void)
     {
         {FLAG_BADGE01_GET, 13},
         {FLAG_BADGE02_GET, 22},
-        {FLAG_BADGE03_GET, 27},
+        {FLAG_BADGE03_GET, 29},
         {FLAG_BADGE04_GET, 38},
         {FLAG_RECEIVED_BADGE_5, 44},
         {FLAG_RECEIVED_BADGE_6, 48},

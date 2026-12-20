@@ -116,17 +116,34 @@ GoldenrodDeptStore6_EventScript_Sign::
 	release
 	end
 
+GoldenrodCity_EventScript_Tranquill::
+	lock
+	faceplayer
+	playmoncry SPECIES_TRANQUILL, CRY_MODE_NORMAL
+	msgbox GoldenrodDeptStore_Text_6FTranquill, MSGBOX_DEFAULT
+	waitmoncry
+	closemessage
+	release
+	end
+
 GoldenrodDeptStore_Text_6FLass:
-    .string "Do you listen to Lucky Channel?\p"
-    .string "If you want to win, trade Pokémon\n"
-    .string "with as many people as possible to\l"
-    .string "get different Id numbers.$"
+    .string "Do you listen to Brian Griffin?\p"
+    .string "He's way too intellectual for me.\n"
+    .string "Plus, his radio program is kinda\l"
+    .string "unoriginal, you know what I mean?$"
 
 GoldenrodDeptStore_Text_6FSuperNerd:
-    .string "If you're tired, try the vending\n"
-    .string "machine's drinks.\p"
-    .string "Your Pokémon will love them too.$"
+    .string "Did you know?\p"
+	.string "This is Tranquill Square.\n"
+	.string "Tranquill love to make their home\l"
+	.string "here.\p"
+	.string "It can get Big Pecks or Super Luck\n"
+	.string "as regular abilities, and Rivalry\l"
+	.string "as a Hidden Ability!$"
 
 GoldenrodDeptStore_Text_6FDirectory:
     .string "Take a Break from Shopping!\p"
-    .string "6f Tranquil Square$"
+    .string "6F Tranquill Square$"
+
+GoldenrodDeptStore_Text_6FTranquill:
+	.string "Tranquill: Oh, tweet-tweet!$"

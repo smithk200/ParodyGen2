@@ -42,8 +42,8 @@ GoldenrodCity_PokemonCenter_EventScript_Lass::
 
 GoldenrodCity_PokemonCenter_GrannyText:
     .string "I just love living in the big city!\n"
-    .string "I moved here when I was a young\l"
-    .string "trainer, like you!$"
+    .string "Though I don't like it when\l"
+    .string "I get robbed or mugged…$"
 
 GoldenrodCity_PokemonCenter_GameboyKidText1:
     .string "This is a special Pokémon Center.\n"
@@ -57,15 +57,16 @@ GoldenrodCity_PokemonCenter_GameboyKidText2:
 GoldenrodCity_PokemonCenter_LassText:
     .string "A higher level Pokémon doesn't\n"
     .string "always win.\p"
-    .string "After all, it may have a type\n"
-    .string "disadvantage.\p"
-    .string "I don't think there is a single\n"
-    .string "Pokémon that is the toughest.$"
+    .string "Depending on how many levels you are\n"
+    .string "ahead of the other guy, I suppose.\p"
+    .string "Or you can pull a move out of\n"
+    .string "thin air like Endeavor.\p"
+    .string "The Pokémon world sure has surprises!$"
 
 GoldenrodPokeCenter_LinkReceptionistPleaseAcceptGSBallText:
     .string "{PLAYER}, isn't it?\p"
     .string "Congratulations!\p"
-    .string "As a special deal, a Gs Ball has\n"
+    .string "As a special deal, a GS Ball has\n"
     .string "been sent just for you!\p"
     .string "Please accept it!$"
 

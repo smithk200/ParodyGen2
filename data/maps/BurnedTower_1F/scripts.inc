@@ -1,4 +1,3 @@
-.set LOCALID_BURNED_TOWER_SILVER, 3
 .set LOCALID_BURNED_TOWER_EUSINE, 1
 
 BurnedTower_1F_MapScripts::
@@ -196,22 +195,22 @@ BurnedTower_1F_EventScript_Richardo::
 
 BurnedTower_Text_NardSeen:
 	.string "Don't worry!\p"
-	.string "We fire-breathers know the true\n"
-	.string "power of fire better than anyone!$"
+	.string "We fire-breathers blow fire in your\n"
+	.string "face and don't stop to apologize!$"
 BurnedTower_Text_NardBeaten:
-	.string "Thanks for such a heated battle!$"
+	.string "FWOOOOOOOOOOOOOOO$"
 BurnedTower_Text_NardAfter:
 	.string "The reason this tower's burned is\n"
 	.string "that it was hit by lightning.\p"
 	.string "The fire I'm breathing is tiny\n"
-	.string "in comparison...$"
+	.string "in comparison...\p"
+	.string "Like my wiener.$"
 
 BurnedTower_Text_RichardoSeen:
 	.string "I'm practicing my stealing in the\n"
-	.string "Burned Tower! Don't try this at\p"
-	.string "home!$"
+	.string "Burned Tower!\p"
+	.string "But what the fuck is there to steal?$"
 BurnedTower_Text_RichardoBeaten:
 	.string "Pfffffffffffffff.$"
 BurnedTower_Text_RichardoAfter:
-	.string "Maybe a life of crime isn't for\n"
-	.string "me...$"
+	.string "Maybe I'll commit wire fraud instead!$"

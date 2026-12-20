@@ -55,6 +55,24 @@ static bool32 ShouldRunTrainerSlideLastHalfHP(u32 lastId, enum BattlerId battler
 static bool32 ShouldRunTrainerSlideLastLowHp(u32 lastId, enum BattlerId battler);
 static void SetTrainerSlideParameters(enum BattlerId battler, u32* lastId, u32* trainerId, u32* retValue);
 static bool32 IsSlideInitalizedOrPlayed(enum BattlerId battler, enum TrainerSlideType slideId);
+/*
+Current switch in types are:
+    TRAINER_SLIDE_NONE
+    TRAINER_SLIDE_BEFORE_FIRST_TURN
+    TRAINER_SLIDE_PLAYER_LANDS_FIRST_CRITICAL_HIT
+    TRAINER_SLIDE_ENEMY_LANDS_FIRST_CRITICAL_HIT
+    TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT
+    TRAINER_SLIDE_PLAYER_LANDS_FIRST_STAB_MOVE
+    TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN
+    TRAINER_SLIDE_ENEMY_MON_UNAFFECTED
+    TRAINER_SLIDE_LAST_SWITCHIN
+    TRAINER_SLIDE_LAST_HALF_HP
+    TRAINER_SLIDE_LAST_LOW_HP
+    TRAINER_SLIDE_MEGA_EVOLUTION
+    TRAINER_SLIDE_Z_MOVE
+    TRAINER_SLIDE_DYNAMAX
+    TRAINER_SLIDE_TERA
+*/
 
 // Partner trainers must be added as TRAINER_PARTNER(PARTNER_XXXX)
 static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_COUNT)][TRAINER_SLIDE_COUNT] =
@@ -126,6 +144,11 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
         [TRAINER_NATE_1] =
         {
             [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("Aurora borealis…{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_ERIC_CARTMAN] =
+        {
+            [TRAINER_SLIDE_ENEMY_MON_UNAFFECTED] = COMPOUND_STRING("I swear to God, that did NOTHING?\nHow the FUCK are you doing this?{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("ARE YOU FUCKING CHEATING RIGHT NOW!!!!{PAUSE_UNTIL_PRESS}"),
         }
     },
 };

@@ -42,7 +42,9 @@ CianwoodGym_Gym_EventScript_MachineWantToWarp::
 	end
 
 CianwoodGym_Text_GymStatue:
-	.string "Cianwood City Pokémon Gym$"
+	.string "Cianwood City Pokémon Gym\p"
+	.string "Bea's Certified Trainers:\n"
+	.string "{RIVAL}, Fry$"
 
 CianwoodGym_Text_GymStatueCertified:
 	.string "Cianwood City Pokémon Gym\p"

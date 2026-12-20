@@ -28,6 +28,7 @@
       "flag": "FLAG_HIDE_BURNED_TOWER_NPCS"
     },
     {
+      "local_id": "LOCALID_BURNED_TOWER_SILVER",
       "graphics_id": "OBJ_EVENT_GFX_SILVER",
       "x": 18,
       "y": 12,

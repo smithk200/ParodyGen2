@@ -179,7 +179,7 @@ SaffronCity_FightingDojoVIP_EventScript_Erika::
 	msgbox SaffronCity_FightingDojoVIP_Text_Erika_Rematch, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, SaffronCity_FightingDojoVIP_EventScript_Declined
 	closemessage
-	trainerbattle_no_intro TRAINER_ERIKA, SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat
+	trainerbattle_no_intro TRAINER_ERIC_CARTMAN, SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	givebp 10
@@ -1944,7 +1944,7 @@ SaffronCity_FightingDojoVIP_Text_Surge_RematchDefeat:
 	.string "as strong!$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_Rematch:
-	.string "Erika: Oh, hello.\p"
+	.string "Eric: Oh, you fat sack of crap.\p"
 	.string "What a surprise, Champion!\p"
 	.string "It's so lovely to see you again.\p"
 	.string "Your journey must have been so\n"
@@ -1953,7 +1953,7 @@ SaffronCity_FightingDojoVIP_Text_Erika_Rematch:
 	.string "Want to have a rematch with me?$"
 
 SaffronCity_FightingDojoVIP_Text_Erika_RematchDefeat:
-	.string "Erika: Losing still leaves a\n"
+	.string "Eric: Losing still leaves a\n"
 	.string "bitter aftertaste…\p"
 	.string "But knowing that there are strong\n"
 	.string "trainers spurs me to do better…$"

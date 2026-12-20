@@ -19,12 +19,14 @@ GoldenrodCity_House2_EventScript_Woman::
 
 GoldenrodPPSpeechHouse_Text_Man:
     .string "Once while I was battling, my\n"
-    .string "Pokémon couldn't make any moves.\p"
-    .string "The Power Points, or PP, of its\n"
-    .string "moves were all gone.\p"
-	.string "So instead, it struggled!\p"
-	.string "You don't want your Pokémon to\n"
-	.string "struggle, do you?$"
+    .string "Pokémon had to go to the bathroom.\p"
+	.string "We had to pause the whole damn battle\n"
+	.string "because of it.\p"
+	.string "After my Pokémon was done using the\n"
+	.string "bathroom, my opponent declared victory\l"
+	.string "and I had to pay them ¥400 in prize money…\p"
+	.string "I lost to some six year old!\p"
+	.string "That's really not fair!$"
 
 GoldenrodPPSpeechHouse_Text_Lass:
     .string "Did you know?\p"

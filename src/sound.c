@@ -1,5 +1,6 @@
 #include "global.h"
 #include "gba/m4a_internal.h"
+#include "event_data.h"
 #include "sound.h"
 #include "battle.h"
 #include "m4a.h"

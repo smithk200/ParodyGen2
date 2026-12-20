@@ -33,9 +33,9 @@ PokemonLeague_BeforeChampion_EventScript_EnterRoom::
 PokemonLeague_BeforeChampion_EventScript_PhilipJFryIntro:
 	@goto_if_set FLAG_DEFEATED_FRY_ECRUTEAK, PokemonLeague_Fry_PhilipJFryExit
 	msgbox PokemonLeague_BeforeChampion_TextPhilipJFryIntro, MSGBOX_DEFAULT
-	goto_if_eq VAR_STARTER_MON, 0, PokemonLeague_BeforeChampion_Fry_Battle_Cyndaquil
-	goto_if_eq VAR_STARTER_MON, 1, PokemonLeague_BeforeChampion_Fry_Battle_Totodile
-	goto_if_eq VAR_STARTER_MON, 2, PokemonLeague_BeforeChampion_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 0, PokemonLeague_BeforeChampion_Fry_Battle_Chikorita
+	goto_if_eq VAR_STARTER_MON, 1, PokemonLeague_BeforeChampion_Fry_Battle_Cyndaquil
+	goto_if_eq VAR_STARTER_MON, 2, PokemonLeague_BeforeChampion_Fry_Battle_Totodile
 	end
 
 PokemonLeague_BeforeChampion_Fry_AfterBattle::

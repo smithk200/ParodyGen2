@@ -183,9 +183,11 @@ VioletCity_Gym_EventScript_Statue2::
 	end
 
 VioletCity_Gym_Text_GymStatue:
-	.string "Violet City Pokémon Gym$"
+	.string "Violet City Pokémon Gym\p"
+	.string "Damian's Certified Trainers:\n"
+	.string "{RIVAL}, Fry$"
 
 VioletCity_Gym_Text_GymStatueCertified:
 	.string "Violet City Pokémon Gym\p"
 	.string "Damian's Certified Trainers:\n"
-	.string "{PLAYER}$"
+	.string "{RIVAL}, Fry, {PLAYER}$"

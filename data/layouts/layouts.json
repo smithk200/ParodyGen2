@@ -9065,7 +9065,7 @@
     {
       "id": "LAYOUT_EEVEE_FARM",
       "name": "EeveeFarm_Layout",
-      "width": 20,
+      "width": 22,
       "height": 20,
       "primary_tileset": "gTileset_Johto_General",
       "secondary_tileset": "gTileset_Route38_Farmland",
@@ -9151,6 +9151,16 @@
       "secondary_tileset": "gTileset_JohtoMart",
       "border_filepath": "data/layouts/Mart_Peter_Griffin_CutawayGagScene/border.bin",
       "blockdata_filepath": "data/layouts/Mart_Peter_Griffin_CutawayGagScene/map.bin"
+    },
+    {
+      "id": "LAYOUT_THEATER_PETER_GRIFFIN_CUTAWAY_GAG_SCENE",
+      "name": "TheaterPeterGriffin_CutawayGagScene_Layout",
+      "width": 22,
+      "height": 19,
+      "primary_tileset": "gTileset_Johto_Building",
+      "secondary_tileset": "gTileset_EcruteakTheater",
+      "border_filepath": "data/layouts/TheaterPeterGriffin_CutawayGagScene/border.bin",
+      "blockdata_filepath": "data/layouts/TheaterPeterGriffin_CutawayGagScene/map.bin"
     }
   ]
 }

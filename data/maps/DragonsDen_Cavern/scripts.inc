@@ -227,9 +227,9 @@ DragonsDen_Cavern_EventScript_MultiBattle::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
 	applymovement LOCALID_CLAIR_DRAGONS_DEN_MULTI, Common_Movement_WalkDown
 	waitmovement 0
-	call_if_eq VAR_STARTER_MON, 0, DragonsDen_Cavern_MultiBattle_Cyndaquil
-	call_if_eq VAR_STARTER_MON, 1, DragonsDen_Cavern_MultiBattle_Totodile
-	call_if_eq VAR_STARTER_MON, 2, DragonsDen_Cavern_MultiBattle_Chikorita
+	call_if_eq VAR_STARTER_MON, 0, DragonsDen_Cavern_MultiBattle_Chikorita
+	call_if_eq VAR_STARTER_MON, 1, DragonsDen_Cavern_MultiBattle_Cyndaquil
+	call_if_eq VAR_STARTER_MON, 2, DragonsDen_Cavern_MultiBattle_Totodile
 	release
 	end
 

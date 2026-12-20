@@ -405,7 +405,7 @@ VermilionCity_Gym_Text_GymStatue::
     .string "Vermilion Pokémon Gym\n"
     .string "Leader: Bill Nye\p"
     .string "Winning Trainers:\n"
-    .string "Blue, Red, Fry, Silver$"
+    .string "Blue, Red, Fry, Silver, Fry, Silver$"
 
 VermilionCity_Gym_Text_GymStatuePlayerWon::
     .string "Vermilion Pokémon Gym\n"

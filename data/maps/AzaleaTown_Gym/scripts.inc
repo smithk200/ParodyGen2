@@ -566,8 +566,8 @@ AzaleaTown_Gym_EventScript_Bugsy::
 	addvar VAR_NUM_BADGES, 1
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers
-	giveitem ITEM_TM_BULLET_SEED
-	msgbox AzaleaTown_Gym_Text_FuryCutterSpeech, MSGBOX_DEFAULT
+	giveitem ITEM_TM59
+	msgbox AzaleaTown_Gym_Text_DrainingKissSpeech, MSGBOX_DEFAULT
 	setvar VAR_AZALEA_TOWN_STATE, 5
 	closemessage
 	setflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
@@ -688,12 +688,14 @@ AzaleaTown_Gym_EventScript_Statue2::
 	end
 
 AzaleaTown_Gym_Text_GymStatue:
-	.string "Azalea Pokémon Gym$"
+	.string "Azalea Pokémon Gym\p"
+	.string "Brie's Certified Trainers:\n"
+	.string "{RIVAL}, Fry$"
 
 AzaleaTown_Gym_Text_GymStatueCertified:
 	.string "Azalea Town Pokémon Gym\p"
 	.string "Brie's Certified Trainers:\n"
-	.string "Fry, {PLAYER}$"
+	.string "{RIVAL}, Fry, {PLAYER}$"
 
 AzaleaTown_Gym_Text_BugsyIntro:
 	.string "Hi! I'm Brie!\p"
@@ -716,16 +718,13 @@ AzaleaTown_Gym_Text_HiveBadgeSpeech:
 	.string "use it out of battle too.\p"
 	.string "Take this too!$"
 
-AzaleaTown_Gym_Text_FuryCutterSpeech:
-	.string "This TM contains Bullet Seed.\p"
-	.string "It shoots a lot of seeds,\n"
-	.string "between 2 and 5 times every turn.\p"
-	.string "So even though the power is 25, it\n"
-	.string "is really between 50 and 125 power!\p"
-	.string "Isn't that great?$"
+AzaleaTown_Gym_Text_DrainingKissSpeech:
+	.string "This TM contains Draining Kiss.\p"
+	.string "It attacks the other Pokémon\n"
+	.string "and heals you, too!$"
 
 AzaleaTown_Gym_Text_BugsyAdvice:
-	.string "Fairy Pokémon are so cool. They are\n"
+	.string "Fairy Pokémon are so cool! They are\n"
 	.string "super rare, and I'm only one of\p"
 	.string "the few Fairy type Gym Leaders.$"
 

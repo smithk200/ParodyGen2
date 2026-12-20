@@ -2432,7 +2432,7 @@ Route117_Text_MariaDefeat:
 
 Route117_Text_MariaPostBattle:
 	.string "You need to meet my boyfriend Derek!\n"
-	.string "He's one Big machine!$"
+	.string "He's one big machine!$"
 
 Route117_Text_MariaRegister:
 	.string "You appear to be training properly…\n"
@@ -3364,8 +3364,13 @@ Route123_Text_BraxtonDefeat:
 	.string "Oh, you're worthy, all right!$"
 
 Route123_Text_BraxtonPostBattle:
-	.string "You did your Badges proud in that\n"
-	.string "match!$"
+	.string "Braxton: I have a son, who\n"
+	.string "shares my name, but he decides\l"
+	.string "to go by Justin.\p"
+	.string "He has two friends named Joseph\n"
+	.string "and Cody.\p"
+	.string "Just between you and me, I think\n"
+	.string "Cody's a little fruity.$"
 
 Route123_Text_VioletIntro:
 	.string "They say that good times are filled\n"
@@ -3389,7 +3394,10 @@ Route123_Text_CameronDefeat:
 
 Route123_Text_CameronPostBattle:
 	.string "Being a psychic is about willpower.\n"
-	.string "I thought I wouldn't lose to you…$"
+	.string "C'mon! Think! Think! Think!\p"
+	.string "If I think hard enough, I can move\n"
+	.string "mountains!\p"
+	.string "Though I haven't made one move yet…$"
 
 Route123_Text_CameronRegister:
 	.string "I sense it!\n"
@@ -3419,7 +3427,9 @@ Route123_Text_JackiDefeat:
 
 Route123_Text_JackiPostBattle:
 	.string "We all have psychic powers.\n"
-	.string "We've just forgotten how to use them.$"
+	.string "AND I CAN READ INTO YOUR THOUGHTS!!!\p"
+	.string "Unless you're wearing a tinfoil hat.\p"
+	.string "Damn those things!$"
 
 Route123_Text_JackiRegister:
 	.string "I would like to face you again.\n"
@@ -4189,17 +4199,19 @@ Route128_Text_IsaiahPostRematch:
 	.string "where I can eventually win…$"
 
 Route128_Text_KatelynIntro:
-	.string "You have to swim, cycle, and then run\n"
-	.string "a marathon in a triathlon.\p"
-	.string "It's a grueling race that consists\n"
-	.string "of three events.$"
+	.string "Oh fuck, why am I swimming out\n"
+	.string "here in the boondocks?\p"
+	.string "I'm so tired…$"
 
 Route128_Text_KatelynDefeat:
-	.string "A Pokémon battle is grueling, too…$"
+	.string "And now my Pokémon died, too…$"
 
 Route128_Text_KatelynPostBattle:
-	.string "I have to ride a Bike next, but…\n"
-	.string "I'm about to throw in the towel…$"
+	.string "Now what am I going to do?\p"
+	.string "I don't have any Revives or\n"
+	.string "Potions…\p"
+	.string "Or even a Boat…\p"
+	.string "Now I'll never get home!$"
 
 Route128_Text_KatelynRegister:
 	.string "Well, I may as well make the best\n"

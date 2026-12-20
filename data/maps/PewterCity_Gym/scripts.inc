@@ -123,12 +123,13 @@ PewterCity_Gym_Text_GymStatue::
     .string "Pewter Pokémon Gym\n"
     .string "Leader: Brock\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 PewterCity_Gym_Text_GymStatuePlayerWon::
     .string "Pewter Pokémon Gym\n"
     .string "Leader: Brock\p"
     .string "Winning Trainers:\n"
-	.string "Blue, Red, {PLAYER}$"
+	.string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"
 
 

@@ -13,6 +13,7 @@ NewBarkTown_Lab_OnTransition::
 	
 NewBarkTown_Lab_OnFrame::
 	map_script_2 VAR_NEWBARKTOWN_LABSTATE, 4, NewBarkTown_Lab_EventScript_PoliceEpisode
+	map_script_2 VAR_NEWBARKTOWN_LABSTATE, 7, NewBarkTown_Lab_EventScript_HideLastPokeBall
 	.2byte 0
 
 NewBarkTown_Lab_EventScript_ElmAtComputer::
@@ -68,10 +69,10 @@ NewBarkTown_Lab_EventScript_Elm::
 	lock
 	faceplayer
 	goto_if_set FLAG_HIDE_NEWBARKTOWN_LAB_AIDE, NewBarkTown_Lab_EventScript_ElmAideIsWaiting
-	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 7, NewBarkTown_Lab_EventScript_ElmMasterBall
-	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 8, NewBarkTown_Lab_EventScript_ElmKimono
-	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 9, NewBarkTown_Lab_EventScript_ElmLeague
-	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 10, NewBarkTown_Lab_EventScript_ElmSSTicket
+	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 8, NewBarkTown_Lab_EventScript_ElmMasterBall
+	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 9, NewBarkTown_Lab_EventScript_ElmKimono
+	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 10, NewBarkTown_Lab_EventScript_ElmLeague
+	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 11, NewBarkTown_Lab_EventScript_ElmSSTicket
 
 	goto_if_unset FLAG_RECEIVED_TOGEPI_EGG, NewBarkTown_Lab_EventScript_Elm_AfterEggCheck
 	goto_if_set FLAG_SHOWN_ELM_TOGEPI, NewBarkTown_Lab_EventScript_Elm_CallMe
@@ -416,7 +417,7 @@ NewBarkTown_Lab_EventScript_ElmMasterBall::
 	waitmovement LOCALID_ELM
 	msgbox NewBarkTown_Lab_Text_KimonoGirls, MSGBOX_DEFAULT
 	closemessage
-	setvar VAR_NEWBARKTOWN_LABSTATE, 8
+	setvar VAR_NEWBARKTOWN_LABSTATE, 9
 	setvar VAR_ECRUTEAK_CITY_THEATER, 4
 	setflag FLAG_HIDE_ECRUTEAK_SILVER
 	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
@@ -446,7 +447,7 @@ NewBarkTown_Lab_EventScript_ElmSSTicket::
 	msgbox NewBarkTown_Lab_Text_ElmGiveTicket2, MSGBOX_DEFAULT
 	closemessage
 	clearflag FLAG_HIDE_SSAQUA_1F_GRANDPA
-	setvar VAR_NEWBARKTOWN_LABSTATE, 11
+	setvar VAR_NEWBARKTOWN_LABSTATE, 12
 	clearflag FLAG_HIDE_OLIVINE_PORT_OAK
 	release
 	end
@@ -504,6 +505,12 @@ NewBarkTown_Lab_EventScript_Elm_CallMe::
 	msgbox NewBarkTown_Lab_Text_Elm_CallMe, MSGBOX_DEFAULT
 	closemessage
 	release
+	end
+
+NewBarkTown_Lab_EventScript_HideLastPokeBall::
+	setflag FLAG_HIDE_CYNDAQUILBALL
+	setflag FLAG_HIDE_TOTODILEBALL
+	setflag FLAG_HIDE_CHIKORITABALL
 	end
 
 NewBarkTown_Lab_Movement_WalkRight:

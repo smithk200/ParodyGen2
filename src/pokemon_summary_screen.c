@@ -1798,12 +1798,14 @@ static void Task_HandleInput(u8 taskId)
                     PlaySE(SE_SELECT);
                     BeginCloseSummaryScreen(taskId);
                 }
+            /*
             else if (sMonSummaryScreen->currPageIndex == PSS_PAGE_BATTLE_MOVES)
             {
                 BeginCloseSummaryScreen(taskId);
                 HandleMoveRelearnerInput(taskId);
                 PlaySE(SE_SELECT);
             }
+            */
             else if (sMonSummaryScreen->currPageIndex == PSS_PAGE_SKILLS)
             {
                 ShowMonSkillsInfo(taskId, SUMMARY_SKILLS_MODE_STATS);

@@ -128,11 +128,12 @@ ViridianCity_Gym_Text_GymStatue::
     .string "Viridian Pokémon Gym\n"
     .string "Leader: Blue\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
     .string "Viridian Pokémon Gym\n"
     .string "Leader: Blue\p"
     .string "Winning Trainers:\n"
-	.string "Blue, Red, {PLAYER}$"
+	.string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"
 

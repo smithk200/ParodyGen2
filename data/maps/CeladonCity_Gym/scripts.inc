@@ -2,17 +2,16 @@ CeladonCity_Gym_MapScripts::
 	.byte 0
 
 
-CeladonCity_Gym_EventScript_Erika::
+CeladonCity_Gym_EventScript_Eric::
 	lock
 	faceplayer
-	goto_if_set FLAG_DEFEATED_CELADON_GYM, CeladonCity_Gym_EventScript_Erika_Defeated
-	msgbox CeladonCity_Gym_Text_ErikaBeforeBattle, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_ERIKA, CeladonCity_Gym_Text_ErikaBeaten
+	goto_if_set FLAG_DEFEATED_CELADON_GYM, CeladonCity_Gym_EventScript_Eric_Defeated
+	msgbox CeladonCity_Gym_Text_EricBeforeBattle, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_ERIC_CARTMAN, CeladonCity_Gym_Text_EricBeaten
 	message CeladonCity_Gym_Text_PlayerReceivedRainbowBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
-	msgbox CeladonCity_Gym_Text_ErikaExplainTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM_GIGA_DRAIN
+	msgbox CeladonCity_Gym_Text_EricExplainTM, MSGBOX_DEFAULT
 	setflag FLAG_BADGE12_GET
 	setflag FLAG_DEFEATED_CELADON_GYM
 	addvar VAR_NUM_BADGES, 1
@@ -23,51 +22,43 @@ CeladonCity_Gym_EventScript_Erika::
 	release
 	end
 
-CeladonCity_Gym_EventScript_Erika_Defeated::
-	msgbox CeladonCity_Gym_Text_ErikaAfterBattle, MSGBOX_DEFAULT
+CeladonCity_Gym_EventScript_Eric_Defeated::
+	msgbox CeladonCity_Gym_Text_EricAfterBattle, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
 
-CeladonCity_Gym_Text_ErikaBeforeBattle:
-	.string "Erika: Hello… Lovely weather,\n"
-	.string "isn't it? It's so pleasant…\p"
-	.string "…I'm afraid I may doze off…\p"
-	.string "My name is Erika. I am the Leader\n"
-	.string "of Celadon Gym.\p"
-	.string "…Oh? All the way from Johto, you\n"
-	.string "say? How nice…\p"
-	.string "Oh. I'm sorry, I didn't realize\n"
-	.string "that you wished to challenge me.\p"
-	.string "Very well, but I shall not lose.$"
+CeladonCity_Gym_Text_EricBeforeBattle:
+	.string "Eric: Hey, you fat bastard!\n"
+	.string "Do you know who you're up against?\p"
+	.string "…\p"
+	.string "I'm Eric Cartman!\n"
+	.string "They guy who's going to KICK your ass!\p"
+	.string "And you got past all my bitches,\n"
+	.string "too? How dare you!\p"
+	.string "C'mon, you sack of shit!\p"
+	.string "Let's begin this fucking battle!\p"
+	.string "AND! I! WILL! NOT! LOSE!!!!!!$"
 
-CeladonCity_Gym_Text_ErikaBeaten:
-	.string "Erika: Oh! I concede defeat…\p"
-	.string "You are remarkably strong…\p"
-	.string "I shall give you Rainbowbadge…$"
+CeladonCity_Gym_Text_EricBeaten:
+	.string "Eric: HOW THE FUCK DID YOU BEAT ME!\p"
+	.string "YOU CHEATED, YOU UNGRATEFUL BASTARD!!!$"
 
 CeladonCity_Gym_Text_PlayerReceivedRainbowBadge:
-	.string "{PLAYER} received Rainbowbadge.$"
+	.string "{PLAYER} received South Park Badge.$"
 
-CeladonCity_Gym_Text_ErikaExplainTM:
-	.string "Erika: That was a delightful\n"
-	.string "match.\p"
-	.string "I felt inspired. Please, I wish\n"
-	.string "you to have this TM.\p"
-	.string "It is Giga Drain.\p"
-	.string "It is a wonderful move that\n"
-	.string "drains half the damage it inflicts\l"
-	.string "to heal your Pokémon.\p"
-	.string "Please use it if it pleases you…$"
+CeladonCity_Gym_Text_EricExplainTM:
+	.string "Eric: Well, fuck you too!\n"
+	.string "I'm not giving you a TM!$"
 
-CeladonCity_Gym_Text_ErikaAfterBattle:
-	.string "Erika: Losing leaves a bitter\n"
+CeladonCity_Gym_Text_EricAfterBattle:
+	.string "Eric: Losing leaves a bitter\n"
 	.string "aftertaste…\p"
 	.string "But knowing that there are strong\n"
 	.string "trainers spurs me to do better…$"
 
-CeladonCity_Gym_Text_ErikaRematch:
-	.string "Erika: Oh, hello.\p"
+CeladonCity_Gym_Text_EricRematch:
+	.string "Eric: Oh, hello.\p"
 	.string "What a surprise, Kanto Champion!\p"
 	.string "It's so lovely to see you again.\p"
 	.string "Your journey must have been so\n"
@@ -75,8 +66,8 @@ CeladonCity_Gym_Text_ErikaRematch:
 	.string "Even champions enjoy a challenge.\p"
 	.string "Want to have a rematch with me?$"
 
-CeladonCity_Gym_Text_ErikaRematchDefeat:
-	.string "Erika: Losing still leaves a\n"
+CeladonCity_Gym_Text_EricRematchDefeat:
+	.string "Eric: Losing still leaves a\n"
 	.string "bitter aftertaste…\p"
 	.string "But knowing that there are strong\n"
 	.string "trainers spurs me to do better…$"
@@ -87,15 +78,16 @@ CeladonCity_Gym_EventScript_Michelle::
 	end
 
 CeladonCity_Gym_Text_LassMichelleSeen:
-	.string "Do you think a girls-only Gym is\n"
-	.string "rare?$"
+	.string "Eric Cartman's really something,\n"
+	.string "isn't he?$"
 
 CeladonCity_Gym_Text_LassMichelleBeaten:
 	.string "Oh, bleah!$"
 
 CeladonCity_Gym_Text_LassMichelleAfter:
-	.string "I just got careless, that's all!$"
-
+	.string "I don't know why people like\n"
+	.string "Eric so much.\p"
+	.string "He's so mean!$"
 
 CeladonCity_Gym_EventScript_Tanya::
 	trainerbattle_single TRAINER_TANYA CeladonCity_Gym_Text_PicnickerTanyaSeen, CeladonCity_Gym_Text_PicnickerTanyaBeaten
@@ -103,15 +95,17 @@ CeladonCity_Gym_EventScript_Tanya::
 	end
 
 CeladonCity_Gym_Text_PicnickerTanyaSeen:
-	.string "Oh, a battle? That's kind of scary,\n"
-	.string "but Ok!$"
+	.string "I WAS a picknicker, until Eric\n"
+	.string "forced me to give him all my food.\p"
+	.string "I want outta here.$"
 
 CeladonCity_Gym_Text_PicnickerTanyaBeaten:
-	.string "Oh, that's it?$"
+	.string "Well, I lost.\n"
+	.string "You know how Eric feels about that.$"
 
 CeladonCity_Gym_Text_PicnickerTanyaAfter:
-	.string "Oh, look at all your Badges. No\n"
-	.string "wonder I couldn't win!$"
+	.string "I'm not going to have a good time\n"
+	.string "after Eric finds out I lost.$"
 
 CeladonCity_Gym_EventScript_Julia::
 	trainerbattle_single TRAINER_JULIA CeladonCity_Gym_Text_BeautyJuliaSeen, CeladonCity_Gym_Text_BeautyJuliaBeaten
@@ -119,15 +113,14 @@ CeladonCity_Gym_EventScript_Julia::
 	end
 
 CeladonCity_Gym_Text_BeautyJuliaSeen:
-	.string "Were you looking at these flowers\n"
-	.string "or at me?$"
+	.string "Oh my god, they killed Kenny!$"
 
 CeladonCity_Gym_Text_BeautyJuliaBeaten:
-	.string "How annoying!$"
+	.string "You bastards!$"
 
 CeladonCity_Gym_Text_BeautyJuliaAfter:
-	.string "How do I go about becoming\n"
-	.string "ladylike like Erika?$"
+	.string "I feel bad for Kenny.\n"
+	.string "He dies all the damn time.$"
 
 CeladonCity_Gym_EventScript_Jo::
 	trainerbattle_double TRAINER_JO_AND_ZOE, CeladonCity_Gym_Text_TwinsJoAndZoe1Seen, CeladonCity_Gym_Text_TwinsJoAndZoe1Beaten, Route104_Text_GinaNotEnoughMons
@@ -142,22 +135,24 @@ CeladonCity_Gym_EventScript_Zoe::
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1Seen:
 	.string "We'll show you Pokémon moves that\n"
-	.string "Erika taught us!$"
+	.string "we learned!$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1Beaten:
 	.string "Oh… We lost…$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe1After:
-	.string "Erika will get you back for us!$"
+	.string "Eric's not a nice classmate.$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2Seen:
-	.string "We're going to protect Erika!$"
+	.string "Rah, rah!\n"
+	.string "We'll go all out!$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2Beaten:
 	.string "We couldn't win…$"
 
 CeladonCity_Gym_Text_TwinsJoAndZoe2After:
-	.string "Erika is much, much stronger!$"
+	.string "I wish that we didn't have to\n"
+	.string "serve Eric.$"
 
 CeladonCity_Gym_EventScript_GymStatue::
 	lockall
@@ -173,12 +168,13 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 
 CeladonCity_Gym_Text_GymStatue::
     .string "Celadon Pokémon Gym\n"
-    .string "Leader: Erika\p"
+    .string "Leader: Eric\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 CeladonCity_Gym_Text_GymStatuePlayerWon::
     .string "Celadon Pokémon Gym\n"
-    .string "Leader: Erika\p"
+    .string "Leader: Eric\p"
     .string "Winning Trainers:\n"
-	.string "Blue, Red, {PLAYER}$"
+	.string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"

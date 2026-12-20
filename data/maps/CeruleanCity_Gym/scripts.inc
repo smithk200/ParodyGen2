@@ -164,13 +164,14 @@ CeruleanCity_Gym_Text_GymStatue::
     .string "Cerulean Pokémon Gym\n"
     .string "Leader: Misty\p"
 	.string "Winning Trainers:\n"
-	.string "Blue, Red$"
+	.string "Blue, Red, Fry, Silver$"
 
 CeruleanCity_Gym_Text_GymStatuePlayerWon::
     .string "Cerulean Pokémon Gym\n"
     .string "Leader: Misty\p"
     .string "Winning Trainers:\n"
-	.string "Blue, Red, {PLAYER}$"
+	.string "Blue, Red, Fry, Silver,\n"
+    .string "{PLAYER}$"
 
 CeruleanGym_Text_Note:
 	.string "Sorry, I'll be out for a while.\n"

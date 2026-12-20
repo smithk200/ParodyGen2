@@ -19,10 +19,15 @@ GoldenrodCity_House3_EventScript_Twin::
 
 GoldenrodHappinessRater_Text_PokefanM:
     .string "I keep losing in battles, and my\n"
-    .string "Pokémon end up fainting…\p"
+    .string "Pokémon end up dying…\p"
     .string "Maybe that's why my Pokémon don't\n"
     .string "like me much…$"
 
 GoldenrodHappinessRater_Text_Twin:
-    .string "When I use an item on my Pokémon,\n"
-    .string "it acts really glad!$"
+    .string "I really wish they could get started\n"
+	.string "on those nanites.\p"
+	.string "They say not only can they can regrow\n"
+	.string "damaged tissue, but also revive dead\l"
+	.string "tissue!\p"
+	.string "Huzzah!\p"
+	.string "We might live forever!$"

@@ -133,11 +133,12 @@ SaffronCity_Text_PokefanM_ReturnedPart:
 	.string "on the Magnet Train.$"
 
 SaffronCity_Text_CooltrainerM:
-	.string "I went to the Gym, raring for\n"
+	.string "I went to the Gym, wanting to\n"
 	.string "battles against trainers…\p"
 	.string "It turns out, I stumbled into the\n"
 	.string "unused Gym next door.\p"
-	.string "Boy, I was pretty embarrassed.$"
+	.string "Boy, I was pretty embarrassed.\p"
+	.string "What a dunce I am!$"
 
 SaffronCity_Text_CooltrainerF:
 	.string "This is Silph Co., famous for\n"
@@ -149,17 +150,22 @@ SaffronCity_Text_Fisher:
 	.string "Chew… Chew…\p"
 	.string "I hear there's big trouble brewing\n"
 	.string "at the Power Plant.\p"
-	.string "Chew… Chew…$"
+	.string "Chew… Chew…\p"
+	.string "Boy, do I love my bubble gum!$"
 
 SaffronCity_Text_Fisher_ReturnedPart:
 	.string "Chew… Chew…\p"
 	.string "I hear there was big trouble at the\n"
 	.string "Power Plant.\p"
-	.string "Chew… Chew… Haaah, I'm full!$"
+	.string "Chew… Chew…\p"
+	.string "Pop!\p"
+	.string "(He popped the bubble gum in\n"
+	.string "your face.)$"
 
 SaffronCity_Text_Youngster1:
 	.string "Going into an alley for the first\n"
-	.string "time makes me sorta anxious.$"
+	.string "time makes me sorta anxious.\p"
+	.string "You don't wanna get mugged!$"
 
 SaffronCity_Text_Youngster2:
 	.string "There's a place called Trainer\n"
@@ -171,7 +177,8 @@ SaffronCity_Text_Lass2:
 	.string "program.\p"
 	.string "It's nice to hear praise for your\n"
 	.string "city, but it's a bit embarrassing\l"
-	.string "too.$"
+	.string "too.\p"
+	.string "I mean we aren't even all that good!$"
 
 SaffronCity_Text_Sign:
 	.string "Saffron City\p"
@@ -192,7 +199,7 @@ SaffronCity_Text_SilphCoSign:
 	.string "Office Building$"
 
 SaffronCity_Text_MrPsychicHouseSign:
-	.string "Mr.Psychic'S\n"
+	.string "Mr.Psychic's\n"
 	.string "House$"
 
 SaffronCity_Text_MagnetTrainStationSign:

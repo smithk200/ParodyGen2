@@ -4019,26 +4019,29 @@ static void Cmd_getexp(void)
                     && !gBattleStruct->wildVictorySong)
                 {
                     BattleStopLowHpSound();
-                    if (gSaveBlock2Ptr->optionsWildBattleMusic == 0)
-                        PlayBGM(MUS_HG_VICTORY_WILD);
-                    else if (gSaveBlock2Ptr->optionsWildBattleMusic == 1)
-                        PlayBGM(MUS_RG_VICTORY_WILD);
-                    else if (gSaveBlock2Ptr->optionsWildBattleMusic == 2)
-                        PlayBGM(MUS_DP_VICTORY_WILD); 
-                    else if(gSaveBlock2Ptr->optionsWildBattleMusic == 3)
-                        PlayBGM(MUS_HG_VICTORY_WILD); 
-                    else if (gSaveBlock2Ptr->optionsWildBattleMusic == 4)
-                        PlayBGM(MUS_VICTORY_WILD); 
-                    else if (gSaveBlock2Ptr->optionsWildBattleMusic == 5)
+                    if (!(FlagGet(FLAG_DONT_FADE_MAP_MUSIC_UPON_BATTLE)))
                     {
-                        if((Random() % 4) == 1)
-                            PlayBGM(MUS_HG_VICTORY_WILD); 
-                        if((Random() % 4) == 2)
+                        if (gSaveBlock2Ptr->optionsWildBattleMusic == 0)
+                            PlayBGM(MUS_HG_VICTORY_WILD);
+                        else if (gSaveBlock2Ptr->optionsWildBattleMusic == 1)
                             PlayBGM(MUS_RG_VICTORY_WILD);
-                        if((Random() % 4) == 3)
-                            PlayBGM(MUS_VICTORY_WILD);
-                        else
+                        else if (gSaveBlock2Ptr->optionsWildBattleMusic == 2)
                             PlayBGM(MUS_DP_VICTORY_WILD); 
+                        else if(gSaveBlock2Ptr->optionsWildBattleMusic == 3)
+                            PlayBGM(MUS_HG_VICTORY_WILD); 
+                        else if (gSaveBlock2Ptr->optionsWildBattleMusic == 4)
+                            PlayBGM(MUS_VICTORY_WILD); 
+                        else if (gSaveBlock2Ptr->optionsWildBattleMusic == 5)
+                        {
+                            if((Random() % 4) == 1)
+                                PlayBGM(MUS_HG_VICTORY_WILD); 
+                            if((Random() % 4) == 2)
+                                PlayBGM(MUS_RG_VICTORY_WILD);
+                            if((Random() % 4) == 3)
+                                PlayBGM(MUS_VICTORY_WILD);
+                            else
+                                PlayBGM(MUS_DP_VICTORY_WILD); 
+                        }
                     }
                     gBattleStruct->wildVictorySong++;
                 }

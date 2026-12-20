@@ -60,7 +60,7 @@ GameFreak_Text_Programmer:
 
 GameFreak_Text_CharacterDesigner:
 	.string "Aren't the Twins adorable?\p"
-	.string "Jasmine's pretty too.\p"
+	.string "Clair's pretty too.\p"
 	.string "Oh, I love them!$"
 
 CeladonMansion3F_Text_DevRoomSign:
@@ -68,12 +68,15 @@ CeladonMansion3F_Text_DevRoomSign:
 
 CeladonMansion3F_Text_Drawing:
 	.string "It's a detailed drawing of a\n"
-	.string "pretty girl.$"
+	.string "pretty girl.\p"
+	.string "It seems a little risqué.$"
 
 CeladonMansion3F_Text_GameProgram:
 	.string "It's the game program. Messing\n"
 	.string "with it could put a bug in the\n"
-	.string "game!$"
+	.string "game!\p"
+	.string "Though the wole game has been\n"
+	.string "decompiled anyways.$"
 
 CeladonMansion3F_Text_ReferenceMaterial:
 	.string "It's crammed with reference\n"

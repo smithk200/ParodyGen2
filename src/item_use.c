@@ -1382,7 +1382,6 @@ bool32 CannotUseItemsInBattle(enum Item itemId, struct Pokemon *mon)
             cannotUse = TRUE;
         break;
     case EFFECT_ITEM_REVIVE:
-        if (hp != 0 || IsMonDead(mon) || (gSaveBlock2Ptr->optionsDifficulty == 2))
             cannotUse = TRUE;
         break;
     case EFFECT_ITEM_RESTORE_PP:

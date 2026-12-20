@@ -21,7 +21,7 @@ PetalburgCity_House1_Text_GoOnAdventure:
 	.string "Crawl through some damp grass…\n"
 	.string "Climb rocky, rugged mountains…\p"
 	.string "Cross the raging seas…\n"
-	.string "Wander about in dark caves…\p"
+	.string "Wander about in Dark Gold Caves…\p"
 	.string "And, sometimes, even get a little\n"
 	.string "homesick…\p"
 	.string "It must be fabulous to travel!$"

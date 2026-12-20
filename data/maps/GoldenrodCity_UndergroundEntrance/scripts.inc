@@ -26,7 +26,6 @@ GoldenrodUnderground1_Text_SuperNerd:
 	.string "It's rough down there. You'd\n"
 	.string "better be careful.$"
 
-
 GoldenrodUnderground1_Text_Teacher:
 	.string "There are some shops downstairs…\n"
 	.string "But there are also trainers.\p"

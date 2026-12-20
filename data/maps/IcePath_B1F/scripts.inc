@@ -18,6 +18,10 @@ IcePath_B1F_EventScript_PuzzleSkipButtonNo::
 	release
 	end
 
+IcePath_B1F_EventScript_Item_PrismScale::
+	finditem ITEM_PRISM_SCALE
+	end
+
 IcePath_B1F_Text_PuzzleSkipButton::
 	.string "Would you like to skip this\n"
 	.string "puzzle?$"

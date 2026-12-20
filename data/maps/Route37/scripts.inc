@@ -7,8 +7,6 @@ Route37_OnTransition:
 	callnative SetTimeBasedEncounters
 	end
 
-
-
 Route37_EventScript_TwinAnn::
 	trainerbattle_double TRAINER_ANN_AND_ANNE, Route37_Text_TwinsAnnAndAnne1_Seen, Route37_Text_TwinsAnnAndAnne1_Beaten, Route104_Text_GinaNotEnoughMons
 	special GetPlayerBigGuyGirlString

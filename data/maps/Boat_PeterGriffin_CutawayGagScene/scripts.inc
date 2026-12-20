@@ -50,7 +50,6 @@ Boat_PeterGriffin_CutawayGagScene_EventScript_CutawayGagScene::
 	goto_if_eq VAR_CUTAWAY_POSITION, 1, Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine1
 	goto_if_eq VAR_CUTAWAY_POSITION, 2, Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine2
 	goto_if_eq VAR_CUTAWAY_POSITION, 3, Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine3
-	warp MAP_OLIVINE_CITY_CAFE, 1, 7 @fallback
 	end
 
 Boat_PeterGriffin_CutawayGagScene_SetPlayerInvisible::
@@ -59,14 +58,17 @@ Boat_PeterGriffin_CutawayGagScene_SetPlayerInvisible::
 
 Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine1::
 	warp MAP_OLIVINE_CITY_CAFE, 1, 5
+	waitstate
 	end
 
 Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine2::
 	warp MAP_OLIVINE_CITY_CAFE, 1, 7
+	waitstate
 	end
 	
 Boat_PeterGriffin_CutawayGagScene_EventScript_WarpPlayerToOlivine3::
 	warp MAP_OLIVINE_CITY_CAFE, 0, 6
+	waitstate
 	end
 
 Boat_PeterGriffin_CutawayGagScene_EventScript_Text_Peter1:
@@ -77,8 +79,8 @@ Boat_PeterGriffin_CutawayGagScene_EventScript_Text_Peter2:
 
 Boat_PeterGriffin_CutawayGagScene_EventScript_Text_Carter1:
 	.string "Carter: Peter, you shouldn't eat that\n"
-	.string "many chicken wings. That's bad for\l"
-	.string "your health!$"
+	.string "many chicken wings. It's absolutely\l"
+	.string "disgusting, you tub of lard!$"
 
 Boat_PeterGriffin_CutawayGagScene_EventScript_Text_Sailor1:
 	.string "Hurry up, fatass, there's others waiting.$"

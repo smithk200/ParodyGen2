@@ -142,20 +142,24 @@ Route35_Text_PicnickerKimBeaten:
 	.string "Oh. I couldn't win…$"
 
 Route35_Text_PicnickerKimAfter:
-	.string "The Gym Badges are pretty. I collect\n"
-	.string "them.$"
+	.string "I hate losing, so I'm going to\n"
+	.string "play Super Smash Bros. instead.$"
 
 Route35_Text_BirdKeeperBryanSeen:
-	.string "What kinds of Balls do you use?$"
+	.string "What kinds of Balls do you use?\n"
+	.string "Mine are synthetic.$"
 
 Route35_Text_BirdKeeperBryanBeaten:
-	.string "Yikes! Not fast enough!$"
+	.string "Aah!\n"
+	.string "My balls!$"
 
 Route35_Text_BirdKeeperBryanAfter:
+	.string "Even though I have synthetic balls,\n"
+	.string "I have real POKé balls.\p"
 	.string "Some Pokémon flee right away.\p"
 	.string "Try catching them with Kurt's Fast\n"
 	.string "Ball.\p"
-	.string "Whenever I find a Wht Apricorn, I\n"
+	.string "Whenever I find an Apricorn, I\n"
 	.string "take it to Kurt.\p"
 	.string "He turns it into a custom Ball.$"
 
@@ -184,7 +188,8 @@ Route35_Text_BugCatcherArnieBeaten:
 
 Route35_Text_BugCatcherArnieAfter:
 	.string "My Venonat won me the Bug-Catching\n"
-	.string "Contest at the National Park.$"
+	.string "Contest at the National Park.\p"
+	.string "Isn't it so cuddly-wuddly?$"
 
 Route35_Text_BugCatcherArnieYanma:
 	.string "Wow… Look at all those Yanma!\p"
@@ -197,8 +202,9 @@ Route35_Text_FirebreatherWaltBeaten:
 	.string "Ow! I scorched the tip of my nose!$"
 
 Route35_Text_FirebreatherWaltAfter:
-	.string "The Pokémon March on the radio\n"
-	.string "lures wild Pokémon.$"
+	.string "Maybe I should pursue a less\n"
+	.string "dangerous hobby.\p"
+	.string "Like arranging pillows.$"
 
 Route35_Text_OfficerDirkSeen:
 	.string "Danger lurks in the night!$"
@@ -209,7 +215,9 @@ Route35_Text_OfficerDirkBeaten:
 Route35_Text_OfficerDirkAfter:
 	.string "You know, nighttime is fun in its\n"
 	.string "own ways.\p"
-	.string "But don't overdo it, Ok?$"
+	.string "But you're ten! You can't stay out\n"
+	.string "past 8PM!\p"
+	.string "I'm watching you, kid!$"
 
 Route35_Text_OfficerDirkTough:
 	.string "Your Pokémon look pretty tough.\p"

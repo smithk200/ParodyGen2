@@ -139,7 +139,7 @@ SaffronCity_SilphCo_EventScript_Sign2::
 
 SilphCo_Text_Sign1:
 	.string "Silph Co.\n"
-	.string "1f Reception.$"
+	.string "1F Reception.$"
 
 SilphCo_Text_Sign2:
 	.string "Silph Co.\n"

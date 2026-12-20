@@ -38,7 +38,7 @@ CeladonCity_House1_EventScript_Teacher::
 	faceplayer
 	checkitem ITEM_COIN_CASE
 	goto_if_eq VAR_RESULT, FALSE, CeladonCity_House1_EventScript_TeacherCoincase
-	msgbox CeladonCity_House1_Text_TeacherKeepEating, MSGBOX_DEFAULT
+	msgbox CeladonCity_House1_Text_TeacherCrunchCrunch, MSGBOX_DEFAULT
 	turnobject VAR_LAST_TALKED, DIR_WEST
 	release
 	end
@@ -67,26 +67,49 @@ CeladonCity_House1_Text_Fisher1Concentration:
 	.string "You'll break my concentration!$"
 
 CeladonCity_House1_Text_Fisher2GulpChew:
-	.string "…Gulp… Chew…$"
+	.string "…Gulp… Chew…\n"
+	.string "…Snarfle… blurg…\p"
+	.string "…Chewandswallow…$"
 
 CeladonCity_House1_Text_Fisher2Quantity:
-	.string "I take quantity over quality!\p"
-	.string "I'm happy when I'm full!$"
+	.string "I'm Baby Brent!\n"
+	.string "Uh-oh!$"
 
 CeladonCity_House1_Text_Fisher3MunchMunch:
+	.string "Munch, munch…\n"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
+	.string "Munch, munch…\l"
 	.string "Munch, munch…$"
 
 CeladonCity_House1_Text_Fisher3GoldenrodIsBest:
-	.string "The food is good here, but\n"
-	.string "Goldenrod has the best food\l"
-	.string "anywhere.$"
+	.string "Man, I sure love munching on\n"
+	.string "this food!$"
 
 CeladonCity_House1_Text_TeacherCrunchCrunch:
+	.string "Crunch… Crunch…\n"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
+	.string "Crunch… Crunch…\l"
 	.string "Crunch… Crunch…$"
 
 CeladonCity_House1_Text_TeacherNoCoinCase:
 	.string "Nobody here will give you a Coin\n"
-	.string "Case. You should look in Johto.$"
+	.string "Case. You should look in Johto.\p"
+	.string "Nimrod.$"
 
 CeladonCity_House1_Text_TeacherKeepEating:
 	.string "Crunch… Crunch…\p"

@@ -296,8 +296,9 @@ VermilionCity_Text_Teacher:
 	.string "Vermilion Port is Kanto's seaside\n"
 	.string "getaway.\p"
 	.string "Lots of people have their honeymoons here.\p"
-	.string "I heard that The Titanic from Wii Sports\n"
-	.string "Resort: Meme Squad docks here sometimes!$"
+	.string "I heard that The Titanic from Wii\n"
+	.string "Sports Resort 3: Meme Squad docks\n"
+	.string "here sometimes!$"
 
 VermilionCity_Text_MachopOwner:
 	.string "My Pokémon is preparing the land\n"
@@ -313,8 +314,10 @@ VermilionCity_Text_Machop2:
 
 VermilionCity_Text_SuperNerd:
 	.string "There are eight Gyms in Kanto.\p"
-	.string "That big building is Vermilion's\n"
-	.string "Pokémon Gym.$"
+	.string "There's a Gym in all the cities\n"
+	.string "that you remember from the\l"
+	.string "classic Pokémon games.\p"
+	.string "You know, like Red and Blue!$"
 
 VermilionCity_Text_SnorlaxSleeping:
 	.string "Snorlax is snoring peacefully…$"
@@ -327,8 +330,10 @@ VermilionCity_Text_RadioNearSnorlax:
 
 VermilionCity_Text_BadgeGuy_Trainer:
 	.string "Skilled trainers gather in Kanto.\p"
-	.string "Gym Leaders are especially strong.\p"
-	.string "They won't be easy to defeat.$"
+	.string "Especially that one guy, whatshisname.\p"
+	.string "Red, or Leaf, that lil' fucker.\p"
+	.string "They can wallop a Gym Leader real good,\n"
+	.string "yes-sir-ee.$"
 
 VermilionCity_Text_BadgeGuy_SomeBadges:
 	.string "You've started to collect Kanto\n"
@@ -382,7 +387,7 @@ VermilionCity_Text_FanClubSign:
 	.string "All Pokémon Fans Welcome!$"
 
 VermilionCity_Text_DiglettsCaveSign:
-	.string "Diglett's Cave$"
+	.string "Wiglett's Cave$"
 
 VermilionCity_Text_PortSign:
 	.string "Vermilion Port\n"

@@ -24,7 +24,7 @@ SSAqua_RoomNE_Text_HikerNolandAfterBattle:
 
 SSAqua_RoomNE_Text_PokemaniacEthanSeen:
     .string "Do you know Lily?\n"
-    .string "She's a hot Dj in Kanto.$"
+    .string "She's a hot DJ in Kanto.$"
 
 SSAqua_RoomNE_Text_PokemaniacEthanBeaten:
     .string "Gyaaaah!$"

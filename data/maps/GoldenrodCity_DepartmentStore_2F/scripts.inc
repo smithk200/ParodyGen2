@@ -41,7 +41,7 @@ GoldenrodDeptStore_Text_2FYoungster:
 	.string "My new smartphone!$"
 
 GoldenrodDeptStore_Text_2FCooltrainerF:
-    .string "I got my Abra at the Game Corner.\p"
+    .string "I got a bra at the Game Corner.\p"
     .string "Now it's my best partner.$"
 
 GoldenrodDeptStore_Text_2FGentleman:

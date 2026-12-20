@@ -51,6 +51,16 @@ DirectSoundWaveData_steel_drum::
 
 	.align 2
 
+DirectSoundWaveData_atmosphere_synth::
+	.incbin "sound/direct_sound_samples/atmosphere_synth.bin"
+
+	.align 2
+
+DirectSoundWaveData_brightness_synth::
+	.incbin "sound/direct_sound_samples/brightness_synth.bin"
+
+	.align 2
+
 DirectSoundWaveData_ep_major_chord::
 	.incbin "sound/direct_sound_samples/ep_major_chord.bin"
 

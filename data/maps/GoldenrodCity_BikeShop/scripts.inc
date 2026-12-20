@@ -6,6 +6,9 @@ GoldenrodCity_BikeShop_EventScript_Clerk::
 	faceplayer
 	goto_if_set FLAG_RECEIVED_BIKE, GoldenrodCity_BikeShop_EventScript_Clerk_BikeReceived
 	msgbox GoldenrodCity_BikeShop_Text_ClerkIntro, MSGBOX_AUTOCLOSE
+	giveitem ITEM_MACH_BIKE
+	setflag FLAG_RECEIVED_BIKE
+	msgbox GoldenrodCity_BikeShop_Text_ClerkGearsOnBike, MSGBOX_AUTOCLOSE
 	closemessage
 	release
 	end
@@ -13,7 +16,6 @@ GoldenrodCity_BikeShop_EventScript_Clerk::
 GoldenrodCity_BikeShop_EventScript_Clerk_BikeAgreed::
 	msgbox GoldenrodCity_BikeShop_Text_ClerkAgreed, MSGBOX_DEFAULT
 	giveitem ITEM_MACH_BIKE
-	giveitem ITEM_ACRO_BIKE
 	setflag FLAG_RECEIVED_BIKE
 	closemessage
 	release
@@ -48,6 +50,15 @@ GoldenrodCity_BikeShop_Text_Clerk2:
 GoldenrodCity_BikeShop_Text_ClerkIntro:
     .string "Bikes are so fuckin' cheap,\n"
     .string "I'll give you one for free.$"
+
+GoldenrodCity_BikeShop_Text_ClerkGearsOnBike:
+	.string "Now, this bike…\p"
+	.string "Press R to change the gears on\n"
+	.string "the bike.\p"
+	.string "It's like Rydel's Mach and Acro Bikes\n"
+	.string "in Hoenn, but now you can swap\l"
+	.string "between the two on the fly!\p"
+	.string "How cool is that!$"
 
 GoldenrodCity_BikeShop_Text_ClerkAgreed:
     .string "Really? Great!\p"

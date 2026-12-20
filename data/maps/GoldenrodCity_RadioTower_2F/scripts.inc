@@ -109,7 +109,9 @@ GoldenrodCity_RadioTower_2F_Text_Policeman:
 
 GoldenrodCity_RadioTower_2F_Text_Teacher:
 	.string "Lullabies on the radio may make\n"
-	.string "Pokémon sleep.$"
+	.string "Pokémon sleep.\p"
+	.string "And rock music turns them towards\n"
+	.string "Satan!$"
 
 GoldenrodCity_RadioTower_2F_Text_TeacherRockets:
 	.string "Why would they want to take over\n"
@@ -127,7 +129,7 @@ GoldenrodCity_RadioTower_2F_Text_BlackBelt1:
 
 GoldenrodCity_RadioTower_2F_Text_BlackBelt2:
 	.string "Feel free to look around anywhere.\p"
-	.string "The Director is nice again, just\n"
+	.string "The Director is back again, just\n"
 	.string "as he was before.$"
 
 GoldenrodCity_RadioTower_2F_Text_GruntM4Seen:
@@ -184,10 +186,10 @@ GoldenrodCity_RadioTower_2F_Text_BuenaShowPromo:
 	.string "Show!$"
 
 GoldenrodCity_RadioTower_2F_Text_SalesSign:
-	.string "2f Sales$"
+	.string "2F Sales$"
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign:
-	.string "Prof. Oak'sPokémon Talk\p"
+	.string "Prof. Oak's Pokémon Talk\p"
 	.string "The Hottest Show on the Air!$"
 
 GoldenrodCity_RadioTower_2F_Text_PokemonRadioSign:

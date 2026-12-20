@@ -2319,3 +2319,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/MtUnion/scripts.inc"
 
 	.include "data/maps/Mart_Peter_Griffin_CutawayGagScene/scripts.inc"
+
+	.include "data/maps/TheaterPeterGriffin_CutawayGagScene/scripts.inc"

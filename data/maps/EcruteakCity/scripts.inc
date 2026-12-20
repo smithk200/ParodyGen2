@@ -184,7 +184,6 @@ EcruteakCity_EventScript_Girl2::
 EcruteakCity_EventScrip_Man::
 	lock
 	faceplayer
-	goto_if_set FLAG_AMPHAROS_HEALED, EcruteakCity_EventScrip_Man2
 	msgbox EcruteakCity_Text_Fisher, MSGBOX_DEFAULT
 	closemessage
 	release
@@ -288,10 +287,11 @@ EcruteakCity_EventScript_Item_RareCandy::
 	end
 
 EcruteakCity_Text_Eevee:
-	.string "Eevee: Veee!$"
+	.string "Eevee: Boy!$"
 
 EcruteakCity_Text_Vulpix:
-	.string "Vulpix: Vullll Pix!$"
+	.string "Vulpix: Eh-eh-ah!\n"
+	.string "(Unintelligible Game Boy gibberish)$"
 
 
 EcruteakCity_Text_UnusedMissingDaughter:
@@ -308,11 +308,12 @@ EcruteakCity_Text_Gramps1:
 	.string "one each in the east and west.$"
 
 EcruteakCity_Text_Gramps2:
-	.string "Ah, child. Have you learned to\n"
-	.string "dance like the Kimono Girls?\p"
-	.string "If you go to their Dance Theater,\n"
-	.string "an odd old man will give you\l"
-	.string "something nice, I hear.$"
+	.string "Oz used to have four kindgoms:\n"
+	.string "one in each the north, south, east,\l"
+	.string "and west.\p"
+	.string "But then they were invaded by the Munchkin\n"
+	.string "conglomerate.\p"
+	.string "Stupid lawn gnomes!$"
 
 EcruteakCity_Text_Lass1:
 	.string "I'm going to practice at the Dance\n"
@@ -331,9 +332,9 @@ EcruteakCity_Text_Lass2_ReleasedBeasts:
 EcruteakCity_Text_Fisher:
 	.string "I heard a rumor about Olivine\n"
 	.string "Lighthouse.\p"
-	.string "The Pokémon that serves as the\n"
-	.string "beacon fell ill. Sounds like they\l"
-	.string "are in trouble.$"
+	.string "It's where people go and put\n"
+	.string "turnips on their head.\p"
+	.string "Is that true, or only a rumor?$"
 
 EcruteakCity_Text_Fisher_JasmineReturned:
 	.string "The Pokémon at Olivine Lighthouse\n"
@@ -342,8 +343,9 @@ EcruteakCity_Text_Fisher_JasmineReturned:
 	.string "night again.$"
 
 EcruteakCity_Text_Youngster:
-	.string "I hear Pokémon are rampaging at the\n"
-	.string "Lake Of Rage. I'd like to see that.$"
+	.string "Red Gyarados! Wow!\p"
+	.string "They say that it's only red\n"
+	.string "0.00012207031 percent of the time!$"
 
 EcruteakCity_Text_Gramps3:
 	.string "In the distant past…\p"
@@ -374,7 +376,9 @@ EcruteakCity_Text_TinTowerSign:
 
 EcruteakCity_Text_OfficeSign:
 	.string "Barrier Station to Tin Tower\p"
-	.string "No Tresspassing by the Unworthy.$"
+	.string "No Tresspassing by the Fat.\n"
+	.string "It's Immoral.\p"
+	.string "-Patrick Pewterschmidt$"
 
 EcruteakCity_Text_GymSign:
 	.string "Ecruteak City Pokémon Gym\n"
@@ -389,4 +393,4 @@ EcruteakCity_Text_BurnedTowerSign:
 	.string "Burned Tower\p"
 	.string "It was destroyed by a mysterious\n"
 	.string "fire.\p"
-	.string "Please stay away, as it is unsafe.$"
+	.string "Stay away, you idiot!$"

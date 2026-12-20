@@ -43,7 +43,8 @@ GoldenrodDeptStore_Text_4FCooltrainerM:
 
 GoldenrodDeptStore_Text_4FBugCatcher:
     .string "Iron adds to your Pokémon's\n"
-    .string "Defense.$"
+    .string "Defense, but to be honest,\l"
+	.string "it's not worth it.$"
 
 GoldenrodDeptStore_Text_4FGameboyKid:
     .string "There were rumors that some\n"

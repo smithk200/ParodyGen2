@@ -719,6 +719,7 @@ const u32 gObjectEventPic_Nate[] = INCGFX_U32("graphics/object_events/pics/peopl
 const u32 gObjectEventPic_LeaderElla[] = INCGFX_U32("graphics/object_events/pics/people/leader_ella.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_Marnie[] = INCGFX_U32("graphics/object_events/pics/people/marnie.png", ".4bpp", "-mwidth 2 -mheight 4");
 const u32 gObjectEventPic_SlowpokeCorrupt[] = INCGFX_U32("graphics/object_events/pics/pokemon/slowpoke_no_tail.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_EricCartman[] = INCGFX_U32("graphics/object_events/pics/people/eric_cartman.png", ".4bpp", "-mwidth 2 -mheight 4");
 
 const u16 gObjectEventPal_Ned[] = INCGFX_U16("graphics/object_events/palettes/ned.pal", ".gbapal");
 const u16 gObjectEventPal_Macy[] = INCGFX_U16("graphics/object_events/palettes/macy.pal", ".gbapal");
@@ -743,3 +744,4 @@ const u16 gObjectEventPal_LeaderElla[] = INCGFX_U16("graphics/object_events/pale
 const u16 gObjectEventPal_Marnie[] = INCGFX_U16("graphics/object_events/palettes/marnie.pal", ".gbapal");
 const u16 gObjectEventPal_NPC5[] = INCGFX_U16("graphics/object_events/palettes/npc_5.pal", ".gbapal");
 const u16 gObjectEventPal_Archer[] = INCGFX_U16("graphics/object_events/palettes/archer.pal", ".gbapal");
+const u16 gObjectEventPal_EricCartman[] = INCGFX_U16("graphics/object_events/palettes/eric_cartman.pal", ".gbapal");
